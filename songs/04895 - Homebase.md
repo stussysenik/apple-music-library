@@ -24,4 +24,6 @@ Plays: 1
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/blue hope stuck in the galaxy|blue hope stuck in the galaxy]] · [[../playlists/FULALA.cz|FULALA.cz]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

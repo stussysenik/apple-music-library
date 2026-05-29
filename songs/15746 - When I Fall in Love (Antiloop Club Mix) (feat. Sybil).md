@@ -22,4 +22,6 @@ Genre: Dance
 
 Playlists: [[../playlists/Ibiza Minimal Essentials|Ibiza Minimal Essentials]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

@@ -24,4 +24,6 @@ Composer: Carolina Giraldo Navarro, Ángel Rosario Dior, Justin Rafael Quiles Ri
 
 Playlists: [[../playlists/Formula 1_ Sounds of the Circuit|Formula 1: Sounds of the Circuit]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

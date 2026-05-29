@@ -27,4 +27,6 @@ Plays: 1
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/nujabes vibez|nujabes vibez]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

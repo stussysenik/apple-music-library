@@ -27,4 +27,6 @@ Plays: 2
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/j.cole forest hill vibe|j.cole forest hill vibe]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

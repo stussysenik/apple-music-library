@@ -27,4 +27,6 @@ Plays: 4
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Heavy Rotation|Heavy Rotation]] · [[../playlists/sound memory 05-25-2026|sound memory 05-25-2026]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

@@ -22,4 +22,6 @@ Plays: 2
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Downloaded|Downloaded]] · [[../playlists/Music|Music]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

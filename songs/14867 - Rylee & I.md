@@ -26,4 +26,6 @@ Plays: 8
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/emotion|emotion]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

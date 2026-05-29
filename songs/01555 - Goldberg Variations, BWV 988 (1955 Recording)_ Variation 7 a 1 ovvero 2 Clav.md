@@ -33,4 +33,6 @@ Movement: Variation 7 a 1 ovvero 2 Clav. Al tempo de Giga
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

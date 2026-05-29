@@ -28,4 +28,6 @@ Plays: 5
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/swagged out at home|swagged out at home]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

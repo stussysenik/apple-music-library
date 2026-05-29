@@ -25,4 +25,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/Ibiza Minimal Essentials|Ibiza Minimal Essentials]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

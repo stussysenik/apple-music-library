@@ -30,4 +30,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/breaking vol.2|breaking vol.2]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

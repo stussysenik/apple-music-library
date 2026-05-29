@@ -27,4 +27,6 @@ Plays: 3
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/A.P.C. Paris|A.P.C. Paris]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

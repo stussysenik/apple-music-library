@@ -29,4 +29,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/Chicago House Anthems|Chicago House Anthems]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

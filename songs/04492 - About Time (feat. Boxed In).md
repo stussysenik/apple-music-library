@@ -29,4 +29,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/slast_sweet|slast/sweet]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

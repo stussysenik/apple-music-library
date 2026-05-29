@@ -30,4 +30,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/Heavy Rotation|Heavy Rotation]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

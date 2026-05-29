@@ -24,4 +24,6 @@ Composer: Hayley Williams, Daniel James, James Harmon Stack & Eli Teplin
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

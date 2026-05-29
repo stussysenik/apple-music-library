@@ -24,4 +24,6 @@ Composer: James Lavelle, Dorian Lutz, Elliott Power, Jack Leonard & Matthew Puff
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

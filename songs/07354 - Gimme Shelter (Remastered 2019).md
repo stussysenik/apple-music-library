@@ -29,4 +29,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/cake party|cake party]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

@@ -31,4 +31,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/funky grove|funky grove]] · [[../playlists/march madness in the near future|march madness in the near future]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

@@ -28,4 +28,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/CRC vol.2|CRC vol.2]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

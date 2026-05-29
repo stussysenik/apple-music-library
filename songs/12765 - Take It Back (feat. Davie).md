@@ -29,4 +29,6 @@ Favorited
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/happy music|happy music]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*

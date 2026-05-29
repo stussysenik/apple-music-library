@@ -27,4 +27,6 @@ Plays: 1
 
 Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/afloat_imagine_lo-fi|afloat/imagine/lo-fi]] · [[../playlists/Downtempo Essentials|Downtempo Essentials]]
 
+## Segments
+
 *Apple Music Library export — 2026-05-29*
