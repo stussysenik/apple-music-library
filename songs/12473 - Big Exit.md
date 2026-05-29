@@ -1,0 +1,30 @@
+---
+{
+  "name": "Big Exit",
+  "artist": "PJ Harvey",
+  "album": "Stories from the City, Stories from the Sea",
+  "year": 2000,
+  "genre": "Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:51",
+  "track": "1/12",
+  "composer": "Polly Jean Harvey",
+  "plays": 3,
+  "skip_count": 2,
+  "release_date": "2000-10-22",
+  "added_date": "2025-10-29"
+}
+---
+
+# Big Exit
+
+**[[../artists/PJ Harvey|PJ Harvey]]** · **[[../albums/Stories from the City, Stories from the Sea|Stories from the City, Stories from the Sea]]** (2000)
+
+Duration: 3:51  
+Genre: Rock  
+Composer: Polly Jean Harvey  
+Plays: 3  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/sound memory 10-29-2025|sound memory 10-29-2025]]
+
+*Apple Music Library export — 2026-05-29*

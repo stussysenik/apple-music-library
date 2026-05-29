@@ -1,0 +1,26 @@
+---
+{
+  "name": "Hey Senorita",
+  "artist": "The Del-Vikings & The Sonnets",
+  "album": "Come Go With Me",
+  "year": 2006,
+  "genre": "Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:49",
+  "track": "5/12",
+  "skip_count": 1,
+  "release_date": "2006-02-01",
+  "added_date": "2025-04-03"
+}
+---
+
+# Hey Senorita
+
+**[[../artists/The Del-Vikings & The Sonnets|The Del-Vikings & The Sonnets]]** · **[[../albums/Come Go With Me|Come Go With Me]]** (2006)
+
+Duration: 1:49  
+Genre: Rock  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

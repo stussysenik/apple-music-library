@@ -1,0 +1,107 @@
+---
+type: playlist
+---
+
+# Ben Baller: Represent
+
+97 tracks
+
+- [[../songs/00195 - Wonderwall|Wonderwall]] · [[../artists/Oasis|Oasis]] · 4:18
+- [[../songs/00278 - Your Body's Callin'|Your Body's Callin']] · [[../artists/R. Kelly|R. Kelly]] · 4:37
+- [[../songs/00398 - I'm Not in Love|I'm Not in Love]] · [[../artists/10cc|10cc]] · 6:08
+- [[../songs/00418 - Let the Rhythm Take You|Let the Rhythm Take You]] · [[../artists/2nd II None|2nd II None]] · 4:45
+- [[../songs/00501 - Badfish|Badfish]] · [[../artists/Sublime|Sublime]] · 3:05
+- [[../songs/00549 - 93 'Til Infinity|93 'Til Infinity]] · [[../artists/Souls of Mischief|Souls of Mischief]] · 4:46
+- [[../songs/00614 - Remind Me|Remind Me]] · [[../artists/RBL Posse|RBL Posse]] · 5:53
+- [[../songs/00677 - The Scientist|The Scientist]] · [[../artists/Coldplay|Coldplay]] · 5:08
+- [[../songs/00869 - Just Friends (Sunny)|Just Friends (Sunny)]] · [[../artists/Musiq Soulchild|Musiq Soulchild]] · 4:11
+- [[../songs/00920 - Can't C Me|Can't C Me]] · [[../artists/2Pac|2Pac]] · 5:30
+- [[../songs/01331 - SpottieOttieDopaliscious|SpottieOttieDopaliscious]] · [[../artists/Outkast|Outkast]] · 7:06
+- [[../songs/01794 - Master of None|Master of None]] · [[../artists/Beach House|Beach House]] · 3:19
+- [[../songs/02140 - UMI Says|UMI Says]] · [[../artists/Mos Def|Mos Def]] · 5:05
+- [[../songs/02507 - Brown Sugar|Brown Sugar]] · [[../artists/D'Angelo|D'Angelo]] · 4:22
+- [[../songs/02538 - I Wanna Sex You Up (Single Mix)|I Wanna Sex You Up (Single Mix)]] · [[../artists/Color Me Badd|Color Me Badd]] · 3:56
+- [[../songs/02703 - Pyramids|Pyramids]] · [[../artists/Frank Ocean|Frank Ocean]] · 9:52
+- [[../songs/03138 - Sweet Disposition|Sweet Disposition]] · [[../artists/The Temper Trap|The Temper Trap]] · 3:56
+- [[../songs/03468 - Old Time's Sake (Mixed)|Old Time's Sake (Mixed)]] · [[../artists/Sweet Sable|Sweet Sable]] · 4:14
+- [[../songs/03684 - Dipset Anthem|Dipset Anthem]] · [[../artists/The Diplomats|The Diplomats]] · 4:09
+- [[../songs/03825 - Doggy Dogg World (feat. Tha Dogg Pound & The Dramatics)|Doggy Dogg World (feat. Tha Dogg Pound & The Dramatics)]] · [[../artists/Snoop Dogg|Snoop Dogg]] · 5:38
+- [[../songs/04440 - Exhibit C|Exhibit C]] · [[../artists/Jay Electronica|Jay Electronica]] · 5:31
+- [[../songs/04574 - Players|Players]] · [[../artists/Slum Village|Slum Village]] · 2:26
+- [[../songs/04853 - Come & Talk to Me|Come & Talk to Me]] · [[../artists/Jodeci|Jodeci]] · 4:35
+- [[../songs/05077 - Funkin' for Jamaica|Funkin' for Jamaica]] · [[../artists/Tom Browne|Tom Browne]] · 4:40
+- [[../songs/05220 - 21 Questions (feat. Nate Dogg)|21 Questions (feat. Nate Dogg)]] · [[../artists/50 Cent|50 Cent]] · 3:44
+- [[../songs/05326 - Voyage to Atlantis|Voyage to Atlantis]] · [[../artists/The Isley Brothers|The Isley Brothers]] · 4:32
+- [[../songs/05353 - Made You Look|Made You Look]] · [[../artists/Nas|Nas]] · 3:23
+- [[../songs/05454 - Flashing Lights (feat. Dwele)|Flashing Lights (feat. Dwele)]] · [[../artists/Kanye West|Kanye West]] · 3:57
+- [[../songs/05477 - Everlasting Bass|Everlasting Bass]] · [[../artists/Rodney O & Joe Cooley|Rodney O & Joe Cooley]] · 3:49
+- [[../songs/05484 - So Anxious|So Anxious]] · [[../artists/Ginuwine|Ginuwine]] · 4:36
+- [[../songs/05493 - So Many Tears|So Many Tears]] · [[../artists/2Pac|2Pac]] · 3:58
+- [[../songs/05606 - Piece of My Love|Piece of My Love]] · [[../artists/Guy|Guy]] · 5:15
+- [[../songs/05662 - Misery (Acoustic)|Misery (Acoustic)]] · [[../artists/Maroon 5|Maroon 5]] · 3:46
+- [[../songs/05997 - House of Balloons _ Glass Table Girls (Original)|House of Balloons / Glass Table Girls (Original)]] · [[../artists/The Weeknd|The Weeknd]] · 6:47
+- [[../songs/06000 - The Party & The After Party (Original)|The Party & The After Party (Original)]] · [[../artists/The Weeknd|The Weeknd]] · 7:39
+- [[../songs/06002 - Loft Music (Original)|Loft Music (Original)]] · [[../artists/The Weeknd|The Weeknd]] · 6:03
+- [[../songs/06019 - D'yer Mak'er|D'yer Mak'er]] · [[../artists/Led Zeppelin|Led Zeppelin]] · 4:22
+- [[../songs/06208 - I Luv It|I Luv It]] · [[../artists/Jeezy|Jeezy]] · 4:04
+- [[../songs/06227 - Signs of Love Makin'|Signs of Love Makin']] · [[../artists/Tyrese|Tyrese]] · 4:05
+- [[../songs/06446 - Run To the Sun|Run To the Sun]] · [[../artists/N.E.R.D|N.E.R.D]] · 4:51
+- [[../songs/06520 - Still Ray|Still Ray]] · [[../artists/Raphael Saadiq|Raphael Saadiq]] · 3:03
+- [[../songs/06650 - Heads Will Roll|Heads Will Roll]] · [[../artists/Yeah Yeah Yeahs|Yeah Yeah Yeahs]] · 3:41
+- [[../songs/06902 - Adorn|Adorn]] · [[../artists/Miguel|Miguel]] · 3:13
+- [[../songs/07013 - What You Know|What You Know]] · [[../artists/T.I|T.I.]] · 4:34
+- [[../songs/07022 - Do U Wanna Ride (feat. John Legend)|Do U Wanna Ride (feat. John Legend)]] · [[../artists/JAŸ-Z|JAŸ-Z]] · 5:29
+- [[../songs/07258 - On the Hotline|On the Hotline]] · [[../artists/Pretty Ricky|Pretty Ricky]] · 3:59
+- [[../songs/07259 - Oui|Oui]] · [[../artists/Jeremih|Jeremih]] · 3:58
+- [[../songs/07297 - Is This Love|Is This Love]] · [[../artists/Bob Marley & The Wailers|Bob Marley & The Wailers]] · 3:52
+- [[../songs/07470 - Summer Madness|Summer Madness]] · [[../artists/Kool & The Gang|Kool & The Gang]] · 4:17
+- [[../songs/07848 - Between the Sheets|Between the Sheets]] · [[../artists/The Isley Brothers|The Isley Brothers]] · 5:38
+- [[../songs/07902 - Dance Tonight|Dance Tonight]] · [[../artists/Lucy Pearl|Lucy Pearl]] · 3:41
+- [[../songs/08075 - I Want Her|I Want Her]] · [[../artists/Keith Sweat|Keith Sweat]] · 6:00
+- [[../songs/08088 - Marijuana|Marijuana]] · [[../artists/Kid Cudi|Kid Cudi]] · 4:20
+- [[../songs/08242 - They Reminisce Over You (T.R.O.Y.)|They Reminisce Over You (T.R.O.Y.)]] · [[../artists/C.L. Smooth & Pete Rock|C.L. Smooth & Pete Rock]] · 4:46
+- [[../songs/08395 - No More Lies|No More Lies]] · [[../artists/Michel'le|Michel'le]] · 3:45
+- [[../songs/08408 - Jane Fonda|Jane Fonda]] · [[../artists/Mickey Avalon|Mickey Avalon]] · 3:40
+- [[../songs/08433 - Sexual Healing|Sexual Healing]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 3:58
+- [[../songs/08435 - Electric Relaxation|Electric Relaxation]] · [[../artists/A Tribe Called Quest|A Tribe Called Quest]] · 4:03
+- [[../songs/08498 - Take Away (feat. Ginuwine)|Take Away (feat. Ginuwine)]] · [[../artists/Missy Elliott|Missy Elliott]] · 4:58
+- [[../songs/08801 - Music Sounds Better with You (Radio Edit)|Music Sounds Better with You (Radio Edit)]] · [[../artists/Stardust|Stardust]] · 4:20
+- [[../songs/08862 - Dope Man|Dope Man]] · [[../artists/N.W.A|N.W.A]] · 6:18
+- [[../songs/09099 - The Hussle Way|The Hussle Way]] · [[../artists/Nipsey Hussle|Nipsey Hussle]] · 3:40
+- [[../songs/09374 - Oh Honey|Oh Honey]] · [[../artists/Delegation|Delegation]] · 5:56
+- [[../songs/10206 - Location|Location]] · [[../artists/Playboi Carti|Playboi Carti]] · 2:48
+- [[../songs/10215 - I Wonder If I Take You Home|I Wonder If I Take You Home]] · [[../artists/Lisa Lisa & Cult Jam, Cult Jam, Full Force & Lisa Lisa|Lisa Lisa & Cult Jam, Cult Jam, Full Force & Lisa Lisa]] · 6:44
+- [[../songs/10239 - U Already Know|U Already Know]] · [[../artists/112|112]] · 3:18
+- [[../songs/10363 - It's a Vibe (feat. Ty Dolla $ign, Trey Songz & Jhené Aiko)|It's a Vibe (feat. Ty Dolla $ign, Trey Songz & Jhené Aiko)]] · [[../artists/2 Chainz|2 Chainz]] · 3:30
+- [[../songs/10515 - Get 'Em Girls _ The Mizzle (Outro)|Get 'Em Girls / The Mizzle (Outro)]] · [[../artists/Cam'ron|Cam'ron]] · 4:23
+- [[../songs/10971 - Riding High|Riding High]] · [[../artists/Faze-O|Faze-O]] · 5:18
+- [[../songs/11079 - Today|Today]] · [[../artists/The Smashing Pumpkins|The Smashing Pumpkins]] · 3:22
+- [[../songs/11118 - How It Was Supposed to Be|How It Was Supposed to Be]] · [[../artists/Ryan Leslie|Ryan Leslie]] · 3:23
+- [[../songs/11627 - Lowdown (2023 Remaster)|Lowdown (2023 Remaster)]] · [[../artists/Boz Scaggs|Boz Scaggs]] · 5:17
+- [[../songs/11742 - Reminiscing (Remastered 2010)|Reminiscing (Remastered 2010)]] · [[../artists/Little River Band|Little River Band]] · 4:17
+- [[../songs/11743 - Intimate Friends|Intimate Friends]] · [[../artists/Eddie Kendricks|Eddie Kendricks]] · 5:53
+- [[../songs/12169 - Prototype|Prototype]] · [[../artists/Outkast|Outkast]] · 5:26
+- [[../songs/12242 - Radio Activity|Radio Activity]] · [[../artists/Royalcash|Royalcash]] · 10:14
+- [[../songs/12576 - Find a Way|Find a Way]] · [[../artists/Dwele|Dwele]] · 4:09
+- [[../songs/12762 - Crew Love (feat. The Weeknd)|Crew Love (feat. The Weeknd)]] · [[../artists/Drake|Drake]] · 3:28
+- [[../songs/13162 - Excuse Me Miss|Excuse Me Miss]] · [[../artists/JAŸ-Z|JAŸ-Z]] · 4:41
+- [[../songs/13191 - Never Stop|Never Stop]] · [[../artists/The Brand New Heavies|The Brand New Heavies]] · 4:13
+- [[../songs/13259 - Everlong|Everlong]] · [[../artists/Foo Fighters|Foo Fighters]] · 4:10
+- [[../songs/13272 - Sea of Love|Sea of Love]] · [[../artists/Cat Power|Cat Power]] · 2:19
+- [[../songs/13317 - Hate It Or Love It (feat. 50 Cent)|Hate It Or Love It (feat. 50 Cent)]] · [[../artists/The Game|The Game]] · 3:26
+- [[../songs/13405 - Yearning For Your Love|Yearning For Your Love]] · [[../artists/The Gap Band|The Gap Band]] · 5:40
+- [[../songs/13427 - Gangsta of Love|Gangsta of Love]] · [[../artists/Geto Boys|Geto Boys]] · 5:24
+- [[../songs/13449 - Hey Young World|Hey Young World]] · [[../artists/Slick Rick|Slick Rick]] · 4:37
+- [[../songs/13501 - Close to Me|Close to Me]] · [[../artists/The Cure|The Cure]] · 3:23
+- [[../songs/13515 - Give Up the Goods (Just Step) [feat. Big Noyd]|Give Up the Goods (Just Step) [feat. Big Noyd]]] · [[../artists/Mobb Deep featuring Noyd|Mobb Deep featuring Noyd]] · 4:03
+- [[../songs/13516 - Trife Life|Trife Life]] · [[../artists/Mobb Deep|Mobb Deep]] · 5:20
+- [[../songs/14475 - I'm Good (feat. Pharrell)|I'm Good (feat. Pharrell)]] · [[../artists/Clipse|Clipse]] · 4:21
+- [[../songs/14523 - Time to Pretend|Time to Pretend]] · [[../artists/MGMT|MGMT]] · 4:21
+- [[../songs/15058 - Black Nostaljack - Come On|Black Nostaljack - Come On]] · [[../artists/Camp Lo|Camp Lo]] · 4:11
+- [[../songs/15059 - You Don't Love Me (No No No)|You Don't Love Me (No No No)]] · [[../artists/Dawn Penn|Dawn Penn]] · 3:22
+- [[../songs/15061 - Bitter Sweet Symphony|Bitter Sweet Symphony]] · [[../artists/The Verve|The Verve]] · 5:57
+- [[../songs/15619 - Say It Ain't So|Say It Ain't So]] · [[../artists/Weezer|Weezer]] · 4:18
+- [[../songs/15820 - Looking At the Front Door|Looking At the Front Door]] · [[../artists/Main Source|Main Source]] · 4:10
+- [[../songs/16092 - Heard It All Before|Heard It All Before]] · [[../artists/Sunshine Anderson|Sunshine Anderson]] · 4:55
+
+*Apple Music Library export — 2026-05-29*

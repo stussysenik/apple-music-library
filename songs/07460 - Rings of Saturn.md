@@ -1,0 +1,27 @@
+---
+{
+  "name": "Rings of Saturn",
+  "artist": "Dexter Wansel",
+  "album": "Life on Mars",
+  "year": 1976,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:42",
+  "track": "8/8",
+  "composer": "Dexter Wansel",
+  "release_date": "1976-01-01",
+  "added_date": "2025-04-13"
+}
+---
+
+# Rings of Saturn
+
+**[[../artists/Dexter Wansel|Dexter Wansel]]** · **[[../albums/Life on Mars|Life on Mars]]** (1976)
+
+Duration: 3:42  
+Genre: Pop  
+Composer: Dexter Wansel  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

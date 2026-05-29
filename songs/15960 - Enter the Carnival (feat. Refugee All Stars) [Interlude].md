@@ -1,0 +1,29 @@
+---
+{
+  "name": "Enter the Carnival (feat. Refugee All Stars) [Interlude]",
+  "artist": "Wyclef Jean",
+  "album": "Wyclef Jean presents The Carnival featuring Refugee Allstars",
+  "year": 1997,
+  "genre": "R&B/Soul",
+  "kind": "Apple Music AAC audio file",
+  "duration": "0:24",
+  "track": "21/24",
+  "plays": 2,
+  "skip_count": 1,
+  "compilation": true,
+  "release_date": "1997-06-24",
+  "added_date": "2025-06-07"
+}
+---
+
+# Enter the Carnival (feat. Refugee All Stars) [Interlude]
+
+**[[../artists/Wyclef Jean|Wyclef Jean]]** · **[[../albums/Wyclef Jean presents The Carnival featuring Refugee Allstars|Wyclef Jean presents The Carnival featuring Refugee Allstars]]** (1997)
+
+Duration: 0:24  
+Genre: R&B/Soul  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

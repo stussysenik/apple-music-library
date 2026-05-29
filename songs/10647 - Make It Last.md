@@ -1,0 +1,30 @@
+---
+{
+  "name": "Make It Last",
+  "artist": "Dizzee Rascal",
+  "album": "Raskit",
+  "year": 2017,
+  "genre": "R&B/Soul",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:14",
+  "track": "6/16",
+  "composer": "Dylan Mills & Jamil Pierre",
+  "plays": 1,
+  "explicit": true,
+  "release_date": "2017-07-21",
+  "added_date": "2024-06-25"
+}
+---
+
+# Make It Last
+
+**[[../artists/Dizzee Rascal|Dizzee Rascal]]** · **[[../albums/Raskit|Raskit]]** (2017)
+
+Duration: 3:14  
+Genre: R&B/Soul  
+Composer: Dylan Mills & Jamil Pierre  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

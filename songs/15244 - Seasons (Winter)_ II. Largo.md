@@ -1,0 +1,29 @@
+---
+{
+  "name": "Seasons (Winter): II. Largo",
+  "artist": "Jonathan Carney & Royal Philharmonic Orchestra",
+  "album": "Vivaldi: The Four Seasons - Bach: Brandenburg Concerto No. 3",
+  "year": 1994,
+  "genre": "Classical",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:03",
+  "track": "11/16",
+  "composer": "Antonio Vivaldi",
+  "plays": 2,
+  "release_date": "1994-01-01",
+  "added_date": "2023-05-01"
+}
+---
+
+# Seasons (Winter): II. Largo
+
+**[[../artists/Jonathan Carney & Royal Philharmonic Orchestra|Jonathan Carney & Royal Philharmonic Orchestra]]** · **[[../albums/Vivaldi_ The Four Seasons - Bach_ Brandenburg Concerto No. 3|Vivaldi: The Four Seasons - Bach: Brandenburg Concerto No. 3]]** (1994)
+
+Duration: 2:03  
+Genre: Classical  
+Composer: Antonio Vivaldi  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

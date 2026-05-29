@@ -1,0 +1,27 @@
+---
+{
+  "name": "One Hell of a Song",
+  "artist": "Mike Posner",
+  "album": "At Night, Alone.",
+  "year": 2016,
+  "genre": "Singer/Songwriter",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:16",
+  "track": "10/18",
+  "composer": "Mike Posner",
+  "release_date": "2016-05-06",
+  "added_date": "2024-11-20"
+}
+---
+
+# One Hell of a Song
+
+**[[../artists/Mike Posner|Mike Posner]]** · **[[../albums/At Night, Alone|At Night, Alone.]]** (2016)
+
+Duration: 3:16  
+Genre: Singer/Songwriter  
+Composer: Mike Posner  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,27 @@
+---
+{
+  "name": "Sherbet Head",
+  "artist": "Boards of Canada",
+  "album": "The Campfire Headphase",
+  "year": 2005,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:41",
+  "track": "8/15",
+  "plays": 1,
+  "release_date": "2005-10-15",
+  "added_date": "2024-11-07"
+}
+---
+
+# Sherbet Head
+
+**[[../artists/Boards of Canada|Boards of Canada]]** · **[[../albums/The Campfire Headphase|The Campfire Headphase]]** (2005)
+
+Duration: 2:41  
+Genre: Electronic  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

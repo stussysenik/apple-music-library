@@ -1,0 +1,124 @@
+---
+type: playlist
+---
+
+# The New London
+
+114 tracks
+
+- [[../songs/00224 - 04|04]] · [[../artists/Chy Cartier|Chy Cartier]] · 2:45
+- [[../songs/00245 - 100 Thou|100 Thou]] · [[../artists/Twyce|Twyce]] · 1:59
+- [[../songs/00336 - Here We Go|Here We Go]] · [[../artists/Chy Cartier & Lil Yachty|Chy Cartier & Lil Yachty]] · 2:20
+- [[../songs/00756 - NEVRR LAZY (feat. Allyson & LC3)|NEVRR LAZY (feat. Allyson & LC3)]] · [[../artists/Zuko Rosemeid|Zuko Rosemeid]] · 3:24
+- [[../songs/00915 - All About Luv|All About Luv]] · [[../artists/Arz|Arz]] · 3:42
+- [[../songs/00917 - All Da Same|All Da Same]] · [[../artists/YT|YT]] · 2:24
+- [[../songs/00953 - all me|all me]] · [[../artists/Len|Len]] · 2:29
+- [[../songs/00981 - ALL THE GIRLS|ALL THE GIRLS]] · [[../artists/£MONZO, Lamsi & INFAMOUSIZAK|£MONZO, Lamsi & INFAMOUSIZAK]] · 1:49
+- [[../songs/01356 - 2099|2099]] · [[../artists/Sade Olutola|Sade Olutola]] · 2:27
+- [[../songs/01394 - Artist|Artist]] · [[../artists/TeeZandos|TeeZandos]] · 2:48
+- [[../songs/01404 - Fooli|Fooli]] · [[../artists/Ashbeck & El Londo|Ashbeck & El Londo]] · 2:34
+- [[../songs/01500 - Attitude|Attitude]] · [[../artists/GGL|GGL]] · 2:12
+- [[../songs/01688 - BACK BONE|BACK BONE]] · [[../artists/SamRecks|SamRecks]] · 2:13
+- [[../songs/02102 - 3x|3x]] · [[../artists/Jim Legxacy & Dave|Jim Legxacy & Dave]] · 2:40
+- [[../songs/02128 - Black Joy|Black Joy]] · [[../artists/Kofi Stone|Kofi Stone]] · 3:53
+- [[../songs/02404 - Bossed Up|Bossed Up]] · [[../artists/Chy Cartier|Chy Cartier]] · 3:01
+- [[../songs/02508 - Bruv|Bruv]] · [[../artists/Kairo Keyz|Kairo Keyz]] · 1:58
+- [[../songs/02515 - WOAH (feat. Fredwave)|WOAH (feat. Fredwave)]] · [[../artists/KAM-BU|KAM-BU]] · 3:51
+- [[../songs/02518 - BURBERRY|BURBERRY]] · [[../artists/Kairo Keyz|Kairo Keyz]] · 2:58
+- [[../songs/02550 - Cabin Feva|Cabin Feva]] · [[../artists/ENNY|ENNY]] · 2:48
+- [[../songs/02587 - Choosing You (feat. Azuki)|Choosing You (feat. Azuki)]] · [[../artists/Arz|Arz]] · 3:25
+- [[../songs/02602 - Capri-Sun|Capri-Sun]] · [[../artists/AE|AE]] · 2:31
+- [[../songs/02619 - Cash is King|Cash is King]] · [[../artists/Chaz|Chaz]] · 2:29
+- [[../songs/02664 - Celebrity Crush|Celebrity Crush]] · [[../artists/Proph|Proph]] · 2:50
+- [[../songs/02713 - 10th Floor|10th Floor]] · [[../artists/Clavish & Potter Payper|Clavish & Potter Payper]] · 2:45
+- [[../songs/02833 - Citrus|Citrus]] · [[../artists/LeoStayTrill|LeoStayTrill]] · 2:01
+- [[../songs/02950 - HOTnKOLD (feat. BXKS)|HOTnKOLD (feat. BXKS)]] · [[../artists/Len|Len]] · 2:31
+- [[../songs/03042 - Comfort Zone|Comfort Zone]] · [[../artists/Arz|Arz]] · 2:05
+- [[../songs/03157 - Osbatt|Osbatt]] · [[../artists/Fimiguerrero, Lancey Foux & Len|Fimiguerrero, Lancey Foux & Len]] · 4:03
+- [[../songs/03248 - Crew Love|Crew Love]] · [[../artists/AntsLive|AntsLive]] · 1:41
+- [[../songs/03638 - Diamond|Diamond]] · [[../artists/TenBillion Dreams & Jesse James Solomon|TenBillion Dreams & Jesse James Solomon]] · 2:12
+- [[../songs/03947 - Dora|Dora]] · [[../artists/Sainté|Sainté]] · 2:54
+- [[../songs/04231 - Embrace It (feat. RJ Pasin) [Remix]|Embrace It (feat. RJ Pasin) [Remix]]] · [[../artists/Ndotz, Sexyy Red & Flo Milli|Ndotz, Sexyy Red & Flo Milli]] · 3:22
+- [[../songs/04346 - Estelle|Estelle]] · [[../artists/Rushy & AntsLive|Rushy & AntsLive]] · 3:13
+- [[../songs/04471 - F.N.F|F.N.F.]] · [[../artists/Nippa|Nippa]] · 2:09
+- [[../songs/04648 - SING4ME|SING4ME]] · [[../artists/BXKS|BXKS]] · 2:02
+- [[../songs/04713 - Linked In|Linked In]] · [[../artists/Finessekid|Finessekid]] · 2:05
+- [[../songs/05159 - GANG|GANG]] · [[../artists/Kairo Keyz|Kairo Keyz]] · 1:53
+- [[../songs/05599 - Guestlist|Guestlist]] · [[../artists/BXKS & Travy|BXKS & Travy]] · 2:33
+- [[../songs/05664 - Hands On Knees|Hands On Knees]] · [[../artists/LeoStayTrill & K-Trap|LeoStayTrill & K-Trap]] · 1:37
+- [[../songs/05668 - If It Ain't|If It Ain't]] · [[../artists/JayaHadADream & Coops|JayaHadADream & Coops]] · 2:54
+- [[../songs/05674 - HARD R|HARD R]] · [[../artists/Proph|Proph]] · 1:54
+- [[../songs/05768 - Heisenberg|Heisenberg]] · [[../artists/Catch|Catch]] · 4:24
+- [[../songs/05815 - Hide And Seek|Hide And Seek]] · [[../artists/163Margs & Digga|163Margs & Digga]] · 2:05
+- [[../songs/05858 - HIT or MISS|HIT or MISS]] · [[../artists/SamRecks|SamRecks]] · 2:23
+- [[../songs/05962 - Honeybun|Honeybun]] · [[../artists/LeoStayTrill|LeoStayTrill]] · 2:08
+- [[../songs/06250 - I'M TRYNA|I'M TRYNA]] · [[../artists/Pozer|Pozer]] · 2:52
+- [[../songs/06291 - IDK|IDK]] · [[../artists/Clavish|Clavish]] · 3:18
+- [[../songs/06373 - Psuedo (feat. Sainte)|Psuedo (feat. Sainte)]] · [[../artists/Fimiguerrero|Fimiguerrero]] · 2:52
+- [[../songs/06459 - IN THE WIND|IN THE WIND]] · [[../artists/KAM-BU & Jeshi|KAM-BU & Jeshi]] · 2:28
+- [[../songs/06677 - J'adore|J'adore]] · [[../artists/Strandz|Strandz]] · 1:57
+- [[../songs/06871 - Number One Candidate|Number One Candidate]] · [[../artists/AntsLive|AntsLive]] · 2:45
+- [[../songs/06875 - Just Because|Just Because]] · [[../artists/kadiata & Shamiya Battles|kadiata & Shamiya Battles]] · 3:12
+- [[../songs/07242 - Last Night in Accra|Last Night in Accra]] · [[../artists/BZ|BZ]] · 2:58
+- [[../songs/07243 - Last One Laughing|Last One Laughing]] · [[../artists/Sam Wise & kadiata|Sam Wise & kadiata]] · 3:30
+- [[../songs/07325 - LENG (feat. LeoStayTrill)|LENG (feat. LeoStayTrill)]] · [[../artists/Trakka|Trakka]] · 3:34
+- [[../songs/07360 - Let It Rip (Remix) [feat. Clavish & wewantwraiths]|Let It Rip (Remix) [feat. Clavish & wewantwraiths]]] · [[../artists/KAWALi|KAWALi]] · 3:19
+- [[../songs/07515 - Emotions|Emotions]] · [[../artists/John Glacier|John Glacier]] · 3:24
+- [[../songs/07531 - LIKE ME|LIKE ME]] · [[../artists/MGee|MGee]] · 2:23
+- [[../songs/07659 - Locked In|Locked In]] · [[../artists/Madison B|Madison B]] · 2:28
+- [[../songs/08231 - Me In The Middle|Me In The Middle]] · [[../artists/£MONZO|£MONZO]] · 1:54
+- [[../songs/08306 - Melo (feat. SL & Joe James)|Melo (feat. SL & Joe James)]] · [[../artists/KwolleM|KwolleM]] · 3:38
+- [[../songs/08445 - Mightjuss|Mightjuss]] · [[../artists/Finessekid & Lancey Foux|Finessekid & Lancey Foux]] · 2:49
+- [[../songs/08542 - Stay Close (feat. Kranium)|Stay Close (feat. Kranium)]] · [[../artists/Jords|Jords]] · 3:02
+- [[../songs/08674 - Moto|Moto]] · [[../artists/£MONZO & Ace Tee|£MONZO & Ace Tee]] · 2:11
+- [[../songs/08852 - My Way|My Way]] · [[../artists/Hope|Hope]] · 2:34
+- [[../songs/08902 - Naturally|Naturally]] · [[../artists/The One|The One]] · 2:49
+- [[../songs/08992 - 3AM IN SOUTH|3AM IN SOUTH]] · [[../artists/Kairo Keyz|Kairo Keyz]] · 1:54
+- [[../songs/09102 - CRAZY|CRAZY]] · [[../artists/Chy Cartier|Chy Cartier]] · 3:07
+- [[../songs/09113 - NO HANDS|NO HANDS]] · [[../artists/ShaSimone|ShaSimone]] · 2:13
+- [[../songs/09136 - No Peace, No Time|No Peace, No Time]] · [[../artists/Strandz|Strandz]] · 2:19
+- [[../songs/09139 - No Rush|No Rush]] · [[../artists/Rucci LSE|Rucci LSE]] · 2:38
+- [[../songs/09140 - No Sleep|No Sleep]] · [[../artists/Lil Pino|Lil Pino]] · 3:05
+- [[../songs/09227 - Not That Deep|Not That Deep]] · [[../artists/Rushy|Rushy]] · 2:20
+- [[../songs/09245 - Can't Borrow Time|Can't Borrow Time]] · [[../artists/169 & Lavida Loca|169 & Lavida Loca]] · 2:29
+- [[../songs/09259 - nothings changed (!)|nothings changed (!)]] · [[../artists/Jim Legxacy|Jim Legxacy]] · 2:24
+- [[../songs/09268 - NPCs|NPCs]] · [[../artists/Kairo Keyz|Kairo Keyz]] · 2:30
+- [[../songs/09365 - Of Course|Of Course]] · [[../artists/Twyce|Twyce]] · 2:38
+- [[../songs/09378 - Diamonds|Diamonds]] · [[../artists/YT & Fimiguerrero|YT & Fimiguerrero]] · 1:48
+- [[../songs/09379 - Oiii DJ|Oiii DJ]] · [[../artists/£MONZO|£MONZO]] · 2:24
+- [[../songs/09999 - Peggy|Peggy]] · [[../artists/Ceechynaa|Ceechynaa]] · 2:39
+- [[../songs/10143 - Pink Lemonade (Str8 Reload)|Pink Lemonade (Str8 Reload)]] · [[../artists/LeoStayTrill & Str8 Reload|LeoStayTrill & Str8 Reload]] · 2:02
+- [[../songs/10288 - Pop Up|Pop Up]] · [[../artists/Lil Shakz|Lil Shakz]] · 2:36
+- [[../songs/10334 - Prada or Celine|Prada or Celine]] · [[../artists/YT|YT]] · 2:20
+- [[../songs/10401 - Professor X|Professor X]] · [[../artists/Zino Vinci|Zino Vinci]] · 1:27
+- [[../songs/10846 - RELAPSE|RELAPSE]] · [[../artists/SamRecks|SamRecks]] · 1:49
+- [[../songs/11004 - Roadents|Roadents]] · [[../artists/Cristale|Cristale]] · 2:17
+- [[../songs/11009 - Rock|Rock]] · [[../artists/Stepz|Stepz]] · 2:24
+- [[../songs/11013 - Rock Bottom|Rock Bottom]] · [[../artists/Kidwild|Kidwild]] · 1:40
+- [[../songs/11078 - Rotation|Rotation]] · [[../artists/Jimmy|Jimmy]] · 3:15
+- [[../songs/11084 - Royale|Royale]] · [[../artists/Ashbeck & Rushy|Ashbeck & Rushy]] · 2:08
+- [[../songs/11681 - Sing Dat|Sing Dat]] · [[../artists/M1onthebeat & Cristale|M1onthebeat & Cristale]] · 2:33
+- [[../songs/11824 - SN - A COLORS SHOW|SN - A COLORS SHOW]] · [[../artists/Chy Cartier & COLORS|Chy Cartier & COLORS]] · 2:44
+- [[../songs/11852 - So LDN|So LDN]] · [[../artists/Chy Cartier|Chy Cartier]] · 2:40
+- [[../songs/12344 - Still Indecisive|Still Indecisive]] · [[../artists/Kidwild|Kidwild]] · 2:42
+- [[../songs/12487 - Stratford Job Centre|Stratford Job Centre]] · [[../artists/Zino Vinci & tendai|Zino Vinci & tendai]] · 3:05
+- [[../songs/12505 - Stressed Days|Stressed Days]] · [[../artists/Zino Vinci|Zino Vinci]] · 2:40
+- [[../songs/12888 - Tell Your Ex (Woi Oi)|Tell Your Ex (Woi Oi)]] · [[../artists/Lewis Fitzgerald & NSG|Lewis Fitzgerald & NSG]] · 3:50
+- [[../songs/13404 - We're Online (feat. Len)|We're Online (feat. Len)]] · [[../artists/Kenny Allstar|Kenny Allstar]] · 2:03
+- [[../songs/13540 - The Jungle|The Jungle]] · [[../artists/Bandokay & Pressa|Bandokay & Pressa]] · 2:47
+- [[../songs/14504 - Time Like This|Time Like This]] · [[../artists/Highlyy|Highlyy]] · 2:33
+- [[../songs/15154 - Valley|Valley]] · [[../artists/THIAGO. & DC3|THIAGO. & DC3]] · 3:05
+- [[../songs/15252 - Vogue|Vogue]] · [[../artists/Fimiguerrero|Fimiguerrero]] · 1:34
+- [[../songs/15472 - way back home|way back home]] · [[../artists/cityboymoe|cityboymoe]] · 2:36
+- [[../songs/15501 - Charge It|Charge It]] · [[../artists/ENNY|ENNY]] · 3:05
+- [[../songs/15506 - RACKS|RACKS.]] · [[../artists/AntsLive & WIU|AntsLive & WIU]] · 2:28
+- [[../songs/15515 - Woe Is Me|Woe Is Me]] · [[../artists/Kay Young & Ego Ella May|Kay Young & Ego Ella May]] · 3:40
+- [[../songs/15637 - West Norwood|West Norwood]] · [[../artists/Siru|Siru]] · 2:57
+- [[../songs/15733 - Too Much|Too Much]] · [[../artists/Rushy & Kairo Keyz|Rushy & Kairo Keyz]] · 3:18
+- [[../songs/15764 - Whistle|Whistle]] · [[../artists/Stepz|Stepz]] · 2:09
+- [[../songs/15858 - Woah|Woah]] · [[../artists/Br3nya|Br3nya]] · 1:21
+- [[../songs/16029 - Debut|Debut]] · [[../artists/SamRecks, Damzz & t.o|SamRecks, Damzz & t.o]] · 2:17
+- [[../songs/16034 - YO|YO]] · [[../artists/Chy Cartier|Chy Cartier]] · 2:32
+- [[../songs/16116 - Zidane|Zidane]] · [[../artists/JBEE|JBEE]] · 2:35
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,172 @@
+---
+type: album
+artist: ["Sassy 009 & Blood Orange", "dj m1ll", "Toro y Moi", "Rapsody & Madlib", "Michal David", "Uncle Waffles", "A$AP Mob", "_Unknown Artist"]
+---
+
+# _Singles & Loose
+
+**[[../artists/A$AP Mob|A$AP Mob]]**  
+**[[../artists/Michal David|Michal David]]**  
+**[[../artists/Rapsody & Madlib|Rapsody & Madlib]]**  
+**[[../artists/Sassy 009 & Blood Orange|Sassy 009 & Blood Orange]]**  
+**[[../artists/Toro y Moi|Toro y Moi]]**  
+**[[../artists/Uncle Waffles|Uncle Waffles]]**  
+**[[../artists/_Unknown Artist|_Unknown Artist]]**  
+**[[../artists/dj m1ll|dj m1ll]]**  
+
+- **** [[../songs/00001 - 1_Big L - The Enemy (Ft. Fat joe)_(Instrumental)|1_Big L - The Enemy (Ft. Fat joe)_(Instrumental)]] · 3:48
+- **** [[../songs/00002 - 1_Big L - The Enemy (Ft. Fat joe)_(Vocals)|1_Big L - The Enemy (Ft. Fat joe)_(Vocals)]] · 3:48
+- **** [[../songs/00003 - 1_Bob James - Angela (Theme from 'Taxi') (audio)_(Instrumental)|1_Bob James - Angela (Theme from 'Taxi') (audio)_(Instrumental)]] · 5:45
+- **** [[../songs/00004 - 1_Clipse, Kendrick Lamar, Pusha T, Malice - Chains & Whips (Official Audio)_(Instrumental)|1_Clipse, Kendrick Lamar, Pusha T, Malice - Chains & Whips (Official Audio)_(Instrumental)]] · 4:03
+- **** [[../songs/00005 - 1_Clipse, Kendrick Lamar, Pusha T, Malice - Chains & Whips (Official Audio)_(Vocals)|1_Clipse, Kendrick Lamar, Pusha T, Malice - Chains & Whips (Official Audio)_(Vocals)]] · 4:03
+- **** [[../songs/00006 - 1_GZA - Liquid Swords_(Instrumental)|1_GZA - Liquid Swords_(Instrumental)]] · 4:31
+- **** [[../songs/00007 - 1_GZA - Liquid Swords_(Vocals)|1_GZA - Liquid Swords_(Vocals)]] · 4:31
+- **** [[../songs/00008 - 1_Juggaknots - Clear Blue Skies_(Instrumental)|1_Juggaknots - Clear Blue Skies_(Instrumental)]] · 3:57
+- **** [[../songs/00009 - 1_Juggaknots - Clear Blue Skies_(Vocals)|1_Juggaknots - Clear Blue Skies_(Vocals)]] · 3:57
+- **** [[../songs/00010 - 1_So Be It_(Instrumental)|1_So Be It_(Instrumental)]] · 3:14
+- **** [[../songs/00011 - 1_Undastand_(Vocals)|1_Undastand_(Vocals)]] · 4:15
+- **** [[../songs/00012 - 22_Hze_SH101_A#-1-08LZ|22_Hze_SH101_A#-1-08LZ]] · 0:04
+- **** [[../songs/00013 - 24kGoldn - Mood (Lyrics) ft. Iann Dior|24kGoldn - Mood (Lyrics) ft. Iann Dior]] · 2:19
+- **** [[../songs/00014 - 250 Washington Ave 11|250 Washington Ave 11]] · 2:11
+- **** [[../songs/00015 - 250 Washington Ave 11|250 Washington Ave 11]] · 2:11
+- **** [[../songs/00016 - 250 Washington Ave 11|250 Washington Ave 11]] · 2:11
+- **** [[../songs/00017 - 250 Washington Ave 11 (enhanced)|250 Washington Ave 11 (enhanced)]] · 2:11
+- **** [[../songs/00018 - 250 Washington Ave 12|250 Washington Ave 12]] · 0:43
+- **** [[../songs/00019 - 250 Washington Ave 12|250 Washington Ave 12]] · 0:43
+- **** [[../songs/00020 - 250 Washington Ave 12 (enhanced)|250 Washington Ave 12 (enhanced)]] · 0:43
+- **** [[../songs/00021 - 454 - Elevator Music|454 - Elevator Music]] · 1:02:58
+- **** [[../songs/00022 - 454 mix|454 mix]] · 1:07:43
+- **** [[../songs/00023 - 47914_ca_object_representations_media_3502_mp3|47914_ca_object_representations_media_3502_mp3]] · 58:49
+- **** [[../songs/00024 - A Tribe Called Quest - Can I Kick It (Instrumental) (1990) [HQ]|A Tribe Called Quest - Can I Kick It (Instrumental) (1990) [HQ]]] · 4:13
+- **** [[../songs/00025 - Ali Gatie - What If I Told You That I Love You (Lyrics)|Ali Gatie - What If I Told You That I Love You (Lyrics)]] · 3:12
+- **** [[../songs/00026 - AsheMoral of the Story(lyrics)|AsheMoral of the Story(lyrics)]] · 3:22
+- **** [[../songs/00027 - Avenue Beat - F2020 (Lyrics) Lowkey Fk 2020|Avenue Beat - F2020 (Lyrics) Lowkey Fk 2020]] · 3:02
+- **** [[../songs/00028 - Ayzha Nyree - No Guidance Remix (Lyrics)|Ayzha Nyree - No Guidance Remix (Lyrics)]] · 4:25
+- **** [[../songs/00029 - Basso|Basso]] · 0:00
+- **** [[../songs/00030 - Black And Yellow Lyrics Wiz Khalifa|Black And Yellow Lyrics Wiz Khalifa]] · 3:37
+- **** [[../songs/00031 - CAN'T STOP THE FEELING! (From DreamWorks Animation's Trolls) (Official Video)|CAN'T STOP THE FEELING! (From DreamWorks Animation's Trolls) (Official Video)]] · 4:45
+- **** [[../songs/00032 - CRC Radio Vol.3|CRC Radio Vol.3]] · 17:13
+- **** [[../songs/00033 - Company Flow - Bad Touch Example|Company Flow - Bad Touch Example]] · 3:26
+- **** [[../songs/00034 - Cooper Union 2|Cooper Union 2]] · 34:39
+- **** [[../songs/00035 - DJ SLB- ISIS (BboyRMX)-758227282|DJ SLB- ISIS (BboyRMX)-758227282]] · 3:29
+- **** [[../songs/00036 - Daddy's Girl|Daddy's Girl]] · 2:15
+- **** [[../songs/00037 - Dead and Cold|Dead and Cold]] · 1:29
+- **** [[../songs/00038 - Dear Universe|Dear Universe]] · 3:41
+- **** [[../songs/00039 - Dear Universe - actual version|Dear Universe - actual version]] · 4:12
+- **** [[../songs/00040 - Dear Universe - beat|Dear Universe - beat]] · 3:42
+- **** [[../songs/00041 - Decibely lásky, Létající Čestmír|Decibely lásky, Létající Čestmír]] · 2:27
+- **** [[../songs/00042 - Demon Slayer OP Gurenge by LiSA HD|Demon Slayer OP Gurenge by LiSA HD]] · 1:29
+- **** [[../songs/00043 - Drake - Pop Style (Jack Daily Remix)|Drake - Pop Style (Jack Daily Remix)]] · 2:04
+- **** [[../songs/00044 - EMP - First Project, Senik|EMP - First Project, Senik]] · 2:00
+- **** [[../songs/00045 - Eyes Blue Like The Atlantic (feat. Subvrbs)|Eyes Blue Like The Atlantic (feat. Subvrbs)]] · 2:34
+- **** [[../songs/00046 - FAUL & Wad Ad vs Pnau Changes|FAUL & Wad Ad vs Pnau Changes]] · 4:42
+- **** [[../songs/00047 - Final - EMP (Project 1, Senik)|Final - EMP (Project 1, Senik)]] · 2:00
+- **** [[../songs/00048 - Final - EMS (First project, Senik)|Final - EMS (First project, Senik)]] · 2:00
+- **** [[../songs/00049 - Final - EMS (Project 1, Senik)|Final - EMS (Project 1, Senik)]] · 2:00
+- **** [[../songs/00050 - First project - EMS|First project - EMS]] · 2:00
+- **** [[../songs/00051 - Gustixa - lemon tree|Gustixa - lemon tree]] · 2:05
+- **** [[../songs/00052 - Harry Styles - Watermelon Sugar (Official Audio)|Harry Styles - Watermelon Sugar (Official Audio)]] · 2:54
+- **** [[../songs/00053 - Hip Hop Birthday Mixtape Vol.3 [681461705]|Hip Hop Birthday Mixtape Vol.3 [681461705]]] · 29:45
+- **** [[../songs/00054 - Ik ook niet…|Ik ook niet…]] · 0:04
+- **** [[../songs/00055 - Ik spreek geen Nederlands|Ik spreek geen Nederlands.]] · 0:06
+- **** [[../songs/00056 - In The End (feat. Fleurie) [Mellen Gi Remix] Produced by Tommee Profitt|In The End (feat. Fleurie) [Mellen Gi Remix] Produced by Tommee Profitt]] · 3:49
+- **** [[../songs/00057 - Jason Derulo - Take You Dancing [Official Music Video]|Jason Derulo - Take You Dancing [Official Music Video]]] · 3:23
+- **** [[../songs/00058 - Lights Are On|Lights Are On]] · 0:29
+- **** [[../songs/00059 - MVJack Stauber - Buttercup|MVJack Stauber - Buttercup]] · 3:28
+- **** [[../songs/00060 - Money Trees by Kendrick Lamar (tiktok remix)|Money Trees by Kendrick Lamar (tiktok remix)]] · 4:14
+- **** [[../songs/00061 - Nea - Some Say (Lyrics)|Nea - Some Say (Lyrics)]] · 2:56
+- **** [[../songs/00062 - New Recording 23|New Recording 23]] · 3:44
+- **** [[../songs/00063 - New Recording 26|New Recording 26]] · 7:57
+- **** [[../songs/00064 - Nightcorehypnotized [NV]|Nightcorehypnotized [NV]]] · 3:12
+- **** [[../songs/00065 - Nish - Trap Sax Beat (Kathys Waltz)|Nish - Trap Sax Beat (Kathys Waltz)]] · 2:28
+- **** [[../songs/00066 - Nujabes - luv (sic.) pt 3   [ft.shing02]|Nujabes - luv (sic.) pt 3   [ft.shing02]]] · 5:45
+- **** [[../songs/00067 - Ordinary Pleasure|Ordinary Pleasure]] · 3:51
+- **** [[../songs/00068 - Owl City - Fireflies (Lyrics)|Owl City - Fireflies (Lyrics)]] · 3:44
+- **** [[../songs/00069 - Pogo - Living Island|Pogo - Living Island]] · 3:35
+- **** [[../songs/00070 - Polyrhythm Addicts - Motion 2000 (DJ Spinna Instrumental) (1999)|Polyrhythm Addicts - Motion 2000 (DJ Spinna Instrumental) (1999)]] · 3:38
+- **** [[../songs/00071 - Porter Robinson - Goodbye To A World (Official Audio)|Porter Robinson - Goodbye To A World (Official Audio)]] · 5:30
+- **** [[../songs/00072 - RYLLZ - Nemesis|RYLLZ - Nemesis]] · 2:41
+- **** [[../songs/00073 - Raekwon   I Got Money ft  A$AP Rocky [nSWxwHzUyI8]|Raekwon   I Got Money ft  A$AP Rocky [nSWxwHzUyI8]]] · 3:22
+- **** [[../songs/00074 - Raf (feat. A$AP Rocky, Playboi Carti, Quavo, Lil Uzi Vert & Frank Ocean)|Raf (feat. A$AP Rocky, Playboi Carti, Quavo, Lil Uzi Vert & Frank Ocean)]] · 2:28
+- **** [[../songs/00075 - Ray Dalton - In My Bones (Official Video)|Ray Dalton - In My Bones (Official Video)]] · 3:10
+- **** [[../songs/00076 - Recording 1-20-25, 9.34.41 PM|Recording 1-20-25, 9.34.41 PM]] · 2:11:30
+- **** [[../songs/00077 - Recording 4-17-25, 3.52.02 PM.m4a.R|Recording 4-17-25, 3.52.02 PM.m4a.R]] · 2:28
+- **** [[../songs/00078 - Redfoo - New Thang (Lyrics)|Redfoo - New Thang (Lyrics)]] · 3:47
+- **** [[../songs/00079 - SHAUN feat. Conor Maynard - Way Back Home (Lyrics) Sam Feldt Edit|SHAUN feat. Conor Maynard - Way Back Home (Lyrics) Sam Feldt Edit]] · 3:12
+- **** [[../songs/00080 - SO BE IT - VIRTUAL DJ WORKFLOW BBOY FINAL|SO BE IT - VIRTUAL DJ WORKFLOW BBOY FINAL]] · 0:53
+- **** [[../songs/00081 - SO BE IT - VIRTUAL DJ WORKFLOW BBOY FINAL 2|SO BE IT - VIRTUAL DJ WORKFLOW BBOY FINAL 2]] · 0:53
+- **** [[../songs/00082 - SWEET 'N SPICY - Produced by Tim Andria (Bboy Tim)|SWEET 'N SPICY - Produced by Tim Andria (Bboy Tim)]] · 28:56
+- **** [[../songs/00083 - Smoothie|Smoothie]] · 1:56
+- **** [[../songs/00084 - So Cute_Lopu|So Cute_Lopu]] · 3:05
+- **** [[../songs/00085 - Song|Song]] · 2:38
+- **** [[../songs/00086 - SoulChef - Write This Down (Feat. Nieve)|SoulChef - Write This Down (Feat. Nieve)]] · 3:10
+- **** [[../songs/00087 - Sound Research #1 _ SEASON 2025 _ @WAVELENGTH RADIO|Sound Research #1 | SEASON 2025 | @WAVELENGTH RADIO]] · 1:06:01 · @WAVELENGTH RADIO
+- **** [[../songs/00088 - Sounds Good Series Vol. 1-781781926|Sounds Good Series Vol. 1-781781926]] · 30:16
+- **** [[../songs/00089 - Soundtrap _3 Splice.mp3|Soundtrap _3 Splice.mp3]] · 4:30
+- **** [[../songs/00090 - Stolen Dance|Stolen Dance]] · 5:13
+- **** [[../songs/00091 - Stro Elliot - Soul II Stro|Stro Elliot - Soul II Stro]] · 3:01
+- **** [[../songs/00092 - Sweet n Spicy by Tim Andria|Sweet n Spicy by Tim Andria]] · 28:56
+- **** [[../songs/00093 - TOUCHED THE SKY (feat. Mia Tuttavilla & Triple X Da Ghost) [Apple Music Live]|TOUCHED THE SKY (feat. Mia Tuttavilla & Triple X Da Ghost) [Apple Music Live]]] · 3:05
+- **** [[../songs/00094 - Tame Impala - The Less I Know The Better (Official Audio)|Tame Impala - The Less I Know The Better (Official Audio)]] · 3:37
+- **** [[../songs/00095 - Tell Me|Tell Me]] · 2:51
+- **** [[../songs/00096 - The Less I Know the Sexy Back|The Less I Know the Sexy Back]] · 3:43
+- **** [[../songs/00097 - Tokyo Ghoul Opening Theme Unravel|Tokyo Ghoul Opening Theme Unravel]] · 1:46
+- **** [[../songs/00098 - Tom Rosenthal - DRIFT ALONG SMALL WORLD (Official Video) (1)|Tom Rosenthal - DRIFT ALONG SMALL WORLD (Official Video) (1)]] · 2:52
+- **** [[../songs/00099 - Tom Rosenthal - For You To Be Here (Official Music Video)|Tom Rosenthal - For You To Be Here (Official Music Video)]] · 2:48
+- **** [[../songs/00100 - Twenty One Pilots - Stressed Out (Tomsize Remix)|Twenty One Pilots - Stressed Out (Tomsize Remix)]] · 3:44
+- **** [[../songs/00101 - Type Cooper|Type Cooper]] · 41:18
+- **** [[../songs/00102 - UYAH! (feat. Imbongi Yosizi) [Apple Music Live]|UYAH! (feat. Imbongi Yosizi) [Apple Music Live]]] · 2:29
+- **** [[../songs/00103 - Understanding Capitalism_ Competition, Conflict, Crises, Change|Understanding Capitalism_ Competition, Conflict, Crises, Change]] · 32:38
+- **** [[../songs/00104 - Unknown Brain - Say Goodbye (Lyrics) ft. Marvin Divine|Unknown Brain - Say Goodbye (Lyrics) ft. Marvin Divine]] · 3:50
+- **** [[../songs/00105 - Unknown Brain - Why Do I (feat. Bri Tolani) (Lyrics Video)|Unknown Brain - Why Do I (feat. Bri Tolani) (Lyrics Video)]] · 3:44
+- **** [[../songs/00106 - Untitled_A01|Untitled_A01]] · 31:39
+- **** [[../songs/00107 - Untitled_A02|Untitled_A02]] · 31:39
+- **** [[../songs/00108 - audio1686220351|audio1686220351]] · 38:47
+- **** [[../songs/00109 - blackbear - fashion week (it's different remix)|blackbear - fashion week (it's different remix)]] · 2:35
+- **** [[../songs/00110 - buttercup-taz-conley-musicbed|buttercup-taz-conley-musicbed]] · 2:23
+- **** [[../songs/00111 - crystal waters- gypsy woman (shes homeless) slowedreverb tiktok version|crystal waters- gypsy woman (shes homeless) slowedreverb tiktok version]] · 4:21
+- **** [[../songs/00112 - dj set mix 06_12_2025|dj set mix 06_12_2025]] · 55:09
+- **** [[../songs/00113 - electric love - borns lyrics|electric love - borns lyrics]] · 3:40
+- **** [[../songs/00114 - hwasa 화사 -|hwasa 화사 -]] · 3:56
+- **** [[../songs/00115 - i'm not perfect (feat. Shiloh)|i'm not perfect (feat. Shiloh)]] · 2:08
+- **** [[../songs/00116 - just breaks - 04172025 (clean edit)|just breaks - 04172025 (clean edit)]] · 2:28
+- **** [[../songs/00117 - just breaks - 04172025 (clean edit).m4a.R|just breaks - 04172025 (clean edit).m4a.R]] · 2:28
+- **** [[../songs/00118 - lovelytheband - broken (Lyrics) i like that you're broken broken like me|lovelytheband - broken (Lyrics) i like that you're broken broken like me]] · 3:33
+- **** [[../songs/00119 - m to the b (official video)|m to the b (official video)]] · 2:17
+- **** [[../songs/00120 - mad at disney - salem ilese (LLusion lofi remix)|mad at disney - salem ilese (LLusion lofi remix)]] · 1:54
+- **** [[../songs/00121 - mxmtoon prom dress (Lyrics)|mxmtoon prom dress (Lyrics)]] · 3:17
+- **** [[../songs/00122 - not-today-wendy-child-musicbed|not-today-wendy-child-musicbed]] · 3:08
+- **** [[../songs/00123 - oldie real one|oldie real one]] · 2:18
+- **** [[../songs/00124 - oldie real one DEMO CUTTED OUTRO|oldie real one DEMO CUTTED OUTRO]] · 4:03
+- **** [[../songs/00125 - oldie real one slowed 834|oldie real one slowed 834]] · 4:08
+- **** [[../songs/00126 - oldie real one slowrd more|oldie real one slowrd more]] · 4:18
+- **** [[../songs/00127 - oldie skrskrr 83 bez outra|oldie skrskrr 83 bez outra]] · 4:12
+- **** [[../songs/00128 - peachy! falling for you (ft. mxmtoon) (lyrics)|peachy! falling for you (ft. mxmtoon) (lyrics)]] · 2:06
+- **** [[../songs/00129 - reflection eternal|reflection eternal]] · 4:17
+- **** [[../songs/00130 - roddy ricch - the box (sapientdream lofi chill beats to study and vibe to bootleg)-vY5_eqsu8D4|roddy ricch - the box (sapientdream lofi chill beats to study and vibe to bootleg)-vY5_eqsu8D4]] · 3:18
+- **** [[../songs/00131 - sapientdream - Pastlives (lyrics)|sapientdream - Pastlives (lyrics)]] · 2:33
+- **** [[../songs/00132 - sapientdream - stay|sapientdream - stay]] · 1:49
+- **** [[../songs/00133 - sapientdream - walls|sapientdream - walls]] · 2:34
+- **** [[../songs/00134 - saweetie - tap in (lofi remix)|saweetie - tap in (lofi remix)]] · 2:12
+- **** [[../songs/00135 - shinobi - Dead Wrong ft. Biggie Smalls|shinobi - Dead Wrong ft. Biggie Smalls]] · 2:04
+- **** [[../songs/00136 - songfrommaxstream - BASS MAIN|songfrommaxstream - BASS MAIN]] · 2:45
+- **** [[../songs/00137 - songfrommaxstream - BASS2|songfrommaxstream - BASS2]] · 2:45
+- **** [[../songs/00138 - songfrommaxstream - CHOPS|songfrommaxstream - CHOPS]] · 2:45
+- **** [[../songs/00139 - songfrommaxstream - DOECHII|songfrommaxstream - DOECHII]] · 2:45
+- **** [[../songs/00140 - songfrommaxstream - DRUMS|songfrommaxstream - DRUMS]] · 2:45
+- **** [[../songs/00141 - songfrommaxstream - SKEPTA|songfrommaxstream - SKEPTA]] · 2:45
+- **** [[../songs/00142 - songfrommaxstream - SYNTH PEDAL|songfrommaxstream - SYNTH PEDAL]] · 2:45
+- **** [[../songs/00143 - songfrommaxstream - SYNTHS PADS|songfrommaxstream - SYNTHS PADS]] · 2:45
+- **** [[../songs/00144 - songfrommaxstream - SYNTHS STABS|songfrommaxstream - SYNTHS STABS]] · 2:45
+- **** [[../songs/00145 - tamborine_80bpm_4-4time_301beats_stereo_elyXAg|tamborine_80bpm_4-4time_301beats_stereo_elyXAg]] · 3:45
+- **** [[../songs/00146 - the new sweet groove|the new sweet groove]] · 3:41
+- **** [[../songs/00147 - wavelength 11-28-25|wavelength 11-28-25]] · 58:56
+- **** [[../songs/00148 - wild-over-you-warcub-musicbed|wild-over-you-warcub-musicbed]] · 3:52
+- **** [[../songs/00149 - yama - a.m.321 (Official Video)|yama - a.m.321 (Official Video)]] · 3:25
+- **** [[../songs/00150 - 別,千萬別 [_oknndbrYrE]|別,千萬別 [_oknndbrYrE]]] · 4:08
+- **** [[../songs/00151 - 旅途 [gQGGlTAdChE]|旅途 [gQGGlTAdChE]]] · 4:28
+- **** [[../songs/00152 - 活著 [vCAApDvRpXs]|活著 [vCAApDvRpXs]]] · 4:08
+- **** [[../songs/00153 - ＂Imaginary Radio＂ c⧸o Virgil Abloh™ - Episode 7|＂Imaginary Radio＂ c⧸o Virgil Abloh™ - Episode 7]] · 2:00:02
+- **** [[../songs/00154 - ＂Imaginary Radio＂ c⧸o Virgil Abloh™ - Episode 7 [1158719305]|＂Imaginary Radio＂ c⧸o Virgil Abloh™ - Episode 7 [1158719305]]] · 2:00:02
+
+*Apple Music Library export — 2026-05-29*

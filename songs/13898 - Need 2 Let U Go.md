@@ -1,0 +1,30 @@
+---
+{
+  "name": "Need 2 Let U Go",
+  "artist": "Dean Blunt",
+  "album": "The Redeemer",
+  "year": 2013,
+  "genre": "Alternative",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:34",
+  "track": "10/19",
+  "composer": "Dean Blunt",
+  "plays": 1,
+  "skip_count": 1,
+  "release_date": "2013-04-30",
+  "added_date": "2024-09-13"
+}
+---
+
+# Need 2 Let U Go
+
+**[[../artists/Dean Blunt|Dean Blunt]]** · **[[../albums/The Redeemer|The Redeemer]]** (2013)
+
+Duration: 2:34  
+Genre: Alternative  
+Composer: Dean Blunt  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

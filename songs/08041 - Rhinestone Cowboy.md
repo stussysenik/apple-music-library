@@ -1,0 +1,25 @@
+---
+{
+  "name": "Rhinestone Cowboy",
+  "artist": "Madvillain",
+  "album": "Madvillainy Instrumentals",
+  "year": 2004,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:57",
+  "track": "17/17",
+  "release_date": "2004-03-19",
+  "added_date": "2025-10-11"
+}
+---
+
+# Rhinestone Cowboy
+
+**[[../artists/Madvillain|Madvillain]]** · **[[../albums/Madvillainy Instrumentals|Madvillainy Instrumentals]]** (2004)
+
+Duration: 3:57  
+Genre: Hip-Hop/Rap  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

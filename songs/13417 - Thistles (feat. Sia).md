@@ -1,0 +1,30 @@
+---
+{
+  "name": "Thistles (feat. Sia)",
+  "artist": "Zero 7",
+  "album": "The Garden (Special Edition)",
+  "year": 2006,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:38",
+  "track": "14/23",
+  "plays": 1,
+  "skip_count": 1,
+  "loved": true,
+  "release_date": "2006-05-15",
+  "added_date": "2025-06-11"
+}
+---
+
+# Thistles (feat. Sia)
+
+**[[../artists/Zero 7|Zero 7]]** · **[[../albums/The Garden (Special Edition)|The Garden (Special Edition)]]** (2006)
+
+Duration: 3:38  
+Genre: Electronic  
+Plays: 1  
+Favorited  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]]
+
+*Apple Music Library export — 2026-05-29*

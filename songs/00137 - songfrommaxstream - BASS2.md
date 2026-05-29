@@ -1,0 +1,19 @@
+---
+{
+  "name": "songfrommaxstream - BASS2",
+  "kind": "WAV audio file",
+  "duration": "2:45",
+  "skip_count": 1,
+  "added_date": "2025-06-20"
+}
+---
+
+# songfrommaxstream - BASS2
+
+**[[../artists/_Unknown Artist|_Unknown Artist]]** · **[[../albums/_Singles & Loose|_Singles & Loose]]**
+
+Duration: 2:45  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Downloaded|Downloaded]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,29 @@
+---
+{
+  "name": "Man of the Hour",
+  "artist": "Dizzee Rascal",
+  "album": "Raskit",
+  "year": 2017,
+  "genre": "R&B/Soul",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:54",
+  "track": "16/16",
+  "composer": "Dylan Mills & Ronald LaTour",
+  "skip_count": 1,
+  "explicit": true,
+  "release_date": "2017-07-21",
+  "added_date": "2024-06-25"
+}
+---
+
+# Man of the Hour
+
+**[[../artists/Dizzee Rascal|Dizzee Rascal]]** · **[[../albums/Raskit|Raskit]]** (2017)
+
+Duration: 3:54  
+Genre: R&B/Soul  
+Composer: Dylan Mills & Ronald LaTour  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,26 @@
+---
+{
+  "name": "So Staten (feat. Hanz On, Hue Hef)",
+  "artist": "Method Man",
+  "album": "The Meth Lab",
+  "year": 2015,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:43",
+  "track": "18/36",
+  "skip_count": 1,
+  "release_date": "2015-08-21",
+  "added_date": "2024-08-13"
+}
+---
+
+# So Staten (feat. Hanz On, Hue Hef)
+
+**[[../artists/Method Man|Method Man]]** · **[[../albums/The Meth Lab|The Meth Lab]]** (2015)
+
+Duration: 3:43  
+Genre: Hip-Hop/Rap  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

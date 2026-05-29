@@ -1,0 +1,28 @@
+---
+{
+  "name": "Préludes / Book 2, L. 123 - Feux d'artifice",
+  "artist": "Dan Golding",
+  "album": "Untitled Goose Game (Original Soundtrack)",
+  "year": 2020,
+  "genre": "Soundtrack",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:24",
+  "track": "6/14",
+  "composer": "Claude Debussy",
+  "skip_count": 1,
+  "release_date": "2020-03-27",
+  "added_date": "2025-12-25"
+}
+---
+
+# Préludes / Book 2, L. 123 - Feux d'artifice
+
+**[[../artists/Dan Golding|Dan Golding]]** · **[[../albums/Untitled Goose Game (Original Soundtrack)|Untitled Goose Game (Original Soundtrack)]]** (2020)
+
+Duration: 4:24  
+Genre: Soundtrack  
+Composer: Claude Debussy  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

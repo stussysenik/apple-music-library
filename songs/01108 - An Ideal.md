@@ -1,0 +1,30 @@
+---
+{
+  "name": "An Ideal",
+  "artist": "Li Ronghao",
+  "album": "An Ideal",
+  "year": 2016,
+  "genre": "Mandopop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:49",
+  "track": "3/11",
+  "composer": "Li Ronghao",
+  "plays": 1,
+  "skip_count": 1,
+  "release_date": "2016-01-22",
+  "added_date": "2026-01-24"
+}
+---
+
+# An Ideal
+
+**[[../artists/Li Ronghao|Li Ronghao]]** · **[[../albums/An Ideal|An Ideal]]** (2016)
+
+Duration: 3:49  
+Genre: Mandopop  
+Composer: Li Ronghao  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

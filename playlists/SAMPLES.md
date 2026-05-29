@@ -1,0 +1,107 @@
+---
+type: playlist
+---
+
+# SAMPLES
+
+97 tracks
+
+- [[../songs/00303 - Llorarás|Llorarás]] · [[../artists/Dimensión Latina|Dimensión Latina]] · 3:48
+- [[../songs/00363 - Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)|Xxplosive (feat. Hittman, Six-Two, Nate Dogg & Kurupt)]] · [[../artists/Dr. Dre|Dr. Dre]] · 3:35
+- [[../songs/00683 - Jacqueline|Jacqueline]] · [[../artists/Leroi Conroy|Leroi Conroy]] · 2:30
+- [[../songs/00840 - Come Live With Me|Come Live With Me]] · [[../artists/Dorothy Ashby|Dorothy Ashby]] · 2:37
+- [[../songs/00889 - I Can't Stop Loving You|I Can't Stop Loving You]] · [[../artists/Kem|Kem]] · 5:23
+- [[../songs/01224 - Never Ending|Never Ending]] · [[../artists/Rihanna|Rihanna]] · 3:22
+- [[../songs/01351 - SWIM|SWIM]] · [[../artists/BTS|BTS]] · 2:39
+- [[../songs/01689 - Self Luh|Self Luh]] · [[../artists/Mach-Hommy|Mach-Hommy]] · 3:34
+- [[../songs/01977 - The Sea|The Sea]] · [[../artists/Morcheeba|Morcheeba]] · 5:48
+- [[../songs/02102 - 3x|3x]] · [[../artists/Jim Legxacy & Dave|Jim Legxacy & Dave]] · 2:40
+- [[../songs/02132 - (They Long to Be) Close to You|(They Long to Be) Close to You]] · [[../artists/Isaac Hayes|Isaac Hayes]] · 9:04
+- [[../songs/02327 - Kudu|Kudu]] · [[../artists/Eddie Henderson|Eddie Henderson]] · 6:07
+- [[../songs/02383 - The Sidewinder (Remastered 1999_Rudy Van Gelder Edition)|The Sidewinder (Remastered 1999/Rudy Van Gelder Edition)]] · [[../artists/Lee Morgan|Lee Morgan]] · 10:25
+- [[../songs/02530 - Rivi|Rivi]] · [[../artists/Benny the Butcher & DJ Green Lantern|Benny the Butcher & DJ Green Lantern]] · 3:36
+- [[../songs/02543 - House Money|House Money]] · [[../artists/Baby Keem|Baby Keem]] · 3:15
+- [[../songs/02672 - Cha Cha Cha|Cha Cha Cha]] · [[../artists/GloRilla, Fivio Foreign & CMG The Label|GloRilla, Fivio Foreign & CMG The Label]] · 3:31
+- [[../songs/02771 - Slow Down|Slow Down]] · [[../artists/Patchwork Inc. & Michael Damani|Patchwork Inc. & Michael Damani]] · 3:16
+- [[../songs/03141 - Abduction|Abduction]] · [[../artists/Conductor Williams|Conductor Williams]] · 1:58
+- [[../songs/03237 - How Can I Not Know What I Need Right Now|How Can I Not Know What I Need Right Now]] · [[../artists/Charli xcx|Charli xcx]] · 2:37
+- [[../songs/03380 - Forever Weekend (feat. Kate White)|Forever Weekend (feat. Kate White)]] · [[../artists/Mr Joseph|Mr Joseph]] · 5:58
+- [[../songs/03457 - Silver Fox|Silver Fox]] · [[../artists/RJD2|RJD2]] · 3:31
+- [[../songs/03659 - Outro (Sommore)|Outro (Sommore)]] · [[../artists/Trina|Trina]] · 0:21
+- [[../songs/03671 - BUSS HER UP|BUSS HER UP]] · [[../artists/Baby Keem|Baby Keem]] · 2:19
+- [[../songs/03861 - NO TRESPASSING|NO TRESPASSING]] · [[../artists/A$AP Rocky|A$AP Rocky]] · 3:15
+- [[../songs/03870 - SWAT TEAM|SWAT TEAM]] · [[../artists/A$AP Rocky|A$AP Rocky]] · 3:12
+- [[../songs/03914 - 1 of 1|1 of 1]] · [[../artists/Smoke DZA & Pete Rock|Smoke DZA & Pete Rock]] · 2:17
+- [[../songs/03968 - Go Legend (feat. Travis Scott)|Go Legend (feat. Travis Scott)]] · [[../artists/Big Sean & Metro Boomin|Big Sean & Metro Boomin]] · 4:28
+- [[../songs/03995 - Guilty Gear ☪|Guilty Gear ☪]] · [[../artists/Devon Hendryx|Devon Hendryx]] · 5:43
+- [[../songs/03996 - Dreaming|Dreaming]] · [[../artists/Taylor Williams & Leroi Conroy|Taylor Williams & Leroi Conroy]] · 2:50
+- [[../songs/04004 - A Garden of Peace|A Garden of Peace]] · [[../artists/Lonnie Liston Smith|Lonnie Liston Smith]] · 3:08
+- [[../songs/04244 - Absent|Absent]] · [[../artists/S.H.E|S.H.E]] · 4:32
+- [[../songs/04701 - Tiara St|Tiara St]] · [[../artists/S. Fidelity, K, Le Maestro & Aspene|S. Fidelity, K, Le Maestro & Aspene]] · 3:28
+- [[../songs/04908 - Freedom Got a Shotgun (Instrumental)|Freedom Got a Shotgun (Instrumental)]] · [[../artists/Movement Ex|Movement Ex]] · 5:18
+- [[../songs/04924 - Friendly Pressure (Album Version)|Friendly Pressure (Album Version)]] · [[../artists/Jhelisa|Jhelisa]] · 6:08
+- [[../songs/05449 - Ain't No Sunshine|Ain't No Sunshine]] · [[../artists/Michael Jackson|Michael Jackson]] · 4:12
+- [[../songs/05564 - Venom|Venom]] · [[../artists/Little Simz|Little Simz]] · 2:34
+- [[../songs/05574 - The Upside|The Upside]] · [[../artists/Kid Rock|Kid Rock]] · 5:04
+- [[../songs/05638 - Delt with the B______t|Delt with the B******t]] · [[../artists/Prodigy|Prodigy]] · 3:22
+- [[../songs/05667 - Aquarian Moon|Aquarian Moon]] · [[../artists/Bobby Hutcherson|Bobby Hutcherson]] · 7:43
+- [[../songs/05822 - Saturday Love (feat. Alexander O'Neal)|Saturday Love (feat. Alexander O'Neal)]] · [[../artists/Cherrelle & Alexander O'Neal|Cherrelle & Alexander O'Neal]] · 6:30
+- [[../songs/06167 - I Know Different (Instrumental)|I Know Different (Instrumental)]] · [[../artists/The Troyes|The Troyes]] · 2:33
+- [[../songs/06240 - I'll Be Around (feat. Timbaland) [Radio Mix]|I'll Be Around (feat. Timbaland) [Radio Mix]]] · [[../artists/CeeLo Green & Timbaland|CeeLo Green & Timbaland]] · 3:41
+- [[../songs/06251 - I'm Gonna Love You Just a Little More Baby|I'm Gonna Love You Just a Little More Baby]] · [[../artists/Barry White|Barry White]] · 7:11
+- [[../songs/06299 - California Dreamin' (Single)|California Dreamin' (Single)]] · [[../artists/The Mamas & The Papas|The Mamas & The Papas]] · 2:42
+- [[../songs/06376 - You Wish|You Wish]] · [[../artists/Nightmares On Wax|Nightmares On Wax]] · 3:29
+- [[../songs/07236 - Pistachios|Pistachios]] · [[../artists/Brent Faiyaz|Brent Faiyaz]] · 3:09
+- [[../songs/07314 - Phase.1|Phase.1]] · [[../artists/Bawo|Bawo]] · 3:07
+- [[../songs/07342 - Look What the Cat Dragged In|Look What the Cat Dragged In]] · [[../artists/Giggs|Giggs]] · 2:33
+- [[../songs/07367 - If I Should Die Tonight (Unedited Version)|If I Should Die Tonight (Unedited Version)]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 4:01
+- [[../songs/07458 - You Can Be What You Wanna Be|You Can Be What You Wanna Be]] · [[../artists/Dexter Wansel|Dexter Wansel]] · 5:03
+- [[../songs/08310 - Homemade Dynamite|Homemade Dynamite]] · [[../artists/Lorde|Lorde]] · 3:09
+- [[../songs/08466 - Baggy Eyes|Baggy Eyes]] · [[../artists/Milt Jackson|Milt Jackson]] · 2:28
+- [[../songs/08467 - Baggy's Blues (Bobbin' With Robbin)|Baggy's Blues (Bobbin' With Robbin)]] · [[../artists/Milt Jackson|Milt Jackson]] · 2:46
+- [[../songs/08565 - Above the Clouds|Above the Clouds]] · [[../artists/Gang Starr|Gang Starr]] · 3:41
+- [[../songs/08805 - Thème Djalti (feat. Aïda Guéchoud)|Thème Djalti (feat. Aïda Guéchoud)]] · [[../artists/Ahmed Malek|Ahmed Malek]] · 5:27
+- [[../songs/08822 - I Wanna Know|I Wanna Know]] · [[../artists/Joe|Joe]] · 4:56
+- [[../songs/08916 - Chewing Gum (feat. A$AP Rocky & Project Pat)|Chewing Gum (feat. A$AP Rocky & Project Pat)]] · [[../artists/Blood Orange|Blood Orange]] · 4:23
+- [[../songs/09239 - Sail Away Freestyle|Sail Away Freestyle]] · [[../artists/Loyle Carner|Loyle Carner]] · 4:16
+- [[../songs/09367 - Who Can I Run To|Who Can I Run To]] · [[../artists/Xscape|Xscape]] · 3:36
+- [[../songs/09432 - Nautilus|Nautilus]] · [[../artists/Bob James|Bob James]] · 5:05
+- [[../songs/09704 - joycelyn's dance|joycelyn's dance]] · [[../artists/berlioz|berlioz]] · 3:18
+- [[../songs/10978 - Ring My Bell|Ring My Bell]] · [[../artists/Anita Ward|Anita Ward]] · 8:11
+- [[../songs/10991 - Cortt|Cortt]] · [[../artists/The Hellp|The Hellp]] · 4:11
+- [[../songs/11349 - Le 65Isme|Le 65Isme]] · [[../artists/Buck 65|Buck 65]] · 3:49
+- [[../songs/11556 - Marcus|Marcus]] · [[../artists/Drift Rd|Drift Rd]] · 5:13
+- [[../songs/11964 - Knocks Me Off My Feet|Knocks Me Off My Feet]] · [[../artists/Stevie Wonder|Stevie Wonder]] · 3:36
+- [[../songs/12192 - Karma Chameleon (Remastered 2002)|Karma Chameleon (Remastered 2002)]] · [[../artists/Culture Club|Culture Club]] · 4:16
+- [[../songs/12722 - Spinning Wheel|Spinning Wheel]] · [[../artists/The Moog Machine|The Moog Machine]] · 3:22
+- [[../songs/12925 - Vato (Featuring B-Real)|Vato (Featuring B-Real)]] · [[../artists/Snoop Dogg featuring B-Real|Snoop Dogg featuring B-Real]] · 4:44
+- [[../songs/12962 - Monster|Monster]] · [[../artists/Lil Wayne|Lil Wayne]] · 5:13
+- [[../songs/13043 - Blue Ocean Floor|Blue Ocean Floor]] · [[../artists/Justin Timberlake|Justin Timberlake]] · 7:22
+- [[../songs/13149 - Every Morning|Every Morning]] · [[../artists/Sugar Ray|Sugar Ray]] · 3:40
+- [[../songs/13403 - Fourty Days|Fourty Days]] · [[../artists/Sound Directions|Sound Directions]] · 5:08
+- [[../songs/13426 - Brainstorming|Brainstorming]] · [[../artists/7xvethegenius, Conway the Machine & DJ Green Lantern|7xvethegenius, Conway the Machine & DJ Green Lantern]] · 3:30
+- [[../songs/13430 - The God Hour|The God Hour]] · [[../artists/A$AP ANT & A$AP Rocky|A$AP ANT & A$AP Rocky]] · 2:35
+- [[../songs/13598 - Dear God (feat. Pop Da Brown Hornet)|Dear God (feat. Pop Da Brown Hornet)]] · [[../artists/Shyheim|Shyheim]] · 4:24
+- [[../songs/13599 - Master Ma|Master Ma]] · [[../artists/Masiwei|Masiwei]] · 2:10
+- [[../songs/13600 - Mamba Flow|Mamba Flow]] · [[../artists/Masiwei|Masiwei]] · 2:51
+- [[../songs/13795 - Poor Butterfly (feat. Teddy Wilson, Bruce Mills)|Poor Butterfly (feat. Teddy Wilson, Bruce Mills)]] · [[../artists/Doug Duke, Teddy Wilson & Bruce Mills|Doug Duke, Teddy Wilson & Bruce Mills]] · 6:10
+- [[../songs/13870 - Aquarius|Aquarius]] · [[../artists/Cal Tjader|Cal Tjader]] · 3:40
+- [[../songs/14130 - Web|Web]] · [[../artists/The Roots|The Roots]] · 3:16
+- [[../songs/14589 - The Return|The Return]] · [[../artists/Sault|Sault]] · 3:00
+- [[../songs/14591 - Above the Sky|Above the Sky]] · [[../artists/Sault|Sault]] · 5:05
+- [[../songs/14647 - Angela (_Theme From Taxi_)|Angela ("Theme From Taxi")]] · [[../artists/Bob James|Bob James]] · 5:45
+- [[../songs/14647 - Angela (_Theme From Taxi_)|Angela ("Theme From Taxi")]] · [[../artists/Bob James|Bob James]] · 5:45
+- [[../songs/14650 - So Flute|So Flute]] · [[../artists/St Germain|St Germain]] · 8:27
+- [[../songs/14854 - Oh No (feat. Pharoahe Monch & Nate Dogg)|Oh No (feat. Pharoahe Monch & Nate Dogg)]] · [[../artists/Mos Def|Mos Def]] · 3:21
+- [[../songs/14913 - Glorious Ultra Panavision (skit)|Glorious Ultra Panavision (skit)]] · [[../artists/Logic|Logic]] · 1:52
+- [[../songs/15089 - OK OK|OK OK]] · [[../artists/Fred again.., Danny Brown, BEAM, PARISI & JPEGMAFIA|Fred again.., Danny Brown, BEAM, PARISI & JPEGMAFIA]] · 3:26
+- [[../songs/15546 - The Divine Chord (feat. MGMT & Johnny Marr)|The Divine Chord (feat. MGMT & Johnny Marr)]] · [[../artists/The Avalanches|The Avalanches]] · 3:07
+- [[../songs/15550 - Reflecting Light (feat. Sananda Maitreya & Vashti Bunyan)|Reflecting Light (feat. Sananda Maitreya & Vashti Bunyan)]] · [[../artists/The Avalanches|The Avalanches]] · 4:21
+- [[../songs/15626 - Wegahta’s Brother|Wegahta’s Brother]] · [[../artists/Sideshow|Sideshow]] · 2:29
+- [[../songs/15628 - Jock Box|Jock Box]] · [[../artists/The Skinny Boys|The Skinny Boys]] · 4:33
+- [[../songs/15710 - Last Forever (feat. Wyatt Waddell)|Last Forever (feat. Wyatt Waddell)]] · [[../artists/Patchwork Inc|Patchwork Inc.]] · 2:45
+- [[../songs/15797 - Rock and Roll (Could Never Hip Hop Like This), Pt. 2 [feat. Lord Finesse, Mike Shonoda, Chester Bennington, Rahzel, Qber|Rock and Roll (Could Never Hip Hop Like This), Pt. 2 [feat. Lord Finesse, Mike Shonoda, Chester Bennington, Rahzel, Qbert, Grand Wizard Theodore, Jazzy J, Knockers & Tim Meadows]]] · [[../artists/Handsome Boy Modeling School|Handsome Boy Modeling School]] · 7:16
+- [[../songs/16078 - You'll Never Walk Alone|You'll Never Walk Alone]] · [[../artists/Gerry & The Pacemakers|Gerry & The Pacemakers]] · 2:40
+- [[../songs/16117 - Inútil Paisagem|Inútil Paisagem]] · [[../artists/Zimbo Trio|Zimbo Trio]] · 2:32
+
+*Apple Music Library export — 2026-05-29*

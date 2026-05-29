@@ -1,0 +1,27 @@
+---
+{
+  "name": "Puerto Banus",
+  "artist": "The JazzMasters",
+  "album": "The Jazzmasters 4",
+  "year": 1999,
+  "genre": "Jazz",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:44",
+  "track": "5/13",
+  "plays": 3,
+  "release_date": "1999-01-01",
+  "added_date": "2023-12-31"
+}
+---
+
+# Puerto Banus
+
+**[[../artists/The JazzMasters|The JazzMasters]]** · **[[../albums/The Jazzmasters 4|The Jazzmasters 4]]** (1999)
+
+Duration: 3:44  
+Genre: Jazz  
+Plays: 3  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

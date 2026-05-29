@@ -1,0 +1,28 @@
+---
+{
+  "name": "Gramps",
+  "artist": "Ashbeck",
+  "album": "Starmix",
+  "year": 2020,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:18",
+  "track": "9/9",
+  "composer": "Ashby Kueh",
+  "explicit": true,
+  "release_date": "2020-03-27",
+  "added_date": "2024-07-07"
+}
+---
+
+# Gramps
+
+**[[../artists/Ashbeck|Ashbeck]]** · **[[../albums/Starmix|Starmix]]** (2020)
+
+Duration: 3:18  
+Genre: Hip-Hop/Rap  
+Composer: Ashby Kueh  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

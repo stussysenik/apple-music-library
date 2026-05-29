@@ -1,0 +1,110 @@
+---
+type: playlist
+---
+
+# Ambient Essentials
+
+100 tracks
+
+- [[../songs/00225 - Coda|Coda]] · [[../artists/Ryoji Ikeda|Ryoji Ikeda]] · 7:19
+- [[../songs/00412 - Morning Spirit|Morning Spirit]] · [[../artists/Pete Namlook & Tetsu Inoue|Pete Namlook & Tetsu Inoue]] · 14:02
+- [[../songs/00551 - Do While|Do While]] · [[../artists/Oval|Oval]] · 4:50
+- [[../songs/00842 - Seventh Time's a Charm|Seventh Time's a Charm]] · [[../artists/Forest Management|Forest Management]] · 4:06
+- [[../songs/00877 - You (Wind)|You (Wind)]] · [[../artists/Pete Namlook|Pete Namlook]] · 7:52
+- [[../songs/01026 - Yulquen|Yulquen]] · [[../artists/Autechre|Autechre]] · 6:37
+- [[../songs/01028 - Ambiant Otaku|Ambiant Otaku]] · [[../artists/Tetsu Inoue|Tetsu Inoue]] · 10:49
+- [[../songs/01029 - 1_1|1/1]] · [[../artists/Brian Eno|Brian Eno]] · 17:21
+- [[../songs/01030 - The Lost Day|The Lost Day]] · [[../artists/Brian Eno|Brian Eno]] · 9:12
+- [[../songs/01105 - Demeures aquatiques|Demeures aquatiques]] · [[../artists/Beatriz Ferreyra|Beatriz Ferreyra]] · 7:19
+- [[../songs/01178 - Articulate Silences, Pt. 1|Articulate Silences, Pt. 1]] · [[../artists/Stars of the Lid|Stars of the Lid]] · 5:24
+- [[../songs/01180 - The Daughters of Quiet Minds|The Daughters of Quiet Minds]] · [[../artists/Stars of the Lid|Stars of the Lid]] · 13:21
+- [[../songs/01199 - Anima (Version)|Anima (Version)]] · [[../artists/Vladislav Delay|Vladislav Delay]] · 10:10
+- [[../songs/01233 - Atmospheres Touch|Atmospheres Touch]] · [[../artists/Lucrecia Dalt|Lucrecia Dalt]] · 3:29
+- [[../songs/01522 - Iniziare|Iniziare]] · [[../artists/Alessandro Cortini|Alessandro Cortini]] · 5:42
+- [[../songs/02618 - Cascade Symmetry|Cascade Symmetry]] · [[../artists/R Beny|R Beny]] · 3:24
+- [[../songs/02668 - Cendre|Cendre]] · [[../artists/Fennesz & Ryuichi Sakamoto|Fennesz & Ryuichi Sakamoto]] · 3:09
+- [[../songs/02835 - And Then It Rained|And Then It Rained]] · [[../artists/Bing & Ruth|Bing & Ruth]] · 4:52
+- [[../songs/02892 - Talk To the Church|Talk To the Church]] · [[../artists/Gaussian Curve|Gaussian Curve]] · 2:26
+- [[../songs/03007 - Your Heart Is So Loud|Your Heart Is So Loud]] · [[../artists/Colleen|Colleen]] · 3:56
+- [[../songs/03274 - Crystal Waves II|Crystal Waves II]] · [[../artists/David Casper|David Casper]] · 6:55
+- [[../songs/03723 - Mere (Part 1)|Mere (Part 1)]] · [[../artists/Jim O'Rourke|Jim O'Rourke]] · 15:31
+- [[../songs/03992 - Disengaged|Disengaged]] · [[../artists/Grouper|Grouper]] · 4:16
+- [[../songs/04171 - Gymnopedie No.1|Gymnopedie No.1]] · [[../artists/Akira Rabelais|Akira Rabelais]] · 3:50
+- [[../songs/04173 - Boy in the Moon|Boy in the Moon]] · [[../artists/Julia Holter|Julia Holter]] · 8:19
+- [[../songs/04306 - Avril 14th (Aphex Twin) [Loscil Remix]|Avril 14th (Aphex Twin) [Loscil Remix]]] · [[../artists/Murcof & Vanessa Wagner|Murcof & Vanessa Wagner]] · 5:14
+- [[../songs/04330 - Essence|Essence]] · [[../artists/Laraaji|Laraaji]] · 29:53
+- [[../songs/04771 - Bode|Bode]] · [[../artists/Julianna Barwick|Julianna Barwick]] · 5:33
+- [[../songs/04858 - Forma 237A|Forma 237A]] · [[../artists/Forma|Forma]] · 4:22
+- [[../songs/04891 - Frame|Frame]] · [[../artists/Shuttle358|Shuttle358]] · 7:53
+- [[../songs/05168 - Matins|Matins]] · [[../artists/Sarah Davachi|Sarah Davachi]] · 8:29
+- [[../songs/05552 - CREEK|CREEK]] · [[../artists/Hiroshi Yoshimura|Hiroshi Yoshimura]] · 4:53
+- [[../songs/05703 - Going Through the Veil - Becoming a Swan|Going Through the Veil - Becoming a Swan]] · [[../artists/Joanna Brouk|Joanna Brouk]] · 14:40
+- [[../songs/06304 - Opium|Opium]] · [[../artists/Christoph De Babalon|Christoph De Babalon]] · 15:29
+- [[../songs/06467 - Romantic Threat|Romantic Threat]] · [[../artists/Pinkcourtesyphone|Pinkcourtesyphone]] · 2:57
+- [[../songs/06487 - Kaze|Kaze]] · [[../artists/Tetsu Inoue|Tetsu Inoue]] · 7:26
+- [[../songs/06516 - Aurora|Aurora]] · [[../artists/Ryuichi Sakamoto & Alva Noto|Ryuichi Sakamoto & Alva Noto]] · 8:51
+- [[../songs/06521 - Vaccination (For Thomas Mann)|Vaccination (For Thomas Mann)]] · [[../artists/Tim Hecker & Daniel Lopatin|Tim Hecker & Daniel Lopatin]] · 5:52
+- [[../songs/06526 - Lueena Coast|Lueena Coast]] · [[../artists/Iasos|Iasos]] · 4:12
+- [[../songs/06943 - Old Melody|Old Melody]] · [[../artists/Beverly Glenn-Copeland|Beverly Glenn-Copeland]] · 4:32
+- [[../songs/07143 - Königsforst 6|Königsforst 6]] · [[../artists/Gas|Gas]] · 10:18
+- [[../songs/07341 - Clouds|Clouds]] · [[../artists/Gigi Masin|Gigi Masin]] · 5:03
+- [[../songs/07852 - Music of the Air|Music of the Air]] · [[../artists/Tim Hecker|Tim Hecker]] · 4:08
+- [[../songs/08049 - Weave (2025 Remastered)|Weave (2025 Remastered)]] · [[../artists/Susumu Yokota|Susumu Yokota]] · 5:03
+- [[../songs/08497 - Ferrum|Ferrum]] · [[../artists/Chihei Hatakeyama|Chihei Hatakeyama]] · 16:13
+- [[../songs/08734 - Raamat|Raamat]] · [[../artists/Vladislav Delay|Vladislav Delay]] · 7:18
+- [[../songs/08760 - Clouds|Clouds]] · [[../artists/Hiroshi Yoshimura|Hiroshi Yoshimura]] · 5:54
+- [[../songs/08802 - Music to Fall Asleep|Music to Fall Asleep]] · [[../artists/Klimek|Klimek]] · 7:41
+- [[../songs/09161 - Laurie Spiegel|Laurie Spiegel]] · [[../artists/Christina Vantzou|Christina Vantzou]] · 5:19
+- [[../songs/09196 - November|November]] · [[../artists/Taylor Deupree|Taylor Deupree]] · 9:15
+- [[../songs/09197 - Sand and Sea|Sand and Sea]] · [[../artists/Deepchord|Deepchord]] · 6:42
+- [[../songs/09684 - Ones Atop the Unknown|Ones Atop the Unknown]] · [[../artists/Apocryphos, Atrium Carceri & Kammarheit|Apocryphos, Atrium Carceri & Kammarheit]] · 5:37
+- [[../songs/09792 - II|II]] · [[../artists/Outerspace|Outerspace]] · 2:59
+- [[../songs/09874 - 03|03]] · [[../artists/Steinbrüchel|Steinbrüchel]] · 6:36
+- [[../songs/10012 - In Accordance|In Accordance]] · [[../artists/Christopher Bissonnette|Christopher Bissonnette]] · 9:44
+- [[../songs/10013 - Firn|Firn]] · [[../artists/Thomas Köner|Thomas Köner]] · 5:34
+- [[../songs/10217 - Plays John Cassavetes 2|Plays John Cassavetes 2]] · [[../artists/Ekkehard Ehlers|Ekkehard Ehlers]] · 9:57
+- [[../songs/10286 - Final 10|Final 10]] · [[../artists/Jens-Uwe Beyer|Jens-Uwe Beyer]] · 8:02
+- [[../songs/10368 - Post Oblivion Fields|Post Oblivion Fields]] · [[../artists/Gustaf Hildebrand|Gustaf Hildebrand]] · 7:46
+- [[../songs/10560 - The Green Place, Part I|The Green Place, Part I]] · [[../artists/Steve Roach|Steve Roach]] · 31:06
+- [[../songs/10596 - Death Is Eternal Bliss|Death Is Eternal Bliss]] · [[../artists/ELEH|ELEH]] · 10:27
+- [[../songs/10606 - Garden of Paradise|Garden of Paradise]] · [[../artists/Steve Hillage|Steve Hillage]] · 23:14
+- [[../songs/10633 - Ranges (Expanded)|Ranges (Expanded)]] · [[../artists/Vainqueur|Vainqueur]] · 9:20
+- [[../songs/10664 - Raw Silk Uncut Wood|Raw Silk Uncut Wood]] · [[../artists/Laurel Halo|Laurel Halo]] · 10:00
+- [[../songs/10760 - Terrazzo (feat. Motion Graphics)|Terrazzo (feat. Motion Graphics)]] · [[../artists/Visible Cloaks|Visible Cloaks]] · 3:40
+- [[../songs/10977 - Performance Two - Part 2|Performance Two - Part 2]] · [[../artists/Terry Riley|Terry Riley]] · 22:46
+- [[../songs/11090 - Clearing|Clearing]] · [[../artists/Grouper|Grouper]] · 4:41
+- [[../songs/11335 - Voice of the Earth|Voice of the Earth]] · [[../artists/Spacetime Continuum|Spacetime Continuum]] · 9:10
+- [[../songs/11336 - Sea of Bliss|Sea of Bliss]] · [[../artists/Don Slepian|Don Slepian]] · 29:32
+- [[../songs/11387 - #1|#1]] · [[../artists/Aphex Twin|Aphex Twin]] · 7:27
+- [[../songs/11388 - #3|#3]] · [[../artists/Aphex Twin|Aphex Twin]] · 7:44
+- [[../songs/11409 - Semblance|Semblance]] · [[../artists/Siavash Amini|Siavash Amini]] · 8:46
+- [[../songs/11432 - The Second Wave - Sirens|The Second Wave - Sirens]] · [[../artists/Suzanne Ciani|Suzanne Ciani]] · 7:17
+- [[../songs/11516 - Cloudy|Cloudy]] · [[../artists/Kevin Drumm|Kevin Drumm]] · 5:18
+- [[../songs/11590 - Shut In (Part One)|Shut In (Part One)]] · [[../artists/Kevin Drumm|Kevin Drumm]] · 15:36
+- [[../songs/11820 - Polaroid|Polaroid]] · [[../artists/Leyland Kirby|Leyland Kirby]] · 8:33
+- [[../songs/11876 - Soaked|Soaked]] · [[../artists/Philip Jeck And Jacob Kirkegaard|Philip Jeck And Jacob Kirkegaard]] · 6:15
+- [[../songs/11930 - Bly|Bly]] · [[../artists/Space Afrika|Space Afrika]] · 7:10
+- [[../songs/12290 - Swarm|Swarm]] · [[../artists/Ben Frost|Ben Frost]] · 4:00
+- [[../songs/12325 - Six Marimbas|Six Marimbas]] · [[../artists/Bob Becker, Kory Grossman & Manhattan Marimba Quartet|Bob Becker, Kory Grossman & Manhattan Marimba Quartet]] · 16:19
+- [[../songs/12480 - Time We Have|Time We Have]] · [[../artists/Steve Hauschildt|Steve Hauschildt]] · 5:50
+- [[../songs/12611 - Poa Alpina|Poa Alpina]] · [[../artists/Biosphere|Biosphere]] · 4:11
+- [[../songs/12612 - Times When I Know You'll Be Sad|Times When I Know You'll Be Sad]] · [[../artists/Biosphere|Biosphere]] · 3:44
+- [[../songs/12613 - Meol|Meol]] · [[../artists/Seefeel|Seefeel]] · 5:51
+- [[../songs/12749 - Compact Disc|Compact Disc]] · [[../artists/Oval|Oval]] · 6:35
+- [[../songs/13310 - Dlp 2.1|Dlp 2.1]] · [[../artists/William Basinski|William Basinski]] · 10:50
+- [[../songs/13311 - Dlp 6|Dlp 6]] · [[../artists/William Basinski|William Basinski]] · 40:37
+- [[../songs/13357 - The Expanding Universe|The Expanding Universe]] · [[../artists/Laurie Spiegel|Laurie Spiegel]] · 28:28
+- [[../songs/13396 - Moderato Cantabile|Moderato Cantabile]] · [[../artists/Felicia Atkinson|Felicia Atkinson]] · 7:58
+- [[../songs/13850 - Juno|Juno]] · [[../artists/Harold Budd|Harold Budd]] · 8:20
+- [[../songs/14613 - Strange Wind|Strange Wind]] · [[../artists/Bing & Ruth|Bing & Ruth]] · 4:12
+- [[../songs/14701 - Freedom at the 45th Floor|Freedom at the 45th Floor]] · [[../artists/Pauline Anna Strom|Pauline Anna Strom]] · 4:34
+- [[../songs/14776 - Kyema (Intermediate States)|Kyema (Intermediate States)]] · [[../artists/Eliane Radique|Eliane Radique]] · 1:01:22
+- [[../songs/14974 - Mensis|Mensis]] · [[../artists/Yoshio Ojima|Yoshio Ojima]] · 10:26
+- [[../songs/15160 - Rivers of Sand|Rivers of Sand]] · [[../artists/Fennesz|Fennesz]] · 4:42
+- [[../songs/15161 - Ghosts and All|Ghosts and All]] · [[../artists/Sarah Davachi|Sarah Davachi]] · 8:32
+- [[../songs/15424 - Water Memory 1|Water Memory 1]] · [[../artists/Emily A. Sprague|Emily A. Sprague]] · 7:28
+- [[../songs/15656 - Alive In the Sea of Information|Alive In the Sea of Information]] · [[../artists/Emeralds|Emeralds]] · 8:01
+- [[../songs/15898 - Soon-To-Be Innocent Fun _ Let's See|Soon-To-Be Innocent Fun / Let's See]] · [[../artists/Arthur Russell|Arthur Russell]] · 9:35
+- [[../songs/16108 - Zauberberg 1|Zauberberg 1]] · [[../artists/Gas|Gas]] · 11:42
+
+*Apple Music Library export — 2026-05-29*

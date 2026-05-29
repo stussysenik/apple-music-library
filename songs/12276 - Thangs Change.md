@@ -1,0 +1,30 @@
+---
+{
+  "name": "Thangs Change",
+  "artist": "YUNGMORPHEUS",
+  "album": "States of Precarity",
+  "year": 2021,
+  "genre": "Alternative Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:39",
+  "track": "14/17",
+  "composer": "Colby Cohen Campbell",
+  "plays": 8,
+  "explicit": true,
+  "release_date": "2021-01-08",
+  "added_date": "2023-05-01"
+}
+---
+
+# Thangs Change
+
+**[[../artists/YUNGMORPHEUS|YUNGMORPHEUS]]** · **[[../albums/States of Precarity|States of Precarity]]** (2021)
+
+Duration: 1:39  
+Genre: Alternative Rap  
+Composer: Colby Cohen Campbell  
+Plays: 8  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

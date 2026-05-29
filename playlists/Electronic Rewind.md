@@ -1,0 +1,110 @@
+---
+type: playlist
+---
+
+# Electronic Rewind
+
+100 tracks
+
+- [[../songs/00322 - 1979|1979]] · [[../artists/Axel Boman|Axel Boman]] · 10:57
+- [[../songs/00578 - What's a Girl to Do|What's a Girl to Do]] · [[../artists/Fatima Yamaha|Fatima Yamaha]] · 7:26
+- [[../songs/00916 - All Around the World (Sega Bodega Remix) [feat. Desiigner & Chynna]|All Around the World (Sega Bodega Remix) [feat. Desiigner & Chynna]]] · [[../artists/Mura Masa|Mura Masa]] · 3:27
+- [[../songs/00998 - Almeria|Almeria]] · [[../artists/Everydayz & Phazz|Everydayz & Phazz]] · 2:54
+- [[../songs/00999 - Aloha (feat. Merryn Jeann)|Aloha (feat. Merryn Jeann)]] · [[../artists/Møme|Møme]] · 3:38
+- [[../songs/01056 - oh baby|oh baby]] · [[../artists/LCD Soundsystem|LCD Soundsystem]] · 5:49
+- [[../songs/01204 - Another Girl|Another Girl]] · [[../artists/Jacques Greene|Jacques Greene]] · 6:43
+- [[../songs/01270 - Say That|Say That]] · [[../artists/Toro y Moi|Toro y Moi]] · 4:44
+- [[../songs/01401 - Me Voy (feat. Mala Rodríguez)|Me Voy (feat. Mala Rodríguez)]] · [[../artists/Ibeyi|Ibeyi]] · 3:07
+- [[../songs/01524 - Awake|Awake]] · [[../artists/Tycho|Tycho]] · 4:43
+- [[../songs/01888 - Parallel Jalebi|Parallel Jalebi]] · [[../artists/Four Tet|Four Tet]] · 3:53
+- [[../songs/01966 - Vale|Vale]] · [[../artists/Bicep|Bicep]] · 4:57
+- [[../songs/02475 - Breathe This Air (feat. Purity Ring)|Breathe This Air (feat. Purity Ring)]] · [[../artists/Jon Hopkins|Jon Hopkins]] · 4:06
+- [[../songs/02790 - Chimes|Chimes]] · [[../artists/Hudson Mohawke|Hudson Mohawke]] · 3:31
+- [[../songs/03285 - They Won't See Me|They Won't See Me]] · [[../artists/The Field|The Field]] · 8:59
+- [[../songs/03492 - Natalia's Song|Natalia's Song]] · [[../artists/Zomby & ReARK|Zomby & ReARK]] · 4:03
+- [[../songs/03633 - Wildest Moments|Wildest Moments]] · [[../artists/Jessie Ware|Jessie Ware]] · 3:42
+- [[../songs/04028 - Drone Logic|Drone Logic]] · [[../artists/Daniel Avery|Daniel Avery]] · 7:09
+- [[../songs/04307 - Water Me|Water Me]] · [[../artists/FKA twigs|FKA twigs]] · 3:24
+- [[../songs/04325 - Long Distance|Long Distance]] · [[../artists/Sam Gellaitry|Sam Gellaitry]] · 3:39
+- [[../songs/04437 - Evolver Theme|Evolver Theme]] · [[../artists/Rioux|Rioux]] · 3:08
+- [[../songs/04493 - Full Circle (feat. Boxed In)|Full Circle (feat. Boxed In)]] · [[../artists/George FitzGerald|George FitzGerald]] · 4:52
+- [[../songs/04513 - Faith In Strangers|Faith In Strangers]] · [[../artists/Andy Stott|Andy Stott]] · 6:29
+- [[../songs/04541 - Falling for You|Falling for You]] · [[../artists/Martyn|Martyn]] · 9:17
+- [[../songs/04572 - Hello|Hello]] · [[../artists/Axel Boman|Axel Boman]] · 8:39
+- [[../songs/04707 - Destiny|Destiny]] · [[../artists/Pional & John Talabot|Pional & John Talabot]] · 4:53
+- [[../songs/04789 - Sleepless feat. Jezzabell Doran|Sleepless feat. Jezzabell Doran]] · [[../artists/Flume|Flume]] · 3:29
+- [[../songs/04817 - Bad Blood|Bad Blood]] · [[../artists/Nao|Nao]] · 4:00
+- [[../songs/04903 - Bubble Butt (feat. Bruno Mars, Tyga & Mystic)|Bubble Butt (feat. Bruno Mars, Tyga & Mystic)]] · [[../artists/Major Lazer|Major Lazer]] · 3:47
+- [[../songs/05194 - Hip Hop Spa|Hip Hop Spa]] · [[../artists/Fatima Al Qadiri|Fatima Al Qadiri]] · 4:24
+- [[../songs/05204 - Get It Right (Remix) [feat. MØ & GoldLink]|Get It Right (Remix) [feat. MØ & GoldLink]]] · [[../artists/Diplo|Diplo]] · 2:52
+- [[../songs/05314 - Glassbeadgames (8 Hours at Fabric Dub)|Glassbeadgames (8 Hours at Fabric Dub)]] · [[../artists/Martyn & Four Tet|Martyn & Four Tet]] · 8:01
+- [[../songs/05657 - Rewind|Rewind]] · [[../artists/Kelela|Kelela]] · 3:58
+- [[../songs/05665 - All You're Waiting For (feat. Nancy Whang)|All You're Waiting For (feat. Nancy Whang)]] · [[../artists/Classixx|Classixx]] · 4:17
+- [[../songs/06148 - I Don't Smoke|I Don't Smoke]] · [[../artists/Matias Aguayo|Matias Aguayo]] · 7:12
+- [[../songs/06209 - I Neva Seen|I Neva Seen]] · [[../artists/Galcher Lustwerk|Galcher Lustwerk]] · 4:53
+- [[../songs/06319 - Bad Kingdom|Bad Kingdom]] · [[../artists/Moderat|Moderat]] · 4:22
+- [[../songs/06403 - Loud Places (feat. Romy)|Loud Places (feat. Romy)]] · [[../artists/Jamie xx|Jamie xx]] · 4:43
+- [[../songs/06404 - I Know There's Gonna Be (Good Times) [feat. Young Thug & Popcaan]|I Know There's Gonna Be (Good Times) [feat. Young Thug & Popcaan]]] · [[../artists/Jamie xx|Jamie xx]] · 3:33
+- [[../songs/06432 - Flutes|Flutes]] · [[../artists/Hot Chip|Hot Chip]] · 7:04
+- [[../songs/06442 - Say My Name (feat. Zyra)|Say My Name (feat. Zyra)]] · [[../artists/ODESZA|ODESZA]] · 4:22
+- [[../songs/06454 - Latch|Latch]] · [[../artists/Disclosure & Sam Smith|Disclosure & Sam Smith]] · 4:16
+- [[../songs/06617 - It Makes You Forget (Itgehane) [Edit]|It Makes You Forget (Itgehane) [Edit]]] · [[../artists/Peggy Gou|Peggy Gou]] · 3:56
+- [[../songs/06654 - Forgiven|Forgiven]] · [[../artists/Jim-E Stack|Jim-E Stack]] · 2:23
+- [[../songs/06658 - Inspector Norse|Inspector Norse]] · [[../artists/Todd Terje|Todd Terje]] · 6:40
+- [[../songs/06688 - The Wilhelm Scream|The Wilhelm Scream]] · [[../artists/James Blake|James Blake]] · 4:37
+- [[../songs/06704 - Jasmine (Demo)|Jasmine (Demo)]] · [[../artists/Jai Paul|Jai Paul]] · 4:13
+- [[../songs/06866 - Busy Earnin'|Busy Earnin']] · [[../artists/Jungle|Jungle]] · 3:01
+- [[../songs/06870 - Just|Just]] · [[../artists/Bicep|Bicep]] · 6:12
+- [[../songs/07006 - Kill for Love|Kill for Love]] · [[../artists/Chromatics|Chromatics]] · 3:57
+- [[../songs/07011 - Loner|Loner]] · [[../artists/Burial|Burial]] · 7:28
+- [[../songs/07281 - Leave Me Alone (feat. Shay Lia)|Leave Me Alone (feat. Shay Lia)]] · [[../artists/KAYTRANADA|KAYTRANADA]] · 4:05
+- [[../songs/07661 - Drop The Game|Drop The Game]] · [[../artists/Flume & Chet Faker|Flume & Chet Faker]] · 3:41
+- [[../songs/07888 - Two Weeks|Two Weeks]] · [[../artists/FKA twigs|FKA twigs]] · 4:07
+- [[../songs/08008 - Made To Stray|Made To Stray]] · [[../artists/Mount Kimbie|Mount Kimbie]] · 4:46
+- [[../songs/08261 - Melba's Call (feat. Kelela)|Melba's Call (feat. Kelela)]] · [[../artists/Bok Bok|Bok Bok]] · 4:11
+- [[../songs/08392 - Bother|Bother]] · [[../artists/Les Sins|Les Sins]] · 3:44
+- [[../songs/08736 - Firefly (feat. Nao)|Firefly (feat. Nao)]] · [[../artists/Mura Masa|Mura Masa]] · 3:48
+- [[../songs/08762 - Goodthing|Goodthing]] · [[../artists/Leon Vynehall|Leon Vynehall]] · 6:24
+- [[../songs/09368 - Dance While You Shoot|Dance While You Shoot]] · [[../artists/Noga Erez|Noga Erez]] · 3:27
+- [[../songs/09439 - Juice|Juice]] · [[../artists/Lunice|Lunice]] · 3:55
+- [[../songs/09751 - Can't Do Without You|Can't Do Without You]] · [[../artists/Caribou|Caribou]] · 3:56
+- [[../songs/09798 - Retrograde|Retrograde]] · [[../artists/James Blake|James Blake]] · 3:43
+- [[../songs/09833 - Harvest Moon|Harvest Moon]] · [[../artists/Poolside|Poolside]] · 6:08
+- [[../songs/09991 - Lean On (feat. DJ Snake & MØ)|Lean On (feat. DJ Snake & MØ)]] · [[../artists/Major Lazer|Major Lazer]] · 2:56
+- [[../songs/10378 - Under|Under]] · [[../artists/Sampha|Sampha]] · 4:41
+- [[../songs/10400 - Vyzee|Vyzee]] · [[../artists/SOPHIE|SOPHIE]] · 3:22
+- [[../songs/10490 - Keep Moving|Keep Moving]] · [[../artists/Jessy Lanza|Jessy Lanza]] · 3:44
+- [[../songs/10599 - Pantalón|Pantalón]] · [[../artists/Kornél Kovács|Kornél Kovács]] · 4:21
+- [[../songs/10924 - Return|Return]] · [[../artists/Deadboy|Deadboy]] · 3:43
+- [[../songs/11052 - Only U|Only U]] · [[../artists/et aliae|et aliae]] · 3:25
+- [[../songs/11256 - California Analog Dream|California Analog Dream]] · [[../artists/Vondelpark|Vondelpark]] · 5:54
+- [[../songs/11272 - Hold On|Hold On]] · [[../artists/SBTRKT & Sampha|SBTRKT & Sampha]] · 3:26
+- [[../songs/11429 - Help Me Lose My Mind (feat. London Grammar)|Help Me Lose My Mind (feat. London Grammar)]] · [[../artists/Disclosure|Disclosure]] · 4:04
+- [[../songs/11628 - À tout à l'heure|À tout à l'heure]] · [[../artists/Bibio|Bibio]] · 4:09
+- [[../songs/11705 - Never Be Like You (feat. Kai)|Never Be Like You (feat. Kai)]] · [[../artists/Flume|Flume]] · 3:54
+- [[../songs/11881 - Fuschia|Fuschia]] · [[../artists/Dark0|Dark0]] · 4:49
+- [[../songs/11891 - Lovesick|Lovesick]] · [[../artists/Mura Masa|Mura Masa]] · 3:16
+- [[../songs/11892 - Something About You|Something About You]] · [[../artists/Hayden James|Hayden James]] · 3:45
+- [[../songs/12736 - Minipops 67 [120.2] [Source Field Mix]|Minipops 67 [120.2] [Source Field Mix]]] · [[../artists/Aphex Twin|Aphex Twin]] · 4:47
+- [[../songs/12885 - Reassuring|Reassuring]] · [[../artists/Jim-E Stack|Jim-E Stack]] · 4:43
+- [[../songs/13134 - The Curse|The Curse]] · [[../artists/JATA|JATA]] · 3:49
+- [[../songs/13257 - Electric (feat. Khalid)|Electric (feat. Khalid)]] · [[../artists/Alina Baraz|Alina Baraz]] · 4:06
+- [[../songs/13293 - Goodbye (with Soap & Skin)|Goodbye (with Soap & Skin)]] · [[../artists/Apparat|Apparat]] · 4:29
+- [[../songs/13344 - The Look|The Look]] · [[../artists/Metronomy|Metronomy]] · 4:37
+- [[../songs/14301 - I'm Sorry|I'm Sorry]] · [[../artists/Swell|Swell]] · 2:37
+- [[../songs/14334 - Thirstin'|Thirstin']] · [[../artists/Jack J|Jack J]] · 5:41
+- [[../songs/14552 - Higher Ground|Higher Ground]] · [[../artists/TNGHT|TNGHT]] · 3:19
+- [[../songs/14614 - Reach For The Dead|Reach For The Dead]] · [[../artists/Boards of Canada|Boards of Canada]] · 4:47
+- [[../songs/14773 - Artifice|Artifice]] · [[../artists/SOHN|SOHN]] · 3:17
+- [[../songs/14847 - Turn Around (Âme Remix)|Turn Around (Âme Remix)]] · [[../artists/Sailor & I|Sailor & I]] · 8:03
+- [[../songs/15060 - Fantasy|Fantasy]] · [[../artists/Alina Baraz & Galimatias|Alina Baraz & Galimatias]] · 3:38
+- [[../songs/15157 - You & I|You & I]] · [[../artists/REAL DAZE|REAL DAZE]] · 4:11
+- [[../songs/15216 - Genesis|Genesis]] · [[../artists/Grimes|Grimes]] · 4:15
+- [[../songs/15409 - Warm Pulse|Warm Pulse]] · [[../artists/Nguzunguzu|Nguzunguzu]] · 3:47
+- [[../songs/15818 - Need You Now|Need You Now]] · [[../artists/Hot Chip|Hot Chip]] · 4:45
+- [[../songs/15864 - Open|Open]] · [[../artists/Rhye|Rhye]] · 3:37
+- [[../songs/15875 - Feel Me|Feel Me]] · [[../artists/Willow|Willow]] · 7:10
+- [[../songs/15991 - XTC|XTC]] · [[../artists/DJ Koze|DJ Koze]] · 8:19
+- [[../songs/16009 - Noonside|Noonside]] · [[../artists/Yaeji|Yaeji]] · 3:25
+
+*Apple Music Library export — 2026-05-29*

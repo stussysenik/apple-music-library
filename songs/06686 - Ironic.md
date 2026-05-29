@@ -1,0 +1,26 @@
+---
+{
+  "name": "Ironic",
+  "artist": "Alanis Morissette",
+  "album": "Jagged Little Pill (2015 Remaster)",
+  "year": 1995,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:47",
+  "track": "10/12",
+  "composer": "Alanis Morissette & Glen Ballard",
+  "release_date": "1995-06-13"
+}
+---
+
+# Ironic
+
+**[[../artists/Alanis Morissette|Alanis Morissette]]** · **[[../albums/Jagged Little Pill (2015 Remaster)|Jagged Little Pill (2015 Remaster)]]** (1995)
+
+Duration: 3:47  
+Genre: Pop  
+Composer: Alanis Morissette & Glen Ballard  
+
+Playlists: [[../playlists/Made for Spatial Audio|Made for Spatial Audio]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,28 @@
+---
+{
+  "name": "Substance M",
+  "artist": "Peter Evans & Mike Pride",
+  "album": "A Window, Basically",
+  "year": 2025,
+  "genre": "Jazz",
+  "kind": "Apple Music AAC audio file",
+  "duration": "6:44",
+  "track": "4/7",
+  "composer": "Peter Evans & Mike Pride",
+  "skip_count": 1,
+  "release_date": "2025-12-05",
+  "added_date": "2025-12-13"
+}
+---
+
+# Substance M
+
+**[[../artists/Peter Evans & Mike Pride|Peter Evans & Mike Pride]]** · **[[../albums/A Window, Basically|A Window, Basically]]** (2025)
+
+Duration: 6:44  
+Genre: Jazz  
+Composer: Peter Evans & Mike Pride  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

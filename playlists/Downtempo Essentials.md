@@ -1,0 +1,110 @@
+---
+type: playlist
+---
+
+# Downtempo Essentials
+
+100 tracks
+
+- [[../songs/00579 - A Grand Love Theme|A Grand Love Theme]] · [[../artists/Kid Loco|Kid Loco]] · 4:02
+- [[../songs/00655 - 2Wicky|2Wicky]] · [[../artists/Hooverphonic|Hooverphonic]] · 4:44
+- [[../songs/00684 - Airlock Homes|Airlock Homes]] · [[../artists/Fila Brazillia|Fila Brazillia]] · 4:17
+- [[../songs/00685 - Slow Light|Slow Light]] · [[../artists/Fila Brazillia|Fila Brazillia]] · 4:19
+- [[../songs/00807 - Adore|Adore]] · [[../artists/I_Cube|I:Cube]] · 7:02
+- [[../songs/01024 - The Moon, The Sky|The Moon, The Sky]] · [[../artists/Thunderball|Thunderball]] · 5:09
+- [[../songs/01315 - Trouble from the River|Trouble from the River]] · [[../artists/Quantic|Quantic]] · 6:25
+- [[../songs/01977 - The Sea|The Sea]] · [[../artists/Morcheeba|Morcheeba]] · 5:48
+- [[../songs/02380 - The Plug (Quantic Mix)|The Plug (Quantic Mix)]] · [[../artists/Bonobo|Bonobo]] · 6:14
+- [[../songs/02478 - Stoney Street|Stoney Street]] · [[../artists/Amon Tobin|Amon Tobin]] · 5:53
+- [[../songs/02610 - Les Nuits|Les Nuits]] · [[../artists/Nightmares On Wax|Nightmares On Wax]] · 6:20
+- [[../songs/02661 - L'amour|L'amour]] · [[../artists/Rouge Rouge|Rouge Rouge]] · 4:33
+- [[../songs/03421 - Dawn Patrol|Dawn Patrol]] · [[../artists/Deejay Theory|Deejay Theory]] · 4:44
+- [[../songs/03426 - Days To Come (feat. Bajka)|Days To Come (feat. Bajka)]] · [[../artists/Bonobo|Bonobo]] · 3:49
+- [[../songs/03449 - Ghostwriter|Ghostwriter]] · [[../artists/RJD2|RJD2]] · 5:17
+- [[../songs/03459 - Work|Work]] · [[../artists/RJD2|RJD2]] · 3:41
+- [[../songs/03637 - Noctuary|Noctuary]] · [[../artists/Bonobo|Bonobo]] · 5:22
+- [[../songs/03720 - Something About Us|Something About Us]] · [[../artists/Daft Punk|Daft Punk]] · 3:52
+- [[../songs/03759 - A Walk|A Walk]] · [[../artists/Tycho|Tycho]] · 5:16
+- [[../songs/03761 - Divers|Divers]] · [[../artists/Boozoo Bajou|Boozoo Bajou]] · 5:04
+- [[../songs/04072 - Scatter|Scatter]] · [[../artists/G. Corp|G. Corp]] · 4:29
+- [[../songs/04083 - Sour Times|Sour Times]] · [[../artists/Portishead|Portishead]] · 4:12
+- [[../songs/04084 - It Could Be Sweet|It Could Be Sweet]] · [[../artists/Portishead|Portishead]] · 4:17
+- [[../songs/04085 - Glory Box|Glory Box]] · [[../artists/Portishead|Portishead]] · 5:08
+- [[../songs/04262 - Midnight In a Perfect World|Midnight In a Perfect World]] · [[../artists/DJ Shadow|DJ Shadow]] · 4:58
+- [[../songs/04416 - God Moving Over the Face of the Waters|God Moving Over the Face of the Waters]] · [[../artists/Moby|Moby]] · 7:21
+- [[../songs/04613 - 16 Megatons|16 Megatons]] · [[../artists/Funki Porcini|Funki Porcini]] · 4:17
+- [[../songs/04855 - Wednesday Night People|Wednesday Night People]] · [[../artists/Moodymann|Moodymann]] · 2:51
+- [[../songs/05131 - Definition|Definition]] · [[../artists/Kruder & Dorfmeister|Kruder & Dorfmeister]] · 5:09
+- [[../songs/05132 - High Noon|High Noon]] · [[../artists/Kruder & Dorfmeister|Kruder & Dorfmeister]] · 6:26
+- [[../songs/05459 - Stiff Jazz|Stiff Jazz]] · [[../artists/dZihan & Kamien|dZihan & Kamien]] · 5:53
+- [[../songs/06375 - In a Beautiful Place Out In the Country|In a Beautiful Place Out In the Country]] · [[../artists/Boards of Canada|Boards of Canada]] · 6:07
+- [[../songs/06376 - You Wish|You Wish]] · [[../artists/Nightmares On Wax|Nightmares On Wax]] · 3:29
+- [[../songs/06637 - Lebanese Blonde|Lebanese Blonde]] · [[../artists/Thievery Corporation|Thievery Corporation]] · 4:49
+- [[../songs/06680 - Rondo Acapricio|Rondo Acapricio]] · [[../artists/Tosca|Tosca]] · 6:13
+- [[../songs/06708 - Bohemian Sunset|Bohemian Sunset]] · [[../artists/Jazzanova|Jazzanova]] · 6:54
+- [[../songs/06901 - The Crow|The Crow]] · [[../artists/DJ Food|DJ Food]] · 6:13
+- [[../songs/06906 - Climbing Up the Walls (Zero 7 Mix)|Climbing Up the Walls (Zero 7 Mix)]] · [[../artists/Radiohead|Radiohead]] · 5:19
+- [[../songs/06930 - So Long|So Long]] · [[../artists/Mr. Scruff|Mr. Scruff]] · 4:11
+- [[../songs/07023 - Beginner's Luck|Beginner's Luck]] · [[../artists/Maribou State|Maribou State]] · 4:28
+- [[../songs/07116 - On the Dub-ble|On the Dub-ble]] · [[../artists/DJ KRUSH|DJ KRUSH]] · 5:43
+- [[../songs/07167 - Época|Época]] · [[../artists/Gotan Project|Gotan Project]] · 4:28
+- [[../songs/07168 - Santa María (Del Buen Ayre)|Santa María (Del Buen Ayre)]] · [[../artists/Gotan Project|Gotan Project]] · 5:57
+- [[../songs/07275 - Le Soleil est près de moi (Automator Remix)|Le Soleil est près de moi (Automator Remix)]] · [[../artists/Air|Air]] · 6:42
+- [[../songs/07339 - Leopold|Leopold]] · [[../artists/The Jazzual Suspects|The Jazzual Suspects]] · 4:23
+- [[../songs/07742 - Ay Ay Ay|Ay Ay Ay]] · [[../artists/dZihan & Kamien|dZihan & Kamien]] · 6:46
+- [[../songs/07883 - By Your Side|By Your Side]] · [[../artists/Sade|Sade]] · 4:34
+- [[../songs/08176 - Bath Music|Bath Music]] · [[../artists/Greyboy|Greyboy]] · 4:24
+- [[../songs/08187 - Aftermath|Aftermath]] · [[../artists/Tricky|Tricky]] · 7:38
+- [[../songs/08312 - Eple|Eple]] · [[../artists/Röyksopp|Röyksopp]] · 3:38
+- [[../songs/08313 - In Space|In Space]] · [[../artists/Röyksopp|Röyksopp]] · 3:30
+- [[../songs/08388 - Teardrop|Teardrop]] · [[../artists/Massive Attack|Massive Attack]] · 5:30
+- [[../songs/08608 - La Femme d'argent|La Femme d'argent]] · [[../artists/Air|Air]] · 7:06
+- [[../songs/08670 - Channel 1 Suite|Channel 1 Suite]] · [[../artists/The Cinematic Orchestra|The Cinematic Orchestra]] · 5:45
+- [[../songs/08757 - Insomniac Olympics|Insomniac Olympics]] · [[../artists/Blockhead|Blockhead]] · 5:06
+- [[../songs/08773 - Roygbiv|Roygbiv]] · [[../artists/Boards of Canada|Boards of Canada]] · 2:31
+- [[../songs/08803 - Stroker Ace (Instrumental)|Stroker Ace (Instrumental)]] · [[../artists/Lovage, Nathaniel Merriweather & Dan the Automator|Lovage, Nathaniel Merriweather & Dan the Automator]] · 4:36
+- [[../songs/09061 - Night Trouble|Night Trouble]] · [[../artists/Petit Biscuit|Petit Biscuit]] · 6:31
+- [[../songs/09199 - Swimming Pool|Swimming Pool]] · [[../artists/Rae & Christian|Rae & Christian]] · 5:38
+- [[../songs/09269 - California Suite|California Suite]] · [[../artists/King Kooba|King Kooba]] · 6:14
+- [[../songs/09270 - Pure & Easy|Pure & Easy]] · [[../artists/The Dining Rooms|The Dining Rooms]] · 4:36
+- [[../songs/09408 - Midnight Calling (From Vol. 1)|Midnight Calling (From Vol. 1)]] · [[../artists/Mark Farina|Mark Farina]] · 5:09
+- [[../songs/09689 - Lost In Thought|Lost In Thought]] · [[../artists/Jon Hopkins|Jon Hopkins]] · 6:16
+- [[../songs/09710 - Chocolate Elvis|Chocolate Elvis]] · [[../artists/Tosca|Tosca]] · 5:02
+- [[../songs/09994 - The Man, Pt. 1|The Man, Pt. 1]] · [[../artists/Peace Orchestra|Peace Orchestra]] · 4:45
+- [[../songs/10203 - Porcelain|Porcelain]] · [[../artists/Moby|Moby]] · 4:01
+- [[../songs/10886 - Double Drums (DJ Dsl Mix)|Double Drums (DJ Dsl Mix)]] · [[../artists/Peace Orchestra|Peace Orchestra]] · 5:29
+- [[../songs/10923 - Night over Manaus|Night over Manaus]] · [[../artists/Boozoo Bajou|Boozoo Bajou]] · 6:19
+- [[../songs/11499 - Black Baby|Black Baby]] · [[../artists/Kruder & Dorfmeister|Kruder & Dorfmeister]] · 6:18
+- [[../songs/11502 - Riders On the Storm|Riders On the Storm]] · [[../artists/Yonderboi|Yonderboi]] · 4:19
+- [[../songs/11630 - In the Waiting Line|In the Waiting Line]] · [[../artists/Zero 7 & Sophie Barker|Zero 7 & Sophie Barker]] · 4:32
+- [[../songs/12005 - Lionheart|Lionheart]] · [[../artists/Emancipator|Emancipator]] · 4:52
+- [[../songs/12119 - True Skool (feat. Roots Manuva)|True Skool (feat. Roots Manuva)]] · [[../artists/Coldcut|Coldcut]] · 3:34
+- [[../songs/12124 - 2001 Spliff Odyssey (Remastered 2022)|2001 Spliff Odyssey (Remastered 2022)]] · [[../artists/Thievery Corporation|Thievery Corporation]] · 5:07
+- [[../songs/12677 - Turtle Soup (Wagon Christ Mix)|Turtle Soup (Wagon Christ Mix)]] · [[../artists/DJ Food|DJ Food]] · 7:26
+- [[../songs/12678 - Never the Same|Never the Same]] · [[../artists/Supreme Beings of Leisure|Supreme Beings of Leisure]] · 4:03
+- [[../songs/12703 - Annanas|Annanas]] · [[../artists/Tosca|Tosca]] · 6:34
+- [[../songs/12780 - Que Sera|Que Sera]] · [[../artists/Wax Tailor|Wax Tailor]] · 2:44
+- [[../songs/13047 - Time Is the Enemy|Time Is the Enemy]] · [[../artists/Quantic|Quantic]] · 3:39
+- [[../songs/13619 - Mad About You|Mad About You]] · [[../artists/Hooverphonic|Hooverphonic]] · 3:43
+- [[../songs/13796 - The Prettiest Sea Slug|The Prettiest Sea Slug]] · [[../artists/Blockhead|Blockhead]] · 4:35
+- [[../songs/13809 - Soft Landing|Soft Landing]] · [[../artists/Ursula 1000|Ursula 1000]] · 3:33
+- [[../songs/13865 - Fixed Income|Fixed Income]] · [[../artists/DJ Shadow|DJ Shadow]] · 4:49
+- [[../songs/13866 - Six Days|Six Days]] · [[../artists/DJ Shadow|DJ Shadow]] · 4:58
+- [[../songs/13940 - All That We Perceive|All That We Perceive]] · [[../artists/Thievery Corporation|Thievery Corporation]] · 3:46
+- [[../songs/13948 - Until The Morning|Until The Morning]] · [[../artists/Thievery Corporation & Emilíana Torrini|Thievery Corporation & Emilíana Torrini]] · 3:56
+- [[../songs/14164 - Mr. White|Mr. White]] · [[../artists/Khruangbin|Khruangbin]] · 4:58
+- [[../songs/14257 - Playground Love (feat. Gordon Tracks)|Playground Love (feat. Gordon Tracks)]] · [[../artists/Air|Air]] · 3:32
+- [[../songs/14649 - Rose Rouge|Rose Rouge]] · [[../artists/St Germain|St Germain]] · 6:56
+- [[../songs/14651 - Sure Thing|Sure Thing]] · [[../artists/St Germain|St Germain]] · 6:20
+- [[../songs/14768 - You|You]] · [[../artists/The Dining Rooms|The Dining Rooms]] · 6:44
+- [[../songs/14775 - Tried|Tried]] · [[../artists/BADBADNOTGOOD & Little Dragon|BADBADNOTGOOD & Little Dragon]] · 3:32
+- [[../songs/14840 - Try Me (Album Instrumental)|Try Me (Album Instrumental)]] · [[../artists/J Boogie's Dubtronic Science|J Boogie's Dubtronic Science]] · 5:13
+- [[../songs/15096 - Your Revolution (feat. Sarah Jones)|Your Revolution (feat. Sarah Jones)]] · [[../artists/DJ Vadim|DJ Vadim]] · 4:11
+- [[../songs/15164 - Dusk You & Me|Dusk You & Me]] · [[../artists/Groove Armada|Groove Armada]] · 5:38
+- [[../songs/15165 - At the River|At the River]] · [[../artists/Groove Armada|Groove Armada]] · 6:33
+- [[../songs/15166 - The Sensual Woman|The Sensual Woman]] · [[../artists/The Herbaliser|The Herbaliser]] · 3:36
+- [[../songs/15250 - Radio Attack|Radio Attack]] · [[../artists/Prefuse 73|Prefuse 73]] · 5:15
+- [[../songs/15807 - Trigger Hippie|Trigger Hippie]] · [[../artists/Morcheeba|Morcheeba]] · 5:31
+- [[../songs/15992 - Intro|Intro]] · [[../artists/The xx|The xx]] · 2:07
+
+*Apple Music Library export — 2026-05-29*

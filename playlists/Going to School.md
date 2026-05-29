@@ -1,0 +1,114 @@
+---
+type: playlist
+---
+
+# Going to School
+
+104 tracks
+
+- [[../songs/00447 - Clap the Words|Clap the Words]] · [[../artists/ABC Kids|ABC Kids]] · 3:24
+- [[../songs/00449 - This Old Man|This Old Man]] · [[../artists/The Countdown Kids|The Countdown Kids]] · 2:15
+- [[../songs/00705 - ABC|ABC]] · [[../artists/Jackson 5|Jackson 5]] · 2:59
+- [[../songs/00757 - Connect the Dots _ Luggage Dog|Connect the Dots / Luggage Dog]] · [[../artists/Mike Phirman|Mike Phirman]] · 1:36
+- [[../songs/01805 - Good Day Sunshine (feat. Robbie Williams)|Good Day Sunshine (feat. Robbie Williams)]] · [[../artists/The Beat Bugs|The Beat Bugs]] · 1:58
+- [[../songs/01806 - The Word (feat. The Shins)|The Word (feat. The Shins)]] · [[../artists/The Beat Bugs|The Beat Bugs]] · 2:36
+- [[../songs/01931 - Hakuna Matata (From _the Lion King 1½_)|Hakuna Matata (From "the Lion King 1½")]] · [[../artists/Joseph Williams, Nathan Lane, Ernie Sabella & Jason Weaver|Joseph Williams, Nathan Lane, Ernie Sabella & Jason Weaver]] · 3:32
+- [[../songs/02400 - Born Ready (From _Marvel Rising_)|Born Ready (From "Marvel Rising")]] · [[../artists/Dove Cameron|Dove Cameron]] · 1:57
+- [[../songs/02665 - Celestial|Celestial]] · [[../artists/Ed Sheeran|Ed Sheeran]] · 3:29
+- [[../songs/02812 - Handwashing Song (Wash Your Hands!)|Handwashing Song (Wash Your Hands!)]] · [[../artists/The Wiggles|The Wiggles]] · 1:12
+- [[../songs/02956 - ABC Phonics Song|ABC Phonics Song]] · [[../artists/CoComelon|CoComelon]] · 3:37
+- [[../songs/02957 - Hello Song|Hello Song]] · [[../artists/CoComelon|CoComelon]] · 3:04
+- [[../songs/02958 - Guess the Animal Song|Guess the Animal Song]] · [[../artists/CoComelon|CoComelon]] · 3:29
+- [[../songs/03369 - The BeeeeeOOP Walk|The BeeeeeOOP Walk]] · [[../artists/Bluey|Bluey]] · 2:18
+- [[../songs/03369 - The BeeeeeOOP Walk|The BeeeeeOOP Walk]] · [[../artists/Bluey|Bluey]] · 2:18
+- [[../songs/03738 - One, Two, Buckle My Shoe|One, Two, Buckle My Shoe]] · [[../artists/Rob Cantor|Rob Cantor]] · 1:22
+- [[../songs/03739 - Make It a Mickey Morning|Make It a Mickey Morning]] · [[../artists/Felicia Barton & Mickey Mouse|Felicia Barton & Mickey Mouse]] · 1:42
+- [[../songs/03940 - Count on Me|Count on Me]] · [[../artists/Bruno Mars|Bruno Mars]] · 3:17
+- [[../songs/04234 - We Don't Talk About Bruno|We Don't Talk About Bruno]] · [[../artists/Carolina Gaitán - La Gaita, Mauro Castillo, Adassa, Rhenzy Feliz, Diane Guerrero, Stephanie Beatriz & Encanto - Cast|Carolina Gaitán - La Gaita, Mauro Castillo, Adassa, Rhenzy Feliz, Diane Guerrero, Stephanie Beatriz & Encanto - Cast]] · 3:36
+- [[../songs/04597 - Teach Me|Teach Me]] · [[../artists/The Faint|The Faint]] · 1:39
+- [[../songs/04712 - Treat People With Kindness|Treat People With Kindness]] · [[../artists/Harry Styles|Harry Styles]] · 3:17
+- [[../songs/04827 - We're Gonna Win the Game Today|We're Gonna Win the Game Today]] · [[../artists/Parry Gripp|Parry Gripp]] · 0:25
+- [[../songs/04897 - Oh, Biology (From _Freaky Friday_ the Disney Channel Original Movie)|Oh, Biology (From "Freaky Friday" the Disney Channel Original Movie)]] · [[../artists/Cozi Zuehlsdorff, Ricky He, Jennifer Laporte, Isaiah Lehtinen, Sarah Willey & Dara Reneé|Cozi Zuehlsdorff, Ricky He, Jennifer Laporte, Isaiah Lehtinen, Sarah Willey & Dara Reneé]] · 3:33
+- [[../songs/04910 - Animals Freeze Dance Song|Animals Freeze Dance Song]] · [[../artists/The Kiboomers|The Kiboomers]] · 2:12
+- [[../songs/04947 - Frogs And Birds (feat. Raffi)|Frogs And Birds (feat. Raffi)]] · [[../artists/Lindsay Munroe|Lindsay Munroe]] · 4:18
+- [[../songs/05130 - Happy (From _Despicable Me 2_)|Happy (From "Despicable Me 2")]] · [[../artists/Pharrell Williams|Pharrell Williams]] · 3:53
+- [[../songs/05307 - Give You Love (feat. Jason Derulo)|Give You Love (feat. Jason Derulo)]] · [[../artists/Jessica Mauboy|Jessica Mauboy]] · 2:54
+- [[../songs/05417 - Lines n' Angles|Lines n' Angles]] · [[../artists/GoNoodle & Blazer Fresh|GoNoodle & Blazer Fresh]] · 3:01
+- [[../songs/05418 - Don't Read Like A Robot|Don't Read Like A Robot]] · [[../artists/GoNoodle & Blazer Fresh|GoNoodle & Blazer Fresh]] · 2:54
+- [[../songs/05419 - Water Cycle|Water Cycle]] · [[../artists/GoNoodle & Blazer Fresh|GoNoodle & Blazer Fresh]] · 2:50
+- [[../songs/05420 - Think Like A Scientist|Think Like A Scientist]] · [[../artists/GoNoodle & Blazer Fresh|GoNoodle & Blazer Fresh]] · 2:32
+- [[../songs/05421 - Good Day|Good Day]] · [[../artists/Tiko|Tiko]] · 2:04
+- [[../songs/05780 - I Like Long Words|I Like Long Words]] · [[../artists/Cody, Heart, Mr. Primm, Scatter & Matt Berninger|Cody, Heart, Mr. Primm, Scatter & Matt Berninger]] · 1:08
+- [[../songs/05781 - High Fives and Handshakes|High Fives and Handshakes]] · [[../artists/Cody, Heart, Mr. Primm, Scatter & Dancer Dave|Cody, Heart, Mr. Primm, Scatter & Dancer Dave]] · 1:52
+- [[../songs/05801 - Zeroes|Zeroes]] · [[../artists/They Might Be Giants (For Kids)|They Might Be Giants (For Kids)]] · 1:06
+- [[../songs/05802 - Alphabet of Nations|Alphabet of Nations]] · [[../artists/They Might Be Giants (For Kids)|They Might Be Giants (For Kids)]] · 1:26
+- [[../songs/05803 - Meet the Elements|Meet the Elements]] · [[../artists/They Might Be Giants (For Kids)|They Might Be Giants (For Kids)]] · 3:19
+- [[../songs/05809 - Space Song|Space Song]] · [[../artists/Duggee & The Squirrels|Duggee & The Squirrels]] · 3:55
+- [[../songs/05825 - We're All in This Together|We're All in This Together]] · [[../artists/Cast of High School Musical_ The Musical_ The Series|Cast of High School Musical: The Musical: The Series]] · 3:52
+- [[../songs/06021 - How Am I Different|How Am I Different]] · [[../artists/Teeny Tiny Stevies|Teeny Tiny Stevies]] · 3:05
+- [[../songs/06031 - Collaborate|Collaborate]] · [[../artists/Teeny Tiny Stevies|Teeny Tiny Stevies]] · 2:58
+- [[../songs/06123 - Ask For Help|Ask For Help]] · [[../artists/Lindsay Munroe|Lindsay Munroe]] · 2:05
+- [[../songs/06195 - I Like To Move It|I Like To Move It]] · [[../artists/Madagascar 5|Madagascar 5]] · 3:15
+- [[../songs/06196 - Counting Song|Counting Song]] · [[../artists/Daniel Tashian|Daniel Tashian]] · 2:43
+- [[../songs/06302 - If You Try (You Can Do It) [feat. Benny Time]|If You Try (You Can Do It) [feat. Benny Time]]] · [[../artists/The Quokkas|The Quokkas]] · 2:01
+- [[../songs/06653 - Morning List|Morning List]] · [[../artists/Josh Pyke|Josh Pyke]] · 3:46
+- [[../songs/06993 - Counting Stars|Counting Stars]] · [[../artists/KIDZ BOP Kids|KIDZ BOP Kids]] · 4:08
+- [[../songs/06994 - The Greatest|The Greatest]] · [[../artists/KIDZ BOP Kids|KIDZ BOP Kids]] · 2:49
+- [[../songs/06995 - 7 Rings|7 Rings]] · [[../artists/KIDZ BOP Kids|KIDZ BOP Kids]] · 2:56
+- [[../songs/07009 - Head Shoulders Knees and Toes|Head Shoulders Knees and Toes]] · [[../artists/Nursery Rhymes|Nursery Rhymes]] · 0:45
+- [[../songs/07010 - Be Curious (feat. Jennifer Paskow)|Be Curious (feat. Jennifer Paskow)]] · [[../artists/Renee & Friends|Renee & Friends]] · 2:02
+- [[../songs/07117 - ...Baby One More Time (from Kung Fu Panda 4)|...Baby One More Time (from Kung Fu Panda 4)]] · [[../artists/Tenacious D|Tenacious D]] · 3:12
+- [[../songs/07201 - Days of the Week|Days of the Week]] · [[../artists/Lah-Lah|Lah-Lah]] · 1:53
+- [[../songs/07202 - Clickety Clack|Clickety Clack]] · [[../artists/Lah-Lah|Lah-Lah]] · 1:59
+- [[../songs/07280 - Getting Ready for School|Getting Ready for School]] · [[../artists/The Sharksons|The Sharksons]] · 1:50
+- [[../songs/07363 - Alpha Beats|Alpha Beats]] · [[../artists/Noggin|Noggin]] · 1:31
+- [[../songs/07390 - Listen To The Sounds|Listen To The Sounds]] · [[../artists/The Laurie Berkner Band|The Laurie Berkner Band]] · 2:21
+- [[../songs/07907 - Lunch Lunch Lady|Lunch Lunch Lady]] · [[../artists/Parry Gripp|Parry Gripp]] · 1:24
+- [[../songs/08540 - How Far I'll Go (Alessia Cara Version)|How Far I'll Go (Alessia Cara Version)]] · [[../artists/Alessia Cara|Alessia Cara]] · 2:55
+- [[../songs/08628 - Please Excuse Me Thank You (feat. Alanis Morissette)|Please Excuse Me Thank You (feat. Alanis Morissette)]] · [[../artists/Ziggy Marley|Ziggy Marley]] · 2:52
+- [[../songs/08629 - Shake My Sillies Out|Shake My Sillies Out]] · [[../artists/Raffi|Raffi]] · 1:05
+- [[../songs/08756 - Together|Together]] · [[../artists/Sia|Sia]] · 3:25
+- [[../songs/09271 - ABC Farm Phonics Song|ABC Farm Phonics Song]] · [[../artists/The Mik Maks|The Mik Maks]] · 5:13
+- [[../songs/09272 - Five Little Ducks|Five Little Ducks]] · [[../artists/Kidsongs|Kidsongs]] · 2:09
+- [[../songs/09273 - Them Bones|Them Bones]] · [[../artists/Kidsongs|Kidsongs]] · 3:14
+- [[../songs/09376 - Best Day of My Life|Best Day of My Life]] · [[../artists/American Authors|American Authors]] · 3:14
+- [[../songs/10355 - High Hopes|High Hopes]] · [[../artists/Panic! At the Disco|Panic! At the Disco]] · 3:10
+- [[../songs/10359 - Alphabet Boogie|Alphabet Boogie]] · [[../artists/The Kiboomers|The Kiboomers]] · 1:55
+- [[../songs/10949 - We're Going to Be Friends|We're Going to Be Friends]] · [[../artists/The Wiggles|The Wiggles]] · 2:25
+- [[../songs/11317 - Science Safety Song|Science Safety Song]] · [[../artists/T-Rex Ranch|T-Rex Ranch]] · 1:56
+- [[../songs/11411 - Elmo's Rap Alphabet|Elmo's Rap Alphabet]] · [[../artists/Elmo|Elmo]] · 1:30
+- [[../songs/11682 - The 3 R's|The 3 R's]] · [[../artists/Jack Johnson|Jack Johnson]] · 2:54
+- [[../songs/12248 - Be True to Your School|Be True to Your School]] · [[../artists/Grace VanderWaal|Grace VanderWaal]] · 2:16
+- [[../songs/12620 - Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] [feat. Freshlyground] [Single]|Waka Waka (This Time for Africa) [The Official 2010 FIFA World Cup (TM) Song] [feat. Freshlyground] [Single]]] · [[../artists/Shakira|Shakira]] · 3:22
+- [[../songs/13128 - The Counting Song|The Counting Song]] · [[../artists/The Beatbuds|The Beatbuds]] · 2:43
+- [[../songs/13152 - Fast and Slow (The Rabbit and the Turtle)|Fast and Slow (The Rabbit and the Turtle)]] · [[../artists/The Laurie Berkner Band|The Laurie Berkner Band]] · 2:26
+- [[../songs/13333 - The Duck Song|The Duck Song]] · [[../artists/The Duck|The Duck]] · 3:12
+- [[../songs/13473 - Energy|Energy]] · [[../artists/Teeny Tiny Stevies|Teeny Tiny Stevies]] · 2:32
+- [[../songs/13594 - Circle of Life|Circle of Life]] · [[../artists/Elton John|Elton John]] · 4:51
+- [[../songs/13854 - The Periodic Table Song (2018 Update)|The Periodic Table Song (2018 Update)]] · [[../artists/AsapSCIENCE|AsapSCIENCE]] · 2:44
+- [[../songs/13855 - The Pi Song (100 Digits of Π)|The Pi Song (100 Digits of Π)]] · [[../artists/AsapSCIENCE|AsapSCIENCE]] · 0:59
+- [[../songs/14074 - F Is For Friends|F Is For Friends]] · [[../artists/Trevor Daniel, Becky G & Tainy|Trevor Daniel, Becky G & Tainy]] · 2:51
+- [[../songs/14269 - When I Hear The Music Of The Orchestra|When I Hear The Music Of The Orchestra]] · [[../artists/The Wiggles & The Melbourne Symphony Orchestra|The Wiggles & The Melbourne Symphony Orchestra]] · 3:29
+- [[../songs/14397 - Science|Science]] · [[../artists/Teeny Tiny Stevies|Teeny Tiny Stevies]] · 3:40
+- [[../songs/14657 - You've Got a Friend In Me|You've Got a Friend In Me]] · [[../artists/Randy Newman|Randy Newman]] · 2:04
+- [[../songs/14801 - CAN'T STOP THE FEELING!|CAN'T STOP THE FEELING!]] · [[../artists/Justin Timberlake|Justin Timberlake]] · 3:57
+- [[../songs/14841 - Try Your Best (And Don't Stress)|Try Your Best (And Don't Stress)]] · [[../artists/The Quokkas|The Quokkas]] · 2:17
+- [[../songs/14858 - Count & Move|Count & Move]] · [[../artists/Super Simple Songs|Super Simple Songs]] · 1:10
+- [[../songs/14908 - The Wheels on the Bus|The Wheels on the Bus]] · [[../artists/ABC Kids|ABC Kids]] · 1:10
+- [[../songs/15325 - Look At All the Letters|Look At All the Letters]] · [[../artists/The Laurie Berkner Band|The Laurie Berkner Band]] · 2:36
+- [[../songs/15446 - Strawberry|Strawberry]] · [[../artists/Tiko|Tiko]] · 3:03
+- [[../songs/15631 - Good Morning|Good Morning]] · [[../artists/Diver City|Diver City]] · 2:58
+- [[../songs/15665 - What Kind of Rock_|What Kind of Rock?]] · [[../artists/Suzy Cato & Levity Beet|Suzy Cato & Levity Beet]] · 2:01
+- [[../songs/15747 - School Bell Tango|School Bell Tango]] · [[../artists/Howie D|Howie D]] · 2:11
+- [[../songs/16035 - No One Wants To Be Left Out|No One Wants To Be Left Out]] · [[../artists/Yo Gabba Gabba & Mates of State|Yo Gabba Gabba & Mates of State]] · 1:51
+- [[../songs/16036 - It's Okay, Try Again|It's Okay, Try Again]] · [[../artists/The Shins|The Shins]] · 1:56
+- [[../songs/16037 - Be Nice To Everyone|Be Nice To Everyone]] · [[../artists/Yo Gabba Gabba|Yo Gabba Gabba]] · 2:07
+- [[../songs/16038 - Art Is Everywhere|Art Is Everywhere]] · [[../artists/MGMT|MGMT]] · 1:37
+- [[../songs/16039 - We Have Fun|We Have Fun]] · [[../artists/The Roots|The Roots]] · 2:23
+- [[../songs/16040 - You Can Do It If You Try|You Can Do It If You Try]] · [[../artists/Belle and Sebastian|Belle and Sebastian]] · 1:46
+- [[../songs/16047 - Alphabet Dub|Alphabet Dub]] · [[../artists/Elizabeth Mitchell|Elizabeth Mitchell]] · 3:29
+- [[../songs/16048 - 3 Is the Magic Number|3 Is the Magic Number]] · [[../artists/Elizabeth Mitchell|Elizabeth Mitchell]] · 2:03
+- [[../songs/16166 - Our Year|Our Year]] · [[../artists/ZOMBIES – Cast|ZOMBIES – Cast]] · 0:58
+- [[../songs/16177 - Try Everything|Try Everything]] · [[../artists/Shakira|Shakira]] · 3:16
+
+*Apple Music Library export — 2026-05-29*

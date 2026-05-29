@@ -1,0 +1,29 @@
+---
+{
+  "name": "SoljahChyant",
+  "artist": "YUNGMORPHEUS",
+  "album": "States of Precarity",
+  "year": 2021,
+  "genre": "Alternative Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:07",
+  "track": "12/17",
+  "composer": "Colby Cohen Campbell",
+  "plays": 5,
+  "release_date": "2021-01-08",
+  "added_date": "2023-05-01"
+}
+---
+
+# SoljahChyant
+
+**[[../artists/YUNGMORPHEUS|YUNGMORPHEUS]]** · **[[../albums/States of Precarity|States of Precarity]]** (2021)
+
+Duration: 1:07  
+Genre: Alternative Rap  
+Composer: Colby Cohen Campbell  
+Plays: 5  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

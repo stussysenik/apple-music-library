@@ -1,0 +1,30 @@
+---
+{
+  "name": "Afrosamba",
+  "artist": "Max de Castro",
+  "album": "Samba Raro",
+  "year": 1999,
+  "genre": "MPB",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:11",
+  "track": "3/11",
+  "composer": "Max de Castro",
+  "plays": 5,
+  "skip_count": 1,
+  "release_date": "1999-01-01",
+  "added_date": "2024-11-07"
+}
+---
+
+# Afrosamba
+
+**[[../artists/Max de Castro|Max de Castro]]** · **[[../albums/Samba Raro|Samba Raro]]** (1999)
+
+Duration: 4:11  
+Genre: MPB  
+Composer: Max de Castro  
+Plays: 5  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

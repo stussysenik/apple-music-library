@@ -1,0 +1,28 @@
+---
+{
+  "name": "Baba (Yoruba Traditional P.D.)",
+  "artist": "Francisco Mora Catlett",
+  "album": "World Trade Music",
+  "year": 1999,
+  "genre": "Jazz",
+  "kind": "Apple Music AAC audio file",
+  "duration": "7:46",
+  "track": "5/13",
+  "composer": "Francisco Mora Catlett, Craig Taborn & Rodney Whitaker",
+  "compilation": true,
+  "release_date": "1999-01-01",
+  "added_date": "2025-02-03"
+}
+---
+
+# Baba (Yoruba Traditional P.D.)
+
+**[[../artists/Francisco Mora Catlett|Francisco Mora Catlett]]** · **[[../albums/World Trade Music|World Trade Music]]** (1999)
+
+Duration: 7:46  
+Genre: Jazz  
+Composer: Francisco Mora Catlett, Craig Taborn & Rodney Whitaker  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

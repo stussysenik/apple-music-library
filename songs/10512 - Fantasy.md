@@ -1,0 +1,32 @@
+---
+{
+  "name": "Fantasy",
+  "artist": "Strange Ranger",
+  "album": "Pure Music",
+  "year": 2023,
+  "genre": "Indie Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:42",
+  "track": "9/10",
+  "composer": "Isaac Eiger, Fiona Woodman, Fred Nixon, Nathan Tucker & Tyler Bussey",
+  "plays": 15,
+  "skip_count": 3,
+  "loved": true,
+  "release_date": "2023-07-21",
+  "added_date": "2023-07-21"
+}
+---
+
+# Fantasy
+
+**[[../artists/Strange Ranger|Strange Ranger]]** · **[[../albums/Pure Music|Pure Music]]** (2023)
+
+Duration: 4:42  
+Genre: Indie Rock  
+Composer: Isaac Eiger, Fiona Woodman, Fred Nixon, Nathan Tucker & Tyler Bussey  
+Plays: 15  
+Favorited  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]] · [[../playlists/Spring|Spring]]
+
+*Apple Music Library export — 2026-05-29*

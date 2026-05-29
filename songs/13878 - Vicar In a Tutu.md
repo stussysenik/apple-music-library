@@ -1,0 +1,27 @@
+---
+{
+  "name": "Vicar In a Tutu",
+  "artist": "The Smiths",
+  "album": "The Queen Is Dead",
+  "year": 1986,
+  "genre": "Alternative",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:23",
+  "track": "8/10",
+  "composer": "Johnny Marr & Morrissey",
+  "release_date": "1986-06-16",
+  "added_date": "2025-05-30"
+}
+---
+
+# Vicar In a Tutu
+
+**[[../artists/The Smiths|The Smiths]]** · **[[../albums/The Queen Is Dead|The Queen Is Dead]]** (1986)
+
+Duration: 2:23  
+Genre: Alternative  
+Composer: Johnny Marr & Morrissey  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,30 @@
+---
+{
+  "name": "Enigma",
+  "artist": "DJ Patife",
+  "album": "Na Estrada",
+  "year": 2006,
+  "genre": "Worldwide",
+  "kind": "Apple Music AAC audio file",
+  "duration": "5:17",
+  "track": "3/12",
+  "composer": "Max Viana",
+  "plays": 9,
+  "skip_count": 1,
+  "release_date": "2006-01-01",
+  "added_date": "2024-07-05"
+}
+---
+
+# Enigma
+
+**[[../artists/DJ Patife|DJ Patife]]** · **[[../albums/Na Estrada|Na Estrada]]** (2006)
+
+Duration: 5:17  
+Genre: Worldwide  
+Composer: Max Viana  
+Plays: 9  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/CRC Radio 10_07_2024|CRC Radio 10/07/2024]]
+
+*Apple Music Library export — 2026-05-29*

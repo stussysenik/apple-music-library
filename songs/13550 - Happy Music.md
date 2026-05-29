@@ -1,0 +1,33 @@
+---
+{
+  "name": "Happy Music",
+  "artist": "Headie One",
+  "album": "The Last One",
+  "year": 2024,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:40",
+  "track": "11/20",
+  "composer": "Irving Adjei",
+  "plays": 3,
+  "skip_count": 1,
+  "loved": true,
+  "explicit": true,
+  "release_date": "2024-06-28",
+  "added_date": "2024-08-02"
+}
+---
+
+# Happy Music
+
+**[[../artists/Headie One|Headie One]]** · **[[../albums/The Last One|The Last One]]** (2024)
+
+Duration: 2:40  
+Genre: Hip-Hop/Rap  
+Composer: Irving Adjei  
+Plays: 3  
+Favorited  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]]
+
+*Apple Music Library export — 2026-05-29*

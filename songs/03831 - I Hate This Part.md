@@ -1,0 +1,27 @@
+---
+{
+  "name": "I Hate This Part",
+  "artist": "The Pussycat Dolls",
+  "album": "Doll Domination (Deluxe)",
+  "year": 2008,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:38",
+  "track": "4/20",
+  "composer": "W. Hector, Lucas, J. Jeberg & M. Hansen",
+  "release_date": "2008-09-19",
+  "added_date": "2024-11-06"
+}
+---
+
+# I Hate This Part
+
+**[[../artists/The Pussycat Dolls|The Pussycat Dolls]]** · **[[../albums/Doll Domination (Deluxe)|Doll Domination (Deluxe)]]** (2008)
+
+Duration: 3:38  
+Genre: Pop  
+Composer: W. Hector, Lucas, J. Jeberg & M. Hansen  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

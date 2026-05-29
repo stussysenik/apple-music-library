@@ -1,0 +1,28 @@
+---
+{
+  "name": "So Far Ahead",
+  "artist": "Clipse, Pharrell Williams, Pusha T & Malice",
+  "album": "Let God Sort Em Out",
+  "year": 2025,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:22",
+  "track": "11/13",
+  "composer": "Pharrell Williams, Terrence Thornton & Gene Thornton",
+  "explicit": true,
+  "release_date": "2025-07-11",
+  "added_date": "2025-07-12"
+}
+---
+
+# So Far Ahead
+
+**[[../artists/Clipse, Pharrell Williams, Pusha T & Malice|Clipse, Pharrell Williams, Pusha T & Malice]]** · **[[../albums/Let God Sort Em Out|Let God Sort Em Out]]** (2025)
+
+Duration: 3:22  
+Genre: Hip-Hop/Rap  
+Composer: Pharrell Williams, Terrence Thornton & Gene Thornton  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

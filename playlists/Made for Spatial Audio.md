@@ -1,0 +1,280 @@
+---
+type: playlist
+---
+
+# Made for Spatial Audio
+
+270 tracks
+
+- [[../songs/00156 - _Heroes_ (2017 Remaster)|"Heroes" (2017 Remaster)]] · [[../artists/David Bowie|David Bowie]] · 6:11
+- [[../songs/00190 - Hula Girl|Hula Girl]] · [[../artists/The Neighbourhood|The Neighbourhood]] · 4:04
+- [[../songs/00195 - Wonderwall|Wonderwall]] · [[../artists/Oasis|Oasis]] · 4:18
+- [[../songs/00196 - Don't Look Back in Anger|Don't Look Back in Anger]] · [[../artists/Oasis|Oasis]] · 4:47
+- [[../songs/00197 - Champagne Supernova|Champagne Supernova]] · [[../artists/Oasis|Oasis]] · 7:30
+- [[../songs/00221 - ...Baby One More Time|...Baby One More Time]] · [[../artists/Britney Spears|Britney Spears]] · 3:31
+- [[../songs/00276 - 9-5|9-5]] · [[../artists/Biig Piig|Biig Piig]] · 2:35
+- [[../songs/00523 - 6 Months Later|6 Months Later]] · [[../artists/Megan Moroney|Megan Moroney]] · 3:02
+- [[../songs/00526 - 6IXER PARTY|6IXER PARTY]] · [[../artists/BigXthaPlug, Yung Hood, Snoop Dogg, Ro$ama & MurdaGang PB|BigXthaPlug, Yung Hood, Snoop Dogg, Ro$ama & MurdaGang PB]] · 3:08
+- [[../songs/00636 - Lover Girl|Lover Girl]] · [[../artists/Laufey|Laufey]] · 2:44
+- [[../songs/00637 - Madwoman|Madwoman]] · [[../artists/Laufey|Laufey]] · 3:59
+- [[../songs/00638 - How I Get|How I Get]] · [[../artists/Laufey|Laufey]] · 3:39
+- [[../songs/00814 - Dream On|Dream On]] · [[../artists/Aerosmith|Aerosmith]] · 4:27
+- [[../songs/00849 - out of body|out of body]] · [[../artists/Khalid|Khalid]] · 2:55
+- [[../songs/00876 - Ain’t In Kansas Anymore (From Twisters_ The Album)|Ain’t In Kansas Anymore (From Twisters: The Album)]] · [[../artists/Miranda Lambert|Miranda Lambert]] · 3:14
+- [[../songs/00909 - ALGO TÚ|ALGO TÚ]] · [[../artists/Shakira & Beéle|Shakira & Beéle]] · 3:33
+- [[../songs/00983 - That's the Way It Is|That's the Way It Is]] · [[../artists/Céline Dion|Céline Dion]] · 4:01
+- [[../songs/01033 - Get Go|Get Go]] · [[../artists/Arlo Parks|Arlo Parks]] · 3:22
+- [[../songs/01036 - Beams|Beams]] · [[../artists/Arlo Parks|Arlo Parks]] · 3:39
+- [[../songs/01054 - American Boy (Live from Apple Music Studios)|American Boy (Live from Apple Music Studios)]] · [[../artists/Estelle|Estelle]] · 3:23
+- [[../songs/01071 - Mr Electric Blue|Mr Electric Blue]] · [[../artists/Benson Boone|Benson Boone]] · 3:10
+- [[../songs/01072 - Mystical Magical|Mystical Magical]] · [[../artists/Benson Boone|Benson Boone]] · 2:45
+- [[../songs/01117 - Uptown Girl|Uptown Girl]] · [[../artists/Billy Joel|Billy Joel]] · 3:18
+- [[../songs/01209 - American Made|American Made]] · [[../artists/Larry Fleet|Larry Fleet]] · 3:32
+- [[../songs/01307 - Arisen My Senses (Apple Music Live)|Arisen My Senses (Apple Music Live)]] · [[../artists/Björk|Björk]] · 3:52
+- [[../songs/01308 - I LUV IT (feat. Playboi Carti) [Apple Music Live]|I LUV IT (feat. Playboi Carti) [Apple Music Live]]] · [[../artists/Camila Cabello|Camila Cabello]] · 3:22
+- [[../songs/01312 - Cover Me Up (Apple Music Sessions)|Cover Me Up (Apple Music Sessions)]] · [[../artists/Jason Isbell|Jason Isbell]] · 5:33
+- [[../songs/01313 - Eyes on Us (Apple Music Nashville Sessions)|Eyes on Us (Apple Music Nashville Sessions)]] · [[../artists/Rodney Jerkins & Jon Keith|Rodney Jerkins & Jon Keith]] · 2:41
+- [[../songs/01314 - Here (Apple Music Sessions)|Here (Apple Music Sessions)]] · [[../artists/Mumford & Sons & Sierra Ferrell|Mumford & Sons & Sierra Ferrell]] · 3:08
+- [[../songs/01344 - Looks Like The End Of The Road|Looks Like The End Of The Road]] · [[../artists/Alison Krauss & Union Station|Alison Krauss & Union Station]] · 3:39
+- [[../songs/01516 - You're All I Got|You're All I Got]] · [[../artists/The Lumineers|The Lumineers]] · 3:22
+- [[../songs/01707 - Band On The Run|Band On The Run]] · [[../artists/Paul McCartney & Wings|Paul McCartney & Wings]] · 5:13
+- [[../songs/01730 - Pink|Pink]] · [[../artists/Lizzo|Lizzo]] · 2:23
+- [[../songs/01731 - Dance The Night|Dance The Night]] · [[../artists/Dua Lipa|Dua Lipa]] · 2:56
+- [[../songs/01732 - Barbie World (with Aqua)|Barbie World (with Aqua)]] · [[../artists/Nicki Minaj & Ice Spice|Nicki Minaj & Ice Spice]] · 1:49
+- [[../songs/01788 - Don't Go Away|Don't Go Away]] · [[../artists/Oasis|Oasis]] · 4:48
+- [[../songs/01796 - BEAST|BEAST]] · [[../artists/Stitched Up Heart, Judge & Jury & Nonpoint|Stitched Up Heart, Judge & Jury & Nonpoint]] · 2:42
+- [[../songs/01890 - Beautiful Things|Beautiful Things]] · [[../artists/Megan Moroney|Megan Moroney]] · 3:55
+- [[../songs/02200 - What Doesn't Kill You Makes You Paranoid|What Doesn't Kill You Makes You Paranoid]] · [[../artists/The Beaches|The Beaches]] · 3:51
+- [[../songs/02209 - Bliss|Bliss]] · [[../artists/Tyla|Tyla]] · 2:40
+- [[../songs/02357 - Stressed Out|Stressed Out]] · [[../artists/twenty one pilots|twenty one pilots]] · 3:22
+- [[../songs/02402 - Born To Die|Born To Die]] · [[../artists/Shaboozey|Shaboozey]] · 2:45
+- [[../songs/02441 - Boys Don't Cry (86 Mix) [2026 Remaster]|Boys Don't Cry (86 Mix) [2026 Remaster]]] · [[../artists/The Cure|The Cure]] · 2:38
+- [[../songs/02451 - Sympathy is a knife|Sympathy is a knife]] · [[../artists/Charli xcx|Charli xcx]] · 2:31
+- [[../songs/02477 - Grace|Grace]] · [[../artists/Bri Babineaux|Bri Babineaux]] · 3:55
+- [[../songs/02529 - But I'll Keep Trying|But I'll Keep Trying]] · [[../artists/Snow Patrol|Snow Patrol]] · 3:11
+- [[../songs/02582 - Havana (feat. Young Thug)|Havana (feat. Young Thug)]] · [[../artists/Camila Cabello|Camila Cabello]] · 3:37
+- [[../songs/02598 - Heart Attack|Heart Attack]] · [[../artists/Justine Skye|Justine Skye]] · 2:52
+- [[../songs/02673 - I'm Every Woman|I'm Every Woman]] · [[../artists/Chaka Khan|Chaka Khan]] · 4:09
+- [[../songs/02674 - Chakra|Chakra]] · [[../artists/Cocoa Sarai|Cocoa Sarai]] · 3:06
+- [[../songs/02690 - CHANEL|CHANEL]] · [[../artists/Tyla|Tyla]] · 3:08
+- [[../songs/02692 - Falling In Circles (feat. Subway to Sally)|Falling In Circles (feat. Subway to Sally)]] · [[../artists/Changeling|Changeling]] · 3:47
+- [[../songs/02772 - Nothin Like Me|Nothin Like Me]] · [[../artists/Bossman Dlow|Bossman Dlow]] · 2:12
+- [[../songs/02773 - Let's Go Get Em|Let's Go Get Em]] · [[../artists/Bossman Dlow|Bossman Dlow]] · 2:05
+- [[../songs/02816 - Genie in a Bottle|Genie in a Bottle]] · [[../artists/Christina Aguilera|Christina Aguilera]] · 3:37
+- [[../songs/02822 - Dance With Me|Dance With Me]] · [[../artists/Ciara & Tyga|Ciara & Tyga]] · 2:23
+- [[../songs/02890 - Sorry... I Meant Tonight (Bonus)|Sorry... I Meant Tonight (Bonus)]] · [[../artists/Megan Moroney|Megan Moroney]] · 3:33
+- [[../songs/02959 - COCONUT|COCONUT]] · [[../artists/SAILORR & Eem Triplin|SAILORR & Eem Triplin]] · 2:36
+- [[../songs/02964 - Make My Day|Make My Day]] · [[../artists/Coi Leray & David Guetta|Coi Leray & David Guetta]] · 2:15
+- [[../songs/03177 - Creep|Creep]] · [[../artists/Stone Temple Pilots|Stone Temple Pilots]] · 5:34
+- [[../songs/03178 - Plush|Plush]] · [[../artists/Stone Temple Pilots|Stone Temple Pilots]] · 5:13
+- [[../songs/03361 - HUMBLE|HUMBLE.]] · [[../artists/Kendrick Lamar|Kendrick Lamar]] · 2:57
+- [[../songs/03487 - DtMF|DtMF]] · [[../artists/Bad Bunny|Bad Bunny]] · 3:57
+- [[../songs/03673 - Die For You (Remix)|Die For You (Remix)]] · [[../artists/The Weeknd & Ariana Grande|The Weeknd & Ariana Grande]] · 3:52
+- [[../songs/03747 - Funny Friends|Funny Friends]] · [[../artists/Thundercat & A$AP Rocky|Thundercat & A$AP Rocky]] · 2:35
+- [[../songs/03760 - Dive Into Me|Dive Into Me]] · [[../artists/Alok & Khalid|Alok & Khalid]] · 2:46
+- [[../songs/03776 - S.I.M.P.L.E|S.I.M.P.L.E]] · [[../artists/TheARTI$t|TheARTI$t]] · 2:33
+- [[../songs/03824 - Gin and Juice|Gin and Juice]] · [[../artists/Snoop Dogg|Snoop Dogg]] · 3:31
+- [[../songs/04032 - Drops of Jupiter (Tell Me)|Drops of Jupiter (Tell Me)]] · [[../artists/Train|Train]] · 4:19
+- [[../songs/04189 - Elegantly Wasted (feat. Leon Bridges)|Elegantly Wasted (feat. Leon Bridges)]] · [[../artists/Hermanos Gutiérrez|Hermanos Gutiérrez]] · 3:33
+- [[../songs/04367 - Like A Woman Can|Like A Woman Can]] · [[../artists/Halestorm|Halestorm]] · 4:22
+- [[../songs/04395 - NOT OK|NOT OK]] · [[../artists/5 Seconds of Summer|5 Seconds of Summer]] · 3:26
+- [[../songs/04474 - Lose My Mind (feat. Doja Cat)|Lose My Mind (feat. Doja Cat)]] · [[../artists/Don Toliver|Don Toliver]] · 3:29
+- [[../songs/04475 - No Room For A Saint (feat. Nathan Nicholson)|No Room For A Saint (feat. Nathan Nicholson)]] · [[../artists/Dom Dolla & Nathan Nicholson|Dom Dolla & Nathan Nicholson]] · 3:56
+- [[../songs/04476 - Drive|Drive]] · [[../artists/Ed Sheeran|Ed Sheeran]] · 3:07
+- [[../songs/04478 - Messy|Messy]] · [[../artists/ROSÉ|ROSÉ]] · 2:59
+- [[../songs/04716 - Lovefool|Lovefool]] · [[../artists/The Cardigans|The Cardigans]] · 3:13
+- [[../songs/04837 - Hip To Be Square|Hip To Be Square]] · [[../artists/Huey Lewis & The News|Huey Lewis & The News]] · 4:05
+- [[../songs/04923 - Friend Of Mine (from the Smurfs Movie Soundtrack)|Friend Of Mine (from the Smurfs Movie Soundtrack)]] · [[../artists/Rihanna|Rihanna]] · 3:25
+- [[../songs/05125 - I Got You|I Got You]] · [[../artists/Tedeschi Trucks Band|Tedeschi Trucks Band]] · 4:20
+- [[../songs/05203 - Heart Stop|Heart Stop]] · [[../artists/The Revivalists|The Revivalists]] · 4:19
+- [[../songs/05440 - Goodbye Yellow Brick Road (2014 Remaster)|Goodbye Yellow Brick Road (2014 Remaster)]] · [[../artists/Elton John|Elton John]] · 3:12
+- [[../songs/05478 - Everlong|Everlong]] · [[../artists/Foo Fighters|Foo Fighters]] · 4:09
+- [[../songs/05488 - Let's Stay Together|Let's Stay Together]] · [[../artists/Al Green|Al Green]] · 3:18
+- [[../songs/05489 - Dance to the Music|Dance to the Music]] · [[../artists/Sly & The Family Stone|Sly & The Family Stone]] · 3:00
+- [[../songs/05499 - Thank You (Falettinme Be Mice Elf Agin) [Single Version]|Thank You (Falettinme Be Mice Elf Agin) [Single Version]]] · [[../artists/Sly & The Family Stone|Sly & The Family Stone]] · 4:51
+- [[../songs/05515 - Bohemian Rhapsody|Bohemian Rhapsody]] · [[../artists/Queen|Queen]] · 5:55
+- [[../songs/05546 - Low Rider|Low Rider]] · [[../artists/War|War]] · 3:11
+- [[../songs/05604 - vampire|vampire]] · [[../artists/Olivia Rodrigo|Olivia Rodrigo]] · 3:39
+- [[../songs/05652 - UNCANNY VALLEY|UNCANNY VALLEY]] · [[../artists/Melanie Martinez|Melanie Martinez]] · 3:16
+- [[../songs/05682 - As It Was|As It Was]] · [[../artists/Harry Styles|Harry Styles]] · 2:47
+- [[../songs/05701 - Headphones On|Headphones On]] · [[../artists/Addison Rae|Addison Rae]] · 4:00
+- [[../songs/05770 - Hell At Night|Hell At Night]] · [[../artists/BigXthaPlug & Ella Langley|BigXthaPlug & Ella Langley]] · 2:59
+- [[../songs/05856 - LUNCH|LUNCH]] · [[../artists/Billie Eilish|Billie Eilish]] · 2:59
+- [[../songs/05857 - CHIHIRO|CHIHIRO]] · [[../artists/Billie Eilish|Billie Eilish]] · 5:03
+- [[../songs/05911 - Madonna|Madonna]] · [[../artists/Toro y Moi & Don Toliver|Toro y Moi & Don Toliver]] · 2:52
+- [[../songs/05965 - Rocket Man (I Think It's Going to Be a Long Long Time)|Rocket Man (I Think It's Going to Be a Long Long Time)]] · [[../artists/Elton John|Elton John]] · 4:41
+- [[../songs/06023 - Palaces|Palaces]] · [[../artists/Louis Tomlinson|Louis Tomlinson]] · 2:47
+- [[../songs/06096 - Take On Me|Take On Me]] · [[../artists/a-ha|a-ha]] · 3:48
+- [[../songs/06143 - I Can't Love You Anymore|I Can't Love You Anymore]] · [[../artists/Ella Langley & Morgan Wallen|Ella Langley & Morgan Wallen]] · 3:48
+- [[../songs/06164 - love me anyway|love me anyway]] · [[../artists/Alana Springsteen|Alana Springsteen]] · 3:09
+- [[../songs/06217 - All over me|All over me]] · [[../artists/HAIM|HAIM]] · 3:22
+- [[../songs/06218 - Down to be wrong|Down to be wrong]] · [[../artists/HAIM|HAIM]] · 4:09
+- [[../songs/06254 - Lose Control|Lose Control]] · [[../artists/Teddy Swims|Teddy Swims]] · 3:30
+- [[../songs/06255 - Are You Even Real|Are You Even Real]] · [[../artists/Teddy Swims & GIVĒON|Teddy Swims & GIVĒON]] · 2:27
+- [[../songs/06301 - If You Love Me Let Me Go|If You Love Me Let Me Go]] · [[../artists/Colbie Caillat & Russell Dickerson|Colbie Caillat & Russell Dickerson]] · 3:51
+- [[../songs/06335 - Pain|Pain]] · [[../artists/Lola Brooke|Lola Brooke]] · 2:23
+- [[../songs/06372 - Imagine|Imagine]] · [[../artists/John Lennon|John Lennon]] · 3:06
+- [[../songs/06462 - Waited All Night|Waited All Night]] · [[../artists/Jamie xx, Romy & Oliver Sim|Jamie xx, Romy & Oliver Sim]] · 3:28
+- [[../songs/06567 - Iris (Live from Apple Music Studios)|Iris (Live from Apple Music Studios)]] · [[../artists/The Goo Goo Dolls|The Goo Goo Dolls]] · 4:18
+- [[../songs/06641 - It's A Sin|It's A Sin]] · [[../artists/Ghost|Ghost]] · 4:40
+- [[../songs/06675 - Superman|Superman]] · [[../artists/Morgan Wallen|Morgan Wallen]] · 3:08
+- [[../songs/06676 - I Ain't Comin' Back|I Ain't Comin' Back]] · [[../artists/Morgan Wallen & Post Malone|Morgan Wallen & Post Malone]] · 2:55
+- [[../songs/06679 - Love Don't Cost a Thing|Love Don't Cost a Thing]] · [[../artists/Jennifer Lopez|Jennifer Lopez]] · 3:41
+- [[../songs/06685 - Hand in My Pocket|Hand in My Pocket]] · [[../artists/Alanis Morissette|Alanis Morissette]] · 3:38
+- [[../songs/06686 - Ironic|Ironic]] · [[../artists/Alanis Morissette|Alanis Morissette]] · 3:47
+- [[../songs/06935 - Out The Window|Out The Window]] · [[../artists/Kehlani|Kehlani]] · 4:16
+- [[../songs/07024 - American Girls|American Girls]] · [[../artists/Harry Styles|Harry Styles]] · 3:33
+- [[../songs/07114 - Golden|Golden]] · [[../artists/HUNTR_X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast|HUNTR/X, EJAE, AUDREY NUNA, REI AMI & KPop Demon Hunters Cast]] · 3:14
+- [[../songs/07169 - La Vie En Rose (The New Look_ Season 1) [Apple TV+ Original Series Soundtrack]|La Vie En Rose (The New Look: Season 1) [Apple TV+ Original Series Soundtrack]]] · [[../artists/Nick Cave|Nick Cave]] · 3:54
+- [[../songs/07603 - Live And Let Die|Live And Let Die]] · [[../artists/Paul McCartney & Wings|Paul McCartney & Wings]] · 3:14
+- [[../songs/07615 - Live For Me|Live For Me]] · [[../artists/Omar Apollo|Omar Apollo]] · 3:31
+- [[../songs/07653 - monterrey|monterrey]] · [[../artists/Grupo Frontera|Grupo Frontera]] · 3:38
+- [[../songs/07660 - bad enough|bad enough]] · [[../artists/Madison Beer|Madison Beer]] · 3:42
+- [[../songs/07704 - You Got Lucky|You Got Lucky]] · [[../artists/Tom Petty & The Heartbreakers|Tom Petty & The Heartbreakers]] · 3:35
+- [[../songs/07739 - Stardust|Stardust]] · [[../artists/Gaerea|Gaerea]] · 7:58
+- [[../songs/07780 - Only Girl (In The World)|Only Girl (In The World)]] · [[../artists/Rihanna|Rihanna]] · 3:55
+- [[../songs/07785 - She Sells Sanctuary|She Sells Sanctuary]] · [[../artists/The Cult|The Cult]] · 4:12
+- [[../songs/07863 - Yougotmefeeling|Yougotmefeeling]] · [[../artists/Parcels|Parcels]] · 3:03
+- [[../songs/07866 - Cruel Summer|Cruel Summer]] · [[../artists/Taylor Swift|Taylor Swift]] · 2:58
+- [[../songs/07897 - I'm Not Pretty|I'm Not Pretty]] · [[../artists/Megan Moroney|Megan Moroney]] · 3:01
+- [[../songs/07905 - Lullaby (mega remix)|Lullaby (mega remix)]] · [[../artists/JayDon, Paradise & USHER|JayDon, Paradise & USHER]] · 3:53
+- [[../songs/08072 - Wake Me Up Before You Go-Go|Wake Me Up Before You Go-Go]] · [[../artists/Wham!|Wham!]] · 3:51
+- [[../songs/08073 - Careless Whisper|Careless Whisper]] · [[../artists/George Michael|George Michael]] · 6:32
+- [[../songs/08086 - Mamma Mia|Mamma Mia]] · [[../artists/ABBA|ABBA]] · 3:32
+- [[../songs/08087 - OK OK OK|OK OK OK]] · [[../artists/Fitz and The Tantrums|Fitz and The Tantrums]] · 1:57
+- [[../songs/08152 - Manchild|Manchild]] · [[../artists/Sabrina Carpenter|Sabrina Carpenter]] · 3:33
+- [[../songs/08154 - Egún (Theme from 'Manhunt')|Egún (Theme from 'Manhunt')]] · [[../artists/Danielle Ponder|Danielle Ponder]] · 2:26
+- [[../songs/08166 - Tears|Tears]] · [[../artists/Sabrina Carpenter|Sabrina Carpenter]] · 2:40
+- [[../songs/08167 - MARATHON|MARATHON]] · [[../artists/Becky G & elkan|Becky G & elkan]] · 2:49
+- [[../songs/08439 - Midnight Sun|Midnight Sun]] · [[../artists/Zara Larsson & Muni Long|Zara Larsson & Muni Long]] · 3:46
+- [[../songs/08440 - Anti-Hero|Anti-Hero]] · [[../artists/Taylor Swift|Taylor Swift]] · 3:20
+- [[../songs/08442 - Nothings What It Seems|Nothings What It Seems]] · [[../artists/Tyler Nance & Jackson Dean|Tyler Nance & Jackson Dean]] · 3:12
+- [[../songs/08450 - Milagros|Milagros]] · [[../artists/KAROL G|KAROL G]] · 3:55
+- [[../songs/08562 - CPR|CPR]] · [[../artists/Wet Leg|Wet Leg]] · 2:50
+- [[../songs/08618 - Moondance|Moondance]] · [[../artists/Van Morrison|Van Morrison]] · 4:34
+- [[../songs/08667 - I Don’t Work Here Anymore|I Don’t Work Here Anymore]] · [[../artists/Good Charlotte|Good Charlotte]] · 3:41
+- [[../songs/08668 - Mother Road|Mother Road]] · [[../artists/Grace Potter|Grace Potter]] · 5:12
+- [[../songs/08673 - Motion Party|Motion Party]] · [[../artists/Bossman Dlow|Bossman Dlow]] · 1:35
+- [[../songs/08761 - Heart By Heart|Heart By Heart]] · [[../artists/Joe Jonas|Joe Jonas]] · 3:10
+- [[../songs/08814 - Lorcan's Song|Lorcan's Song]] · [[../artists/Sally Stenning & Christian Henson|Sally Stenning & Christian Henson]] · 2:40
+- [[../songs/08815 - Most Wanted|Most Wanted]] · [[../artists/Leigh-Anne, Rvssian & Valiant|Leigh-Anne, Rvssian & Valiant]] · 2:15
+- [[../songs/08816 - My Future|My Future]] · [[../artists/Emily Ann Roberts|Emily Ann Roberts]] · 3:04
+- [[../songs/08877 - NO ME QUIERO CASAR|NO ME QUIERO CASAR]] · [[../artists/Bad Bunny|Bad Bunny]] · 3:45
+- [[../songs/08907 - Need Your Love|Need Your Love]] · [[../artists/OneRepublic|OneRepublic]] · 3:58
+- [[../songs/08923 - Rainbow|Rainbow]] · [[../artists/Cage the Elephant|Cage the Elephant]] · 3:15
+- [[../songs/08999 - New Religion|New Religion]] · [[../artists/Bebe Rexha & Faithless|Bebe Rexha & Faithless]] · 2:54
+- [[../songs/09138 - A Little Too High|A Little Too High]] · [[../artists/The Black Keys|The Black Keys]] · 3:37
+- [[../songs/09142 - It's Gonna Be Me|It's Gonna Be Me]] · [[../artists/_NSYNC|*NSYNC]] · 3:12
+- [[../songs/09203 - Long Journey|Long Journey]] · [[../artists/Rod Wave|Rod Wave]] · 3:05
+- [[../songs/09369 - Don't Stop 'Til You Get Enough|Don't Stop 'Til You Get Enough]] · [[../artists/Michael Jackson|Michael Jackson]] · 6:04
+- [[../songs/09370 - Rock With You|Rock With You]] · [[../artists/Michael Jackson|Michael Jackson]] · 3:39
+- [[../songs/09425 - I Try|I Try]] · [[../artists/Macy Gray|Macy Gray]] · 3:59
+- [[../songs/09687 - Oops!…I Did It Again|Oops!…I Did It Again]] · [[../artists/Britney Spears|Britney Spears]] · 3:31
+- [[../songs/09709 - Billy (Yeah Yeah Yeah)|Billy (Yeah Yeah Yeah)]] · [[../artists/Inhaler|Inhaler]] · 4:05
+- [[../songs/09909 - Bend the Clock|Bend the Clock]] · [[../artists/Dream Theater|Dream Theater]] · 7:24
+- [[../songs/09912 - Big Sky|Big Sky]] · [[../artists/Parker McCollum|Parker McCollum]] · 2:47
+- [[../songs/09914 - Part of Me|Part of Me]] · [[../artists/A Boogie wit da Hoodie|A Boogie wit da Hoodie]] · 2:47
+- [[../songs/09995 - Where There's Smoke, There's Fire|Where There's Smoke, There's Fire]] · [[../artists/The Black Keys|The Black Keys]] · 5:00
+- [[../songs/10007 - People Watching|People Watching]] · [[../artists/Sam Fender|Sam Fender]] · 5:04
+- [[../songs/10038 - God Only Knows|God Only Knows]] · [[../artists/The Beach Boys|The Beach Boys]] · 2:55
+- [[../songs/10097 - Everybody Talks|Everybody Talks]] · [[../artists/Neon Trees|Neon Trees]] · 2:57
+- [[../songs/10213 - Loading|Loading]] · [[../artists/James Blake|James Blake]] · 4:44
+- [[../songs/10375 - Prizefighter|Prizefighter]] · [[../artists/Mumford & Sons|Mumford & Sons]] · 3:29
+- [[../songs/10499 - Royals|Royals]] · [[../artists/Lorde|Lorde]] · 3:10
+- [[../songs/10514 - Interstate Love Song (2019 Remaster)|Interstate Love Song (2019 Remaster)]] · [[../artists/Stone Temple Pilots|Stone Temple Pilots]] · 3:14
+- [[../songs/10534 - Let's Go Crazy|Let's Go Crazy]] · [[../artists/Prince & The Revolution|Prince & The Revolution]] · 4:39
+- [[../songs/10535 - When Doves Cry|When Doves Cry]] · [[../artists/Prince & The Revolution|Prince & The Revolution]] · 5:54
+- [[../songs/10536 - Purple Rain|Purple Rain]] · [[../artists/Prince & The Revolution|Prince & The Revolution]] · 8:41
+- [[../songs/10597 - Illusion|Illusion]] · [[../artists/Dua Lipa|Dua Lipa]] · 3:08
+- [[../songs/10627 - Blitzkrieg Bop|Blitzkrieg Bop]] · [[../artists/Ramones|Ramones]] · 2:13
+- [[../songs/10628 - Beat On the Brat|Beat On the Brat]] · [[../artists/Ramones|Ramones]] · 2:31
+- [[../songs/10954 - Livin' la Vida Loca|Livin' la Vida Loca]] · [[../artists/Ricky Martin|Ricky Martin]] · 4:03
+- [[../songs/10988 - Good Times|Good Times]] · [[../artists/Chic|Chic]] · 8:06
+- [[../songs/11003 - I Wanna Be Sedated|I Wanna Be Sedated]] · [[../artists/Ramones|Ramones]] · 2:29
+- [[../songs/11048 - Junkyard Dog|Junkyard Dog]] · [[../artists/Taj Mahal & Keb' Mo'|Taj Mahal & Keb' Mo']] · 4:20
+- [[../songs/11108 - Dreams|Dreams]] · [[../artists/Fleetwood Mac|Fleetwood Mac]] · 4:17
+- [[../songs/11237 - Sandbox|Sandbox]] · [[../artists/The All-American Rejects|The All-American Rejects]] · 2:25
+- [[../songs/11334 - Woman I Am|Woman I Am]] · [[../artists/Skye Newman|Skye Newman]] · 3:31
+- [[../songs/11405 - September|September]] · [[../artists/Earth, Wind & Fire|Earth, Wind & Fire]] · 3:35
+- [[../songs/11447 - Blow My Mind|Blow My Mind]] · [[../artists/Robyn|Robyn]] · 2:57
+- [[../songs/11448 - Sucker For Love|Sucker For Love]] · [[../artists/Robyn|Robyn]] · 3:34
+- [[../songs/11450 - Señorita|Señorita]] · [[../artists/Shawn Mendes & Camila Cabello|Shawn Mendes & Camila Cabello]] · 3:10
+- [[../songs/11511 - Idiot Box|Idiot Box]] · [[../artists/Sharon Van Etten|Sharon Van Etten]] · 4:10
+- [[../songs/11514 - Girls Just Want to Have Fun|Girls Just Want to Have Fun]] · [[../artists/Cyndi Lauper|Cyndi Lauper]] · 3:58
+- [[../songs/11562 - Taste|Taste]] · [[../artists/Sabrina Carpenter|Sabrina Carpenter]] · 2:37
+- [[../songs/11563 - Please Please Please|Please Please Please]] · [[../artists/Sabrina Carpenter|Sabrina Carpenter]] · 3:06
+- [[../songs/11564 - Espresso|Espresso]] · [[../artists/Sabrina Carpenter|Sabrina Carpenter]] · 2:55
+- [[../songs/11704 - Peacefield|Peacefield]] · [[../artists/Ghost|Ghost]] · 5:40
+- [[../songs/11750 - You Give Love a Bad Name|You Give Love a Bad Name]] · [[../artists/Bon Jovi|Bon Jovi]] · 3:42
+- [[../songs/11751 - Livin' On a Prayer|Livin' On a Prayer]] · [[../artists/Bon Jovi|Bon Jovi]] · 4:09
+- [[../songs/11836 - Pretty Girls|Pretty Girls]] · [[../artists/Reneé Rapp|Reneé Rapp]] · 2:26
+- [[../songs/11880 - I Need Her|I Need Her]] · [[../artists/Bryson Tiller|Bryson Tiller]] · 2:37
+- [[../songs/11949 - Don’t Tell On Me|Don’t Tell On Me]] · [[../artists/Jason Aldean|Jason Aldean]] · 3:04
+- [[../songs/11950 - Help You Remember|Help You Remember]] · [[../artists/Jason Aldean|Jason Aldean]] · 3:51
+- [[../songs/12122 - Saviour|Saviour]] · [[../artists/Elmiene|Elmiene]] · 3:00
+- [[../songs/12201 - Spirit In The Sky (Remastered 2023)|Spirit In The Sky (Remastered 2023)]] · [[../artists/Norman Greenbaum|Norman Greenbaum]] · 4:02
+- [[../songs/12228 - The Heart of Rock and Roll|The Heart of Rock and Roll]] · [[../artists/Huey Lewis & The News|Huey Lewis & The News]] · 5:04
+- [[../songs/12239 - Stan (feat. Dido)|Stan (feat. Dido)]] · [[../artists/Eminem|Eminem]] · 6:44
+- [[../songs/12494 - Seen Enough (feat. Polo G)|Seen Enough (feat. Polo G)]] · [[../artists/Tee Grizzley|Tee Grizzley]] · 2:49
+- [[../songs/12511 - MUTT THAT BIH (feat. 1900Rugrat & Key Nyata)|MUTT THAT BIH (feat. 1900Rugrat & Key Nyata)]] · [[../artists/Denzel Curry|Denzel Curry]] · 3:57
+- [[../songs/12631 - Think Fast|Think Fast]] · [[../artists/Dominic Fike & Weezer|Dominic Fike & Weezer]] · 3:42
+- [[../songs/12632 - Always Been Jesus|Always Been Jesus]] · [[../artists/Alexander Pappas|Alexander Pappas]] · 6:09
+- [[../songs/12702 - Suzanne|Suzanne]] · [[../artists/Mark Ronson & RAYE|Mark Ronson & RAYE]] · 3:55
+- [[../songs/12770 - Take Me Out|Take Me Out]] · [[../artists/Carrie Underwood|Carrie Underwood]] · 4:03
+- [[../songs/12779 - Mother|Mother]] · [[../artists/Meghan Trainor|Meghan Trainor]] · 2:27
+- [[../songs/12855 - team|team]] · [[../artists/Nemahsis|Nemahsis]] · 3:06
+- [[../songs/13051 - Lipstick Lover|Lipstick Lover]] · [[../artists/Janelle Monáe|Janelle Monáe]] · 2:49
+- [[../songs/13064 - So Easy (To Fall In Love)|So Easy (To Fall In Love)]] · [[../artists/Olivia Dean|Olivia Dean]] · 2:49
+- [[../songs/13115 - The Narcissist|The Narcissist]] · [[../artists/Blur|Blur]] · 4:05
+- [[../songs/13129 - All My Loving (2023 Mix)|All My Loving (2023 Mix)]] · [[../artists/The Beatles|The Beatles]] · 2:08
+- [[../songs/13130 - Yesterday (2023 Mix)|Yesterday (2023 Mix)]] · [[../artists/The Beatles|The Beatles]] · 2:04
+- [[../songs/13131 - In My Life (2023 Mix)|In My Life (2023 Mix)]] · [[../artists/The Beatles|The Beatles]] · 2:27
+- [[../songs/13260 - The Power of Love|The Power of Love]] · [[../artists/Céline Dion|Céline Dion]] · 5:42
+- [[../songs/13274 - 7 DAYS OF WEAK|7 DAYS OF WEAK]] · [[../artists/Ledisi|Ledisi]] · 3:58
+- [[../songs/13339 - Don't Forget About Us (KAYTRANADA Remix)|Don't Forget About Us (KAYTRANADA Remix)]] · [[../artists/Mariah Carey & KAYTRANADA|Mariah Carey & KAYTRANADA]] · 4:03
+- [[../songs/13428 - Butterfly|Butterfly]] · [[../artists/Crazy Town|Crazy Town]] · 3:36
+- [[../songs/13506 - Haunted|Haunted]] · [[../artists/Kane Brown & Jelly Roll|Kane Brown & Jelly Roll]] · 4:24
+- [[../songs/13511 - Vogue|Vogue]] · [[../artists/Madonna|Madonna]] · 5:17
+- [[../songs/13575 - The Fate of Ophelia|The Fate of Ophelia]] · [[../artists/Taylor Swift|Taylor Swift]] · 3:46
+- [[../songs/13576 - The Fate of Ophelia (Alone In My Tower Acoustic Version)|The Fate of Ophelia (Alone In My Tower Acoustic Version)]] · [[../artists/Taylor Swift|Taylor Swift]] · 3:45
+- [[../songs/14127 - Party In the U.S.A|Party In the U.S.A.]] · [[../artists/Miley Cyrus|Miley Cyrus]] · 3:22
+- [[../songs/14263 - I Ain't No Cowboy|I Ain't No Cowboy]] · [[../artists/Luke Combs|Luke Combs]] · 3:13
+- [[../songs/14300 - Learn to Fly|Learn to Fly]] · [[../artists/Foo Fighters|Foo Fighters]] · 3:55
+- [[../songs/14393 - Fallin’ For You (feat. Maren Morris)|Fallin’ For You (feat. Maren Morris)]] · [[../artists/Colbie Caillat|Colbie Caillat]] · 3:36
+- [[../songs/14409 - Three Six Five|Three Six Five]] · [[../artists/Shinedown|Shinedown]] · 3:40
+- [[../songs/14410 - Dance, Kid, Dance|Dance, Kid, Dance]] · [[../artists/Shinedown|Shinedown]] · 3:32
+- [[../songs/14426 - Beat It|Beat It]] · [[../artists/Michael Jackson|Michael Jackson]] · 4:18
+- [[../songs/14427 - Billie Jean|Billie Jean]] · [[../artists/Michael Jackson|Michael Jackson]] · 4:53
+- [[../songs/14524 - Time Will Tell|Time Will Tell]] · [[../artists/Lee Brice|Lee Brice]] · 3:04
+- [[../songs/14530 - UNAVAILABLE (feat. Musa Keys)|UNAVAILABLE (feat. Musa Keys)]] · [[../artists/Davido|Davido]] · 2:49
+- [[../songs/14814 - I Love L.A. (2025 Remaster)|I Love L.A. (2025 Remaster)]] · [[../artists/Randy Newman|Randy Newman]] · 3:31
+- [[../songs/14844 - Trying Times|Trying Times]] · [[../artists/James Blake|James Blake]] · 4:33
+- [[../songs/14852 - TWENTIES|TWENTIES]] · [[../artists/GIVĒON|GIVĒON]] · 2:51
+- [[../songs/14931 - Una Aventura|Una Aventura]] · [[../artists/Ozuna|Ozuna]] · 3:00
+- [[../songs/15040 - Up Out & Gone|Up Out & Gone]] · [[../artists/Ne-Yo|Ne-Yo]] · 2:56
+- [[../songs/15215 - Man Of The Year|Man Of The Year]] · [[../artists/Lorde|Lorde]] · 3:00
+- [[../songs/15228 - Better Man|Better Man]] · [[../artists/Pearl Jam|Pearl Jam]] · 4:28
+- [[../songs/15538 - I'm Yours|I'm Yours]] · [[../artists/Jason Mraz|Jason Mraz]] · 4:02
+- [[../songs/15592 - Weathervane|Weathervane]] · [[../artists/Hunter Metts|Hunter Metts]] · 3:44
+- [[../songs/15616 - Buddy Holly|Buddy Holly]] · [[../artists/Weezer|Weezer]] · 2:39
+- [[../songs/15623 - Say It Ain't So (2024 Remaster)|Say It Ain't So (2024 Remaster)]] · [[../artists/Weezer|Weezer]] · 4:18
+- [[../songs/15672 - What Was I Made For_ (From The Motion Picture _Barbie_)|What Was I Made For? (From The Motion Picture "Barbie")]] · [[../artists/Billie Eilish|Billie Eilish]] · 3:42
+- [[../songs/15712 - I Can’t Escape Myself|I Can’t Escape Myself]] · [[../artists/The Dare|The Dare]] · 3:48
+- [[../songs/15729 - bad guy|bad guy]] · [[../artists/Billie Eilish|Billie Eilish]] · 3:14
+- [[../songs/15734 - A Bar Song (Tipsy)|A Bar Song (Tipsy)]] · [[../artists/Shaboozey|Shaboozey]] · 2:51
+- [[../songs/15762 - Hang Tight Honey|Hang Tight Honey]] · [[../artists/Lainey Wilson|Lainey Wilson]] · 3:09
+- [[../songs/15763 - Peace, Love, and Cowboys|Peace, Love, and Cowboys]] · [[../artists/Lainey Wilson|Lainey Wilson]] · 3:30
+- [[../songs/15765 - White Feather Hawk Tail Deer Hunter|White Feather Hawk Tail Deer Hunter]] · [[../artists/Lana Del Rey|Lana Del Rey]] · 3:54
+- [[../songs/15808 - Who is she|Who is she]] · [[../artists/KISS OF LIFE|KISS OF LIFE]] · 2:39
+- [[../songs/15811 - Baba O'Riley (Remastered 2022)|Baba O'Riley (Remastered 2022)]] · [[../artists/The Who|The Who]] · 5:03
+- [[../songs/15812 - Behind Blue Eyes (Remastered 2022)|Behind Blue Eyes (Remastered 2022)]] · [[../artists/The Who|The Who]] · 3:42
+- [[../songs/15841 - Wish You Were Here|Wish You Were Here]] · [[../artists/Pink Floyd|Pink Floyd]] · 5:38
+- [[../songs/15867 - won't stop|won't stop]] · [[../artists/Gunna|Gunna]] · 3:01
+- [[../songs/15871 - Feel It Still|Feel It Still]] · [[../artists/Portugal. The Man|Portugal. The Man]] · 2:43
+- [[../songs/15882 - Drink Water (feat. Jon Bellion & Fireboy DML)|Drink Water (feat. Jon Bellion & Fireboy DML)]] · [[../artists/Jon Batiste|Jon Batiste]] · 2:49
+- [[../songs/16015 - Years|Years]] · [[../artists/Sierra Ferrell|Sierra Ferrell]] · 2:59
+- [[../songs/16071 - Time in a Bottle|Time in a Bottle]] · [[../artists/Jim Croce|Jim Croce]] · 2:28
+- [[../songs/16087 - Of All People|Of All People]] · [[../artists/Foo Fighters|Foo Fighters]] · 2:34
+- [[../songs/16088 - Child Actor|Child Actor]] · [[../artists/Foo Fighters|Foo Fighters]] · 3:45
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,27 @@
+---
+{
+  "name": "Kaj Ti Je, Deklica",
+  "artist": "Rok Golob & Saša Olenjuk",
+  "album": "Slovenian Folk Songs",
+  "year": 2009,
+  "genre": "Worldwide",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:04",
+  "track": "2/8",
+  "plays": 2,
+  "release_date": "2009-10-03",
+  "added_date": "2024-03-25"
+}
+---
+
+# Kaj Ti Je, Deklica
+
+**[[../artists/Rok Golob & Saša Olenjuk|Rok Golob & Saša Olenjuk]]** · **[[../albums/Slovenian Folk Songs|Slovenian Folk Songs]]** (2009)
+
+Duration: 4:04  
+Genre: Worldwide  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

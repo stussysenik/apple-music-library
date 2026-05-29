@@ -1,0 +1,27 @@
+---
+{
+  "name": "Wildlife Analysis",
+  "artist": "Boards of Canada",
+  "album": "Music Has the Right to Children",
+  "year": 1998,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:15",
+  "track": "1/18",
+  "plays": 8,
+  "release_date": "1998-04-20",
+  "added_date": "2023-05-02"
+}
+---
+
+# Wildlife Analysis
+
+**[[../artists/Boards of Canada|Boards of Canada]]** · **[[../albums/Music Has the Right to Children|Music Has the Right to Children]]** (1998)
+
+Duration: 1:15  
+Genre: Electronic  
+Plays: 8  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

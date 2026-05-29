@@ -1,0 +1,30 @@
+---
+{
+  "name": "Going to California",
+  "artist": "Led Zeppelin",
+  "album": "Led Zeppelin IV (Remastered)",
+  "year": 1971,
+  "genre": "Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:32",
+  "track": "7/8",
+  "composer": "Jimmy Page & Robert Plant",
+  "plays": 5,
+  "skip_count": 1,
+  "release_date": "1971-11-08",
+  "added_date": "2023-05-02"
+}
+---
+
+# Going to California
+
+**[[../artists/Led Zeppelin|Led Zeppelin]]** · **[[../albums/Led Zeppelin IV (Remastered)|Led Zeppelin IV (Remastered)]]** (1971)
+
+Duration: 3:32  
+Genre: Rock  
+Composer: Jimmy Page & Robert Plant  
+Plays: 5  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

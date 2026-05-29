@@ -1,0 +1,25 @@
+---
+{
+  "name": "Going Through Hell",
+  "artist": "The Streets",
+  "album": "Computers and Blues",
+  "year": 2011,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:08",
+  "track": "2/14",
+  "release_date": "2011-01-28",
+  "added_date": "2026-05-09"
+}
+---
+
+# Going Through Hell
+
+**[[../artists/The Streets|The Streets]]** · **[[../albums/Computers and Blues|Computers and Blues]]** (2011)
+
+Duration: 3:08  
+Genre: Pop  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

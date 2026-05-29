@@ -1,0 +1,109 @@
+---
+type: playlist
+---
+
+# Movement 2024 Official Playlist
+
+99 tracks
+
+- [[../songs/00227 - _1991_|"1991"]] · [[../artists/Julia Govor|Julia Govor]] · 6:13
+- [[../songs/00452 - 300000003|300000003]] · [[../artists/999999999|999999999]] · 5:45
+- [[../songs/00525 - 6am|6am]] · [[../artists/Channel Tres|Channel Tres]] · 3:41
+- [[../songs/00686 - Mother Earth|Mother Earth]] · [[../artists/Fatima Hajji|Fatima Hajji]] · 3:38
+- [[../songs/00715 - Ethereal Stepping|Ethereal Stepping]] · [[../artists/AceMo, MoMa Ready & AceMoMa|AceMo, MoMa Ready & AceMoMa]] · 7:47
+- [[../songs/00730 - Acid King (F.U.S.E. Bass Dub)|Acid King (F.U.S.E. Bass Dub)]] · [[../artists/Richie Hawtin|Richie Hawtin]] · 5:45
+- [[../songs/00813 - The Best Night In Detroit|The Best Night In Detroit]] · [[../artists/Reference|Reference]] · 8:37
+- [[../songs/00914 - Bowie in Harmony|Bowie in Harmony]] · [[../artists/Ellen Allien|Ellen Allien]] · 6:22
+- [[../songs/01203 - Anomaly|Anomaly]] · [[../artists/Armanni Reign|Armanni Reign]] · 3:49
+- [[../songs/01372 - Steal & Adapt (or)|Steal & Adapt (or)]] · [[../artists/Paranoid London|Paranoid London]] · 4:34
+- [[../songs/01466 - Atlanta|Atlanta]] · [[../artists/DJ Tennis|DJ Tennis]] · 7:18
+- [[../songs/01539 - A Feeling|A Feeling]] · [[../artists/LADYMONIX|LADYMONIX]] · 6:00
+- [[../songs/01733 - Respect The Source|Respect The Source]] · [[../artists/Barclay Crenshaw|Barclay Crenshaw]] · 3:01
+- [[../songs/02129 - The Way Back|The Way Back]] · [[../artists/Solomun|Solomun]] · 7:24
+- [[../songs/02405 - Both of Us (Edit)|Both of Us (Edit)]] · [[../artists/Jayda G|Jayda G]] · 3:49
+- [[../songs/02470 - BREAK MY SOUL (Honey Dijon Remix)|BREAK MY SOUL (Honey Dijon Remix)]] · [[../artists/Beyoncé & Honey Dijon|Beyoncé & Honey Dijon]] · 6:27
+- [[../songs/02519 - Burn Dem Bridges|Burn Dem Bridges]] · [[../artists/Skin On Skin|Skin On Skin]] · 2:55
+- [[../songs/02715 - Universal Spirit|Universal Spirit]] · [[../artists/DJ Cent|DJ Cent]] · 6:12
+- [[../songs/03321 - Daddy Wants a Ride|Daddy Wants a Ride]] · [[../artists/Tylr_|Tylr_]] · 8:30
+- [[../songs/03497 - Nebula (Original Mix)|Nebula (Original Mix)]] · [[../artists/Delano Smith|Delano Smith]] · 7:26
+- [[../songs/03660 - TX Pluck|TX Pluck]] · [[../artists/2Lanes|2Lanes]] · 5:11
+- [[../songs/03778 - Do It All Night|Do It All Night]] · [[../artists/DJ Minx|DJ Minx]] · 7:46
+- [[../songs/03904 - Don't Go (Gerd Janson Re-Work - Shorter Edit)|Don't Go (Gerd Janson Re-Work - Shorter Edit)]] · [[../artists/Julie McDermott|Julie McDermott]] · 2:26
+- [[../songs/04193 - Elevate|Elevate]] · [[../artists/Patrick Mason, Radio Slave & SRVD|Patrick Mason, Radio Slave & SRVD]] · 8:13
+- [[../songs/04410 - Less Distraction|Less Distraction]] · [[../artists/Adiel|Adiel]] · 7:16
+- [[../songs/04542 - U1-U8|U1-U8]] · [[../artists/Martyn|Martyn]] · 6:25
+- [[../songs/04660 - Feel It|Feel It]] · [[../artists/Stacey Pullen|Stacey Pullen]] · 7:38
+- [[../songs/04770 - Leo|Leo]] · [[../artists/dreamcastmoe|dreamcastmoe]] · 1:50
+- [[../songs/04835 - Godzilla (Remix)|Godzilla (Remix)]] · [[../artists/DJ Godfather|DJ Godfather]] · 1:08
+- [[../songs/05113 - Unknown Destination|Unknown Destination]] · [[../artists/James Ruskin|James Ruskin]] · 4:42
+- [[../songs/05270 - De-Orbit (Remastered 2021)|De-Orbit (Remastered 2021)]] · [[../artists/Speedy J|Speedy J]] · 6:10
+- [[../songs/05271 - Giodisco|Giodisco]] · [[../artists/LP Giobbi|LP Giobbi]] · 2:43
+- [[../songs/05318 - Glory (feat. Waajeed)|Glory (feat. Waajeed)]] · [[../artists/Dames Brown|Dames Brown]] · 3:52
+- [[../songs/05321 - Gmhdisciple Tech|Gmhdisciple Tech]] · [[../artists/Hotwaxx Hale|Hotwaxx Hale]] · 2:07
+- [[../songs/06246 - I'm In Trouble|I'm In Trouble]] · [[../artists/Rimarkable|Rimarkable]] · 8:44
+- [[../songs/06488 - Inner City Life|Inner City Life]] · [[../artists/Goldie|Goldie]] · 7:00
+- [[../songs/06531 - Into the Dark|Into the Dark]] · [[../artists/The Saunderson Brothers|The Saunderson Brothers]] · 3:41
+- [[../songs/06836 - Riod|Riod]] · [[../artists/Juan Atkins, Moritz von Oswald & Borderland|Juan Atkins, Moritz von Oswald & Borderland]] · 9:14
+- [[../songs/06878 - Just Say|Just Say]] · [[../artists/Tara Carosielli & Coco & Breezy|Tara Carosielli & Coco & Breezy]] · 2:46
+- [[../songs/06879 - Just Work It (Instrumental Mix)|Just Work It (Instrumental Mix)]] · [[../artists/DJ 3000|DJ 3000]] · 5:31
+- [[../songs/07200 - Kilode Remix|Kilode Remix]] · [[../artists/Carl Craig|Carl Craig]] · 8:25
+- [[../songs/07560 - Legend|Legend]] · [[../artists/Indira Paganotto|Indira Paganotto]] · 6:26
+- [[../songs/07811 - Love If You Need It (feat. Fi McCluskey) [Mousse T.'s Classic Shizzle]|Love If You Need It (feat. Fi McCluskey) [Mousse T.'s Classic Shizzle]]] · [[../artists/Horse Meat Disco|Horse Meat Disco]] · 3:24
+- [[../songs/07858 - SP12 Beat|SP12 Beat]] · [[../artists/Mount Kimbie|Mount Kimbie]] · 2:32
+- [[../songs/07953 - China Blue|China Blue]] · [[../artists/dBridge|dBridge]] · 6:38
+- [[../songs/08170 - Margaret|Margaret]] · [[../artists/Major League DJz & Victony|Major League DJz & Victony]] · 5:31
+- [[../songs/08177 - Mastermind (Edit)|Mastermind (Edit)]] · [[../artists/Ataxia & Mister Joshooa|Ataxia & Mister Joshooa]] · 4:05
+- [[../songs/08321 - Right Now|Right Now]] · [[../artists/Waajeed|Waajeed]] · 6:14
+- [[../songs/08502 - Missing Peace|Missing Peace]] · [[../artists/dream beach|dream beach]] · 4:17
+- [[../songs/08607 - Moon Rocks|Moon Rocks]] · [[../artists/Hiroko Yamamura|Hiroko Yamamura]] · 7:14
+- [[../songs/08821 - First Day Out|First Day Out]] · [[../artists/Tee Grizzley|Tee Grizzley]] · 4:14
+- [[../songs/08906 - Nectar Collector|Nectar Collector]] · [[../artists/Drummer B|Drummer B]] · 6:16
+- [[../songs/09137 - No Place Like Home|No Place Like Home]] · [[../artists/Partiboi69|Partiboi69]] · 3:30
+- [[../songs/09260 - Notice|Notice]] · [[../artists/Tammy Lakkis|Tammy Lakkis]] · 6:18
+- [[../songs/09747 - Smith Lake|Smith Lake]] · [[../artists/Ryan Elliott|Ryan Elliott]] · 6:04
+- [[../songs/09748 - An Ode To Audre|An Ode To Audre]] · [[../artists/Tama Sumo & Lakuti|Tama Sumo & Lakuti]] · 6:05
+- [[../songs/09749 - Other Side|Other Side]] · [[../artists/Azzecca|Azzecca]] · 4:04
+- [[../songs/09831 - Let Me Go|Let Me Go]] · [[../artists/Sheefy McFly|Sheefy McFly]] · 2:16
+- [[../songs/09876 - Because Of Detroit|Because Of Detroit]] · [[../artists/DJ Holographic|DJ Holographic]] · 6:19
+- [[../songs/10119 - Pills|Pills]] · [[../artists/Seth Troxler|Seth Troxler]] · 6:09
+- [[../songs/10214 - Fall Back|Fall Back]] · [[../artists/James Blake|James Blake]] · 4:01
+- [[../songs/10247 - Poison Us|Poison Us]] · [[../artists/Francois Dillinger|Francois Dillinger]] · 5:11
+- [[../songs/10312 - Positive Vibin'|Positive Vibin']] · [[../artists/Loco Dice|Loco Dice]] · 3:20
+- [[../songs/10367 - I Feel the Rhythm|I Feel the Rhythm]] · [[../artists/Ron Trent|Ron Trent]] · 6:24
+- [[../songs/10399 - Atlantis (I Need You)|Atlantis (I Need You)]] · [[../artists/LTJ Bukem|LTJ Bukem]] · 6:34
+- [[../songs/10759 - Reasons to Love You|Reasons to Love You]] · [[../artists/Nicole Moudaber|Nicole Moudaber]] · 3:14
+- [[../songs/10947 - Reverie|Reverie]] · [[../artists/Sama’ Abdulhadi|Sama’ Abdulhadi]] · 6:37
+- [[../songs/10976 - What’s That Noise|What’s That Noise]] · [[../artists/Colin Benders|Colin Benders]] · 12:44
+- [[../songs/11015 - Rock With Me|Rock With Me]] · [[../artists/Will Clarke|Will Clarke]] · 3:25
+- [[../songs/11205 - Voodoo|Voodoo]] · [[../artists/Gorgon City|Gorgon City]] · 3:34
+- [[../songs/11261 - Saving Up|Saving Up]] · [[../artists/Dom Dolla|Dom Dolla]] · 3:27
+- [[../songs/11389 - Awake|Awake]] · [[../artists/Joseph Capriati|Joseph Capriati]] · 9:18
+- [[../songs/11408 - Serotonin Moonbeams|Serotonin Moonbeams]] · [[../artists/The Blessed Madonna|The Blessed Madonna]] · 4:49
+- [[../songs/11449 - You Gonna Want Me|You Gonna Want Me]] · [[../artists/Tiga|Tiga]] · 3:58
+- [[../songs/11726 - My Body|My Body]] · [[../artists/Skream|Skream]] · 5:29
+- [[../songs/11927 - Something Here for the Club (Vocal)|Something Here for the Club (Vocal)]] · [[../artists/Terrence Parker|Terrence Parker]] · 6:42
+- [[../songs/12168 - Speaker Box (Deeper Detroit Mix)|Speaker Box (Deeper Detroit Mix)]] · [[../artists/Bruce Bailey|Bruce Bailey]] · 5:58
+- [[../songs/12288 - Steady Pace|Steady Pace]] · [[../artists/VTSS & Boys Noize|VTSS & Boys Noize]] · 2:26
+- [[../songs/12491 - She Raised Us in Sunset Park|She Raised Us in Sunset Park]] · [[../artists/musclecars|musclecars]] · 7:10
+- [[../songs/12661 - Super Noogle|Super Noogle]] · [[../artists/DRS & Dogger|DRS & Dogger]] · 3:41
+- [[../songs/13513 - Submission|Submission]] · [[../artists/Augustus Williams|Augustus Williams]] · 7:17
+- [[../songs/14128 - Beat 'Em Up (feat. Winnettra)|Beat 'Em Up (feat. Winnettra)]] · [[../artists/T.Linder & DJ Seoul|T.Linder & DJ Seoul]] · 5:03
+- [[../songs/14398 - Thr33 6ix 5ive|Thr33 6ix 5ive]] · [[../artists/HoneyLuv|HoneyLuv]] · 2:31
+- [[../songs/14554 - To Be in Love (MAW '99 Mix) [feat. India]|To Be in Love (MAW '99 Mix) [feat. India]]] · [[../artists/Masters At Work|Masters At Work]] · 11:54
+- [[../songs/14627 - Toss It|Toss It]] · [[../artists/Dee Diggs|Dee Diggs]] · 4:53
+- [[../songs/14706 - Transmutation|Transmutation]] · [[../artists/Huey Mnemonic|Huey Mnemonic]] · 5:36
+- [[../songs/14774 - Chor Javon (Trees Mashup Mix)|Chor Javon (Trees Mashup Mix)]] · [[../artists/Kasper Hate|Kasper Hate]] · 4:00
+- [[../songs/14848 - Turn off the Lights|Turn off the Lights]] · [[../artists/Chris Lake & Alexis Roberts|Chris Lake & Alexis Roberts]] · 3:30
+- [[../songs/15155 - Stuck in a Loop (feat. DRS)|Stuck in a Loop (feat. DRS)]] · [[../artists/Adred & Ant TC1|Adred & Ant TC1]] · 5:01
+- [[../songs/15189 - Tell You No Lie|Tell You No Lie]] · [[../artists/Floorplan|Floorplan]] · 8:24
+- [[../songs/15251 - Vocoder|Vocoder]] · [[../artists/Floating Points|Floating Points]] · 7:35
+- [[../songs/15268 - Do You Love Me_|Do You Love Me?]] · [[../artists/TekNoNo|TekNoNo]] · 4:29
+- [[../songs/15277 - Memory Lake|Memory Lake]] · [[../artists/Special Request|Special Request]] · 5:39
+- [[../songs/15406 - Daydream|Daydream]] · [[../artists/I Hate Models|I Hate Models]] · 7:43
+- [[../songs/15474 - We All Move Together (Kevin Saunderson X Latroit Remix)|We All Move Together (Kevin Saunderson X Latroit Remix)]] · [[../artists/Inner City, IDRIS & Kevin Saunderson|Inner City, IDRIS & Kevin Saunderson]] · 3:20
+- [[../songs/15516 - We Met Under The Strobe Light|We Met Under The Strobe Light]] · [[../artists/Héctor Oaks|Héctor Oaks]] · 5:45
+- [[../songs/15736 - Dead Sun|Dead Sun]] · [[../artists/British Murder Boys|British Murder Boys]] · 6:54
+- [[../songs/15806 - One More Fluorescent Rush|One More Fluorescent Rush]] · [[../artists/Avalon Emerson|Avalon Emerson]] · 6:27
+- [[../songs/16081 - Right Here, Right Now|Right Here, Right Now]] · [[../artists/Fatboy Slim|Fatboy Slim]] · 6:27
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,29 @@
+---
+{
+  "name": "Belief",
+  "artist": "John Mayer",
+  "album": "Continuum",
+  "year": 2006,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:02",
+  "track": "3/12",
+  "composer": "John Mayer",
+  "plays": 2,
+  "release_date": "2006-09-12",
+  "added_date": "2025-05-30"
+}
+---
+
+# Belief
+
+**[[../artists/John Mayer|John Mayer]]** · **[[../albums/Continuum|Continuum]]** (2006)
+
+Duration: 4:02  
+Genre: Pop  
+Composer: John Mayer  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

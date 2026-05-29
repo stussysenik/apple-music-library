@@ -1,0 +1,29 @@
+---
+{
+  "name": "Miroir (Un)",
+  "artist": "Paradis",
+  "album": "Recto Verso",
+  "year": 2016,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:48",
+  "track": "7/12",
+  "composer": "Simon Mény & Pierre Rousseau",
+  "plays": 1,
+  "release_date": "2016-09-23",
+  "added_date": "2026-05-29"
+}
+---
+
+# Miroir (Un)
+
+**[[../artists/Paradis|Paradis]]** · **[[../albums/Recto Verso|Recto Verso]]** (2016)
+
+Duration: 4:48  
+Genre: Electronic  
+Composer: Simon Mény & Pierre Rousseau  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

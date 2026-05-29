@@ -1,0 +1,21 @@
+---
+{
+  "name": "EMP - First Project, Senik",
+  "kind": "MPEG audio file",
+  "duration": "2:00",
+  "plays": 1,
+  "skip_count": 1,
+  "added_date": "2021-02-16"
+}
+---
+
+# EMP - First Project, Senik
+
+**[[../artists/_Unknown Artist|_Unknown Artist]]** · **[[../albums/_Singles & Loose|_Singles & Loose]]**
+
+Duration: 2:00  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

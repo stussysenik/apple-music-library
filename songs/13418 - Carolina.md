@@ -1,0 +1,27 @@
+---
+{
+  "name": "Carolina",
+  "artist": "Zero 7",
+  "album": "The Garden (Special Edition)",
+  "year": 2006,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:49",
+  "track": "15/23",
+  "plays": 1,
+  "release_date": "2006-05-12",
+  "added_date": "2025-06-11"
+}
+---
+
+# Carolina
+
+**[[../artists/Zero 7|Zero 7]]** · **[[../albums/The Garden (Special Edition)|The Garden (Special Edition)]]** (2006)
+
+Duration: 4:49  
+Genre: Electronic  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

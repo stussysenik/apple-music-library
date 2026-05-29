@@ -1,0 +1,28 @@
+---
+{
+  "name": "2 Minutes of Your Time",
+  "artist": "Method Man",
+  "album": "The Meth Lab",
+  "year": 2015,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:08",
+  "track": "7/36",
+  "plays": 2,
+  "skip_count": 1,
+  "release_date": "2015-08-21",
+  "added_date": "2024-08-13"
+}
+---
+
+# 2 Minutes of Your Time
+
+**[[../artists/Method Man|Method Man]]** · **[[../albums/The Meth Lab|The Meth Lab]]** (2015)
+
+Duration: 2:08  
+Genre: Hip-Hop/Rap  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

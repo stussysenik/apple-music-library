@@ -1,0 +1,28 @@
+---
+{
+  "name": "Shootem Up",
+  "artist": "Snoop Dogg",
+  "album": "Ego Trippin'",
+  "year": 2008,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:40",
+  "track": "23/24",
+  "composer": "Calvin Broadus & T. Martin",
+  "skip_count": 1,
+  "release_date": "2008-01-01",
+  "added_date": "2024-10-12"
+}
+---
+
+# Shootem Up
+
+**[[../artists/Snoop Dogg|Snoop Dogg]]** · **[[../albums/Ego Trippin'|Ego Trippin']]** (2008)
+
+Duration: 3:40  
+Genre: Hip-Hop/Rap  
+Composer: Calvin Broadus & T. Martin  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

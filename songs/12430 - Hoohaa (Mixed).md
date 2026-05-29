@@ -1,0 +1,31 @@
+---
+{
+  "name": "Hoohaa (Mixed)",
+  "artist": "Christoph El Truento",
+  "album": "Stone Island Selected Works: Jacob Rochester, Mar 3, 2024 (DJ Mix)",
+  "year": 2024,
+  "genre": "Hip-Hop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:21",
+  "track": "64/92",
+  "plays": 7,
+  "skip_count": 2,
+  "loved": true,
+  "compilation": true,
+  "release_date": "2024-03-03",
+  "added_date": "2024-11-04"
+}
+---
+
+# Hoohaa (Mixed)
+
+**[[../artists/Christoph El Truento|Christoph El Truento]]** · **[[../albums/Stone Island Selected Works_ Jacob Rochester, Mar 3, 2024 (DJ Mix)|Stone Island Selected Works: Jacob Rochester, Mar 3, 2024 (DJ Mix)]]** (2024)
+
+Duration: 1:21  
+Genre: Hip-Hop  
+Plays: 7  
+Favorited  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]]
+
+*Apple Music Library export — 2026-05-29*

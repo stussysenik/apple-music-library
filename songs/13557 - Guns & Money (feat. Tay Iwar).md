@@ -1,0 +1,28 @@
+---
+{
+  "name": "Guns & Money (feat. Tay Iwar)",
+  "artist": "Headie One",
+  "album": "The Last One",
+  "year": 2024,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:33",
+  "track": "18/20",
+  "composer": "Tay Iwar & Irving Adjei",
+  "explicit": true,
+  "release_date": "2024-06-28",
+  "added_date": "2024-08-02"
+}
+---
+
+# Guns & Money (feat. Tay Iwar)
+
+**[[../artists/Headie One|Headie One]]** · **[[../albums/The Last One|The Last One]]** (2024)
+
+Duration: 3:33  
+Genre: Hip-Hop/Rap  
+Composer: Tay Iwar & Irving Adjei  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

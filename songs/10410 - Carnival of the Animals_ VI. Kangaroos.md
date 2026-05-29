@@ -1,0 +1,31 @@
+---
+{
+  "name": "Carnival of the Animals: VI. Kangaroos",
+  "artist": "Marian Lapsansky & Peter Toperczer",
+  "album": "Prokofiev: Pierre et le loup - Britten: Guide de l'orchestre pour les jeunes - Saint-Saëns: Le carnaval des animaux",
+  "year": 1990,
+  "genre": "Classical",
+  "kind": "Apple Music AAC audio file",
+  "duration": "0:56",
+  "track": "6/41",
+  "composer": "Camille Saint-Saëns",
+  "grouping": "Carnival of the Animals",
+  "plays": 2,
+  "release_date": "1990-02-07",
+  "added_date": "2025-05-31"
+}
+---
+
+# Carnival of the Animals: VI. Kangaroos
+
+**[[../artists/Marian Lapsansky & Peter Toperczer|Marian Lapsansky & Peter Toperczer]]** · **[[../albums/Prokofiev_ Pierre et le loup - Britten_ Guide de l'orchestre pour les jeunes - Saint-Saëns_ Le carnaval des animaux|Prokofiev: Pierre et le loup - Britten: Guide de l'orchestre pour les jeunes - Saint-Saëns: Le carnaval des animaux]]** (1990)
+
+Duration: 0:56  
+Genre: Classical  
+Composer: Camille Saint-Saëns  
+Grouping: Carnival of the Animals  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

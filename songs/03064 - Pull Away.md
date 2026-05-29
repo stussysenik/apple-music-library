@@ -1,0 +1,28 @@
+---
+{
+  "name": "Pull Away",
+  "artist": "Leon Bridges",
+  "album": "Coming Home (Deluxe)",
+  "year": 2015,
+  "genre": "R&B/Soul",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:02",
+  "track": "8/15",
+  "composer": "Austin Michael Jenkins, Joshua Block & Chris Vivion",
+  "skip_count": 1,
+  "release_date": "2015-06-23",
+  "added_date": "2024-06-10"
+}
+---
+
+# Pull Away
+
+**[[../artists/Leon Bridges|Leon Bridges]]** · **[[../albums/Coming Home (Deluxe)|Coming Home (Deluxe)]]** (2015)
+
+Duration: 3:02  
+Genre: R&B/Soul  
+Composer: Austin Michael Jenkins, Joshua Block & Chris Vivion  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

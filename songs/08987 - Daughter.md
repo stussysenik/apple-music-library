@@ -1,0 +1,29 @@
+---
+{
+  "name": "Daughter",
+  "artist": "Four Tet",
+  "album": "New Energy",
+  "year": 2017,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:55",
+  "track": "12/14",
+  "composer": "Kieran Hebden",
+  "plays": 1,
+  "release_date": "2017-09-29",
+  "added_date": "2025-12-10"
+}
+---
+
+# Daughter
+
+**[[../artists/Four Tet|Four Tet]]** · **[[../albums/New Energy|New Energy]]** (2017)
+
+Duration: 4:55  
+Genre: Electronic  
+Composer: Kieran Hebden  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

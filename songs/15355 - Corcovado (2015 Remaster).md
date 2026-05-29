@@ -1,0 +1,28 @@
+---
+{
+  "name": "Corcovado (2015 Remaster)",
+  "artist": "Everything But the Girl",
+  "album": "Walking Wounded (Deluxe Edition)",
+  "year": 1996,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:54",
+  "track": "12/15",
+  "disc": "1/2",
+  "plays": 2,
+  "release_date": "1996-01-01",
+  "added_date": "2026-01-05"
+}
+---
+
+# Corcovado (2015 Remaster)
+
+**[[../artists/Everything But the Girl|Everything But the Girl]]** · **[[../albums/Walking Wounded (Deluxe Edition)|Walking Wounded (Deluxe Edition)]]** (1996)
+
+Duration: 3:54  
+Genre: Pop  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

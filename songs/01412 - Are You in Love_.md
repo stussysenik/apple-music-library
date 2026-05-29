@@ -1,0 +1,27 @@
+---
+{
+  "name": "Are You in Love?",
+  "artist": "James Blake",
+  "album": "Assume Form",
+  "year": 2019,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:17",
+  "track": "7/12",
+  "composer": "James Blake",
+  "release_date": "2019-01-18",
+  "added_date": "2026-05-08"
+}
+---
+
+# Are You in Love?
+
+**[[../artists/James Blake|James Blake]]** · **[[../albums/Assume Form|Assume Form]]** (2019)
+
+Duration: 3:17  
+Genre: Electronic  
+Composer: James Blake  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

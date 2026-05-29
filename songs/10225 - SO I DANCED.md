@@ -1,0 +1,29 @@
+---
+{
+  "name": "SO I DANCED",
+  "artist": "Walter The Producer",
+  "album": "PLEASE HELP ME I'M SCARED",
+  "year": 2024,
+  "genre": "Alternative",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:27",
+  "track": "3/12",
+  "composer": "Walter The Producer",
+  "plays": 3,
+  "release_date": "2024-05-01",
+  "added_date": "2024-07-09"
+}
+---
+
+# SO I DANCED
+
+**[[../artists/Walter The Producer|Walter The Producer]]** · **[[../albums/PLEASE HELP ME I'M SCARED|PLEASE HELP ME I'M SCARED]]** (2024)
+
+Duration: 3:27  
+Genre: Alternative  
+Composer: Walter The Producer  
+Plays: 3  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

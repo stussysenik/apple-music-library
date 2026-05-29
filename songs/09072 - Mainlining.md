@@ -1,0 +1,29 @@
+---
+{
+  "name": "Mainlining",
+  "artist": "Layo & Bushwacka!",
+  "album": "Night Works",
+  "year": 2002,
+  "genre": "Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:12",
+  "track": "6/18",
+  "composer": "Layo Paskin & Matthew Benjamin",
+  "plays": 1,
+  "release_date": "2002-07-01",
+  "added_date": "2026-02-10"
+}
+---
+
+# Mainlining
+
+**[[../artists/Layo & Bushwacka!|Layo & Bushwacka!]]** · **[[../albums/Night Works|Night Works]]** (2002)
+
+Duration: 1:12  
+Genre: Rock  
+Composer: Layo Paskin & Matthew Benjamin  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

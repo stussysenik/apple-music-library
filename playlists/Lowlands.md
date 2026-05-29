@@ -1,0 +1,105 @@
+---
+type: playlist
+---
+
+# Lowlands
+
+95 tracks
+
+- [[../songs/00226 - Kinky|Kinky]] · [[../artists/bby|bby]] · 2:14
+- [[../songs/00613 - May Ninth|May Ninth]] · [[../artists/Khruangbin|Khruangbin]] · 3:12
+- [[../songs/00851 - Afterparty|Afterparty]] · [[../artists/Gotu Jim|Gotu Jim]] · 2:22
+- [[../songs/01634 - BACKBONE|BACKBONE]] · [[../artists/Chase & Status & Stormzy|Chase & Status & Stormzy]] · 2:46
+- [[../songs/01675 - Baddy On the Floor (feat. Honey Dijon)|Baddy On the Floor (feat. Honey Dijon)]] · [[../artists/Jamie xx|Jamie xx]] · 3:42
+- [[../songs/01737 - Alice|Alice]] · [[../artists/bassvictim|bassvictim]] · 2:05
+- [[../songs/02021 - Binge|Binge]] · [[../artists/DEADLETTER|DEADLETTER]] · 3:15
+- [[../songs/02208 - Words Lost Meaning|Words Lost Meaning]] · [[../artists/The Murder Capital|The Murder Capital]] · 3:45
+- [[../songs/02321 - Blue Angel (feat. Clairo)|Blue Angel (feat. Clairo)]] · [[../artists/Danny L Harle|Danny L Harle]] · 3:15
+- [[../songs/02528 - Buss a Whine (feat. Bamby)|Buss a Whine (feat. Bamby)]] · [[../artists/Kybba & Leftside|Kybba & Leftside]] · 2:27
+- [[../songs/02581 - Calm Waters|Calm Waters]] · [[../artists/Bnnyhunna|Bnnyhunna]] · 4:55
+- [[../songs/02658 - Doomsday Blue|Doomsday Blue]] · [[../artists/Bambie Thug|Bambie Thug]] · 3:03
+- [[../songs/03022 - If You Don't Want My Love|If You Don't Want My Love]] · [[../artists/Jalen Ngonda|Jalen Ngonda]] · 2:26
+- [[../songs/03043 - Comic Trip|Comic Trip]] · [[../artists/Sylvie Kreusch|Sylvie Kreusch]] · 3:32
+- [[../songs/03192 - Crispy Skin|Crispy Skin]] · [[../artists/Squid|Squid]] · 6:19
+- [[../songs/03280 - Bocanegra|Bocanegra]] · [[../artists/Sonido Gallo Negro|Sonido Gallo Negro]] · 4:22
+- [[../songs/03464 - Egyptian Luvr|Egyptian Luvr]] · [[../artists/Rejjie Snow, Dana Williams & Aminé|Rejjie Snow, Dana Williams & Aminé]] · 4:16
+- [[../songs/03945 - DOPAMINE|DOPAMINE]] · [[../artists/Weval|Weval]] · 2:49
+- [[../songs/04066 - De kunst van animositeit|De kunst van animositeit]] · [[../artists/Ploegendienst|Ploegendienst]] · 2:28
+- [[../songs/04137 - eat, sleep, slay, 🔁|eat, sleep, slay, 🔁]] · [[../artists/horsegiirL|horsegiirL]] · 2:29
+- [[../songs/04327 - Escapism|Escapism.]] · [[../artists/RAYE & 070 Shake|RAYE & 070 Shake]] · 4:32
+- [[../songs/04350 - Tumult|Tumult]] · [[../artists/Trolska Polska|Trolska Polska]] · 2:56
+- [[../songs/04352 - Take A Sexy Picture Of Me|Take A Sexy Picture Of Me]] · [[../artists/CMAT|CMAT]] · 3:49
+- [[../songs/04450 - Eyes Don't Lie|Eyes Don't Lie]] · [[../artists/Kingfishr|Kingfishr]] · 3:46
+- [[../songs/04538 - Fall In Love|Fall In Love]] · [[../artists/Jennifer Loveless|Jennifer Loveless]] · 5:49
+- [[../songs/04758 - flight fm|flight fm]] · [[../artists/Joy Orbison|Joy Orbison]] · 4:07
+- [[../songs/04834 - For the Better|For the Better]] · [[../artists/Marathon|Marathon]] · 3:25
+- [[../songs/04851 - Besties|Besties]] · [[../artists/Black Country, New Road|Black Country, New Road]] · 3:36
+- [[../songs/04873 - Angels in Tibet|Angels in Tibet]] · [[../artists/Amaarae|Amaarae]] · 2:22
+- [[../songs/04950 - To The World|To The World]] · [[../artists/CHAMOS|CHAMOS]] · 3:24
+- [[../songs/05166 - Gaslighter|Gaslighter]] · [[../artists/Bokoesam, Poke & Tribal Kush|Bokoesam, Poke & Tribal Kush]] · 2:06
+- [[../songs/05228 - Smoko|Smoko]] · [[../artists/The Chats|The Chats]] · 2:59
+- [[../songs/05276 - Girls|Girls]] · [[../artists/The Dare|The Dare]] · 1:59
+- [[../songs/05325 - go|go]] · [[../artists/Cat Burns|Cat Burns]] · 3:35
+- [[../songs/05349 - Goatmeal|Goatmeal]] · [[../artists/LustSickPuppy|LustSickPuppy]] · 1:44
+- [[../songs/05431 - Good Looking|Good Looking]] · [[../artists/Suki Waterhouse|Suki Waterhouse]] · 3:34
+- [[../songs/05432 - Good Luck, Babe!|Good Luck, Babe!]] · [[../artists/Chappell Roan|Chappell Roan]] · 3:38
+- [[../songs/05444 - Goodie Bag|Goodie Bag]] · [[../artists/Still Woozy|Still Woozy]] · 2:26
+- [[../songs/05573 - Grind Pon Mi|Grind Pon Mi]] · [[../artists/FS Green|FS Green]] · 2:09
+- [[../songs/05651 - Hacker|Hacker]] · [[../artists/SALOME|SALOME]] · 5:04
+- [[../songs/05698 - He's My Man|He's My Man]] · [[../artists/Luvcat|Luvcat]] · 3:52
+- [[../songs/05918 - Home|Home]] · [[../artists/Good Neighbours|Good Neighbours]] · 2:37
+- [[../songs/05982 - Sober|Sober]] · [[../artists/Bartees Strange|Bartees Strange]] · 3:41
+- [[../songs/05986 - Hot Gum|Hot Gum]] · [[../artists/SOFIA ISELLA|SOFIA ISELLA]] · 4:00
+- [[../songs/06225 - I Walk This Earth All by Myself|I Walk This Earth All by Myself]] · [[../artists/EKKSTACY|EKKSTACY]] · 2:25
+- [[../songs/06298 - If U Need It|If U Need It]] · [[../artists/Sammy Virji|Sammy Virji]] · 3:00
+- [[../songs/06303 - Wasting My Young Years|Wasting My Young Years]] · [[../artists/London Grammar|London Grammar]] · 3:24
+- [[../songs/06318 - IGNORED|IGNORED]] · [[../artists/Boko Yout|Boko Yout]] · 2:46
+- [[../songs/06466 - High Time|High Time]] · [[../artists/4am Kru|4am Kru]] · 3:42
+- [[../songs/06475 - Last Resort|Last Resort]] · [[../artists/Papa Roach|Papa Roach]] · 3:19
+- [[../songs/06585 - Isencane Lengane|Isencane Lengane]] · [[../artists/The Joy|The Joy]] · 2:40
+- [[../songs/06699 - Fall in Love with You|Fall in Love with You.]] · [[../artists/Montell Fish|Montell Fish]] · 2:12
+- [[../songs/06944 - Rakata|Rakata]] · [[../artists/Arca|Arca]] · 2:31
+- [[../songs/07067 - The Tinker|The Tinker]] · [[../artists/Maruja|Maruja]] · 5:16
+- [[../songs/07153 - El Sueno|El Sueno]] · [[../artists/LA LOM|LA LOM]] · 4:08
+- [[../songs/07239 - Last Girls At The Party|Last Girls At The Party]] · [[../artists/The Beaches|The Beaches]] · 2:42
+- [[../songs/07276 - Call Me|Call Me]] · [[../artists/Thys|Thys]] · 3:56
+- [[../songs/07467 - Lifetime|Lifetime]] · [[../artists/Goldkimono|Goldkimono]] · 4:16
+- [[../songs/07716 - CRUISING TO SELF SOOTHE|CRUISING TO SELF SOOTHE]] · [[../artists/Ecca Vandal|Ecca Vandal]] · 2:30
+- [[../songs/08069 - Maisha|Maisha]] · [[../artists/The Zawose Queens|The Zawose Queens]] · 5:00
+- [[../songs/08084 - Act Bad|Act Bad]] · [[../artists/BASHKKA|BASHKKA]] · 4:47
+- [[../songs/08259 - Bandolero|Bandolero]] · [[../artists/Mula B|Mula B]] · 3:54
+- [[../songs/08327 - Mercy (feat. Jacob Lusk)|Mercy (feat. Jacob Lusk)]] · [[../artists/The Blessed Madonna|The Blessed Madonna]] · 2:58
+- [[../songs/08631 - Broken Friendship Bracelet|Broken Friendship Bracelet]] · [[../artists/Himera|Himera]] · 2:20
+- [[../songs/08740 - POP|POP]] · [[../artists/Rolrolrol|Rolrolrol]] · 5:27
+- [[../songs/08878 - narcose|narcose]] · [[../artists/Sef|Sef]] · 2:53
+- [[../songs/08949 - Lurking Orange|Lurking Orange]] · [[../artists/Interstellar Funk & Loradeniz|Interstellar Funk & Loradeniz]] · 4:48
+- [[../songs/09167 - Busker Flow|Busker Flow]] · [[../artists/Kofi Stone|Kofi Stone]] · 2:28
+- [[../songs/09249 - Are You Bored Yet_ (feat. Clairo)|Are You Bored Yet? (feat. Clairo)]] · [[../artists/Wallows|Wallows]] · 2:58
+- [[../songs/09678 - Capricorn|Capricorn]] · [[../artists/Vampire Weekend|Vampire Weekend]] · 4:09
+- [[../songs/09680 - Amsterdam|Amsterdam]] · [[../artists/Sarah Julia|Sarah Julia]] · 4:05
+- [[../songs/09873 - Just My Luck|Just My Luck]] · [[../artists/Obongjayar|Obongjayar]] · 3:00
+- [[../songs/09906 - Paranoia|Paranoia]] · [[../artists/Maan|Maan]] · 3:14
+- [[../songs/10348 - Foam|Foam]] · [[../artists/Royel Otis|Royel Otis]] · 3:05
+- [[../songs/10362 - Pretty Girls|Pretty Girls]] · [[../artists/Frenna|Frenna]] · 2:25
+- [[../songs/10547 - Question Mark|Question Mark]] · [[../artists/Batu|Batu]] · 3:46
+- [[../songs/10881 - COLD|COLD]] · [[../artists/Nemzzz|Nemzzz]] · 2:23
+- [[../songs/11040 - Starburster|Starburster]] · [[../artists/Fontaines D.C|Fontaines D.C.]] · 3:41
+- [[../songs/11337 - Sea Palace|Sea Palace]] · [[../artists/BSS (AMS)|BSS (AMS)]] · 3:56
+- [[../songs/11410 - Rafters|Rafters]] · [[../artists/Antony Szmierek|Antony Szmierek]] · 3:07
+- [[../songs/11703 - Skanka|Skanka]] · [[../artists/Hamdi|Hamdi]] · 3:41
+- [[../songs/11807 - Trøllabundin|Trøllabundin]] · [[../artists/Eivør|Eivør]] · 4:30
+- [[../songs/11885 - Sleeping Lotus|Sleeping Lotus]] · [[../artists/Joep Beving|Joep Beving]] · 2:32
+- [[../songs/11952 - No One Knows|No One Knows]] · [[../artists/Queens of the Stone Age|Queens of the Stone Age]] · 4:38
+- [[../songs/12633 - Soh-Soh|Soh-Soh]] · [[../artists/Odeal|Odeal]] · 3:04
+- [[../songs/12635 - Sundress|Sundress]] · [[../artists/A$AP Rocky|A$AP Rocky]] · 2:38
+- [[../songs/13332 - Drama|Drama]] · [[../artists/Spencer Sutherland|Spencer Sutherland]] · 2:25
+- [[../songs/13392 - Once Again|Once Again]] · [[../artists/Tramhaus|Tramhaus]] · 3:34
+- [[../songs/13735 - Mangomouse|Mangomouse]] · [[../artists/Saoirse |Saoirse ]] · 6:37
+- [[../songs/14395 - Messy|Messy]] · [[../artists/Lola Young|Lola Young]] · 4:44
+- [[../songs/14864 - Are You Looking Up|Are You Looking Up]] · [[../artists/Mk.gee|Mk.gee]] · 2:46
+- [[../songs/15640 - I Got Friends|I Got Friends]] · [[../artists/Warmduscher|Warmduscher]] · 1:57
+- [[../songs/15823 - Wildfire|Wildfire]] · [[../artists/Sub Focus|Sub Focus]] · 3:35
+- [[../songs/16090 - Your New Morning Alarm|Your New Morning Alarm]] · [[../artists/Marc Rebillet|Marc Rebillet]] · 0:57
+- [[../songs/16211 - Судно (Борис Рыжий)|Судно (Борис Рыжий)]] · [[../artists/Molchat Doma|Molchat Doma]] · 2:21
+
+*Apple Music Library export — 2026-05-29*

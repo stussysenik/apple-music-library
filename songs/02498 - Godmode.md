@@ -1,0 +1,27 @@
+---
+{
+  "name": "Godmode",
+  "artist": "Kno & Sadistik",
+  "album": "Bring Me Back When the World Is Cured",
+  "year": 2022,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:08",
+  "track": "17/18",
+  "composer": "Kno & Sadistik",
+  "release_date": "2022-01-13",
+  "added_date": "2025-02-01"
+}
+---
+
+# Godmode
+
+**[[../artists/Kno & Sadistik|Kno & Sadistik]]** · **[[../albums/Bring Me Back When the World Is Cured|Bring Me Back When the World Is Cured]]** (2022)
+
+Duration: 4:08  
+Genre: Hip-Hop/Rap  
+Composer: Kno & Sadistik  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,26 @@
+---
+{
+  "name": "Champagne Supernova",
+  "artist": "Oasis",
+  "album": "(What's the Story) Morning Glory?",
+  "year": 1995,
+  "genre": "Indie Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "7:30",
+  "track": "12/12",
+  "composer": "Noel Gallagher",
+  "release_date": "1995-10-02"
+}
+---
+
+# Champagne Supernova
+
+**[[../artists/Oasis|Oasis]]** · **[[../albums/(What's the Story) Morning Glory_|(What's the Story) Morning Glory?]]** (1995)
+
+Duration: 7:30  
+Genre: Indie Rock  
+Composer: Noel Gallagher  
+
+Playlists: [[../playlists/Made for Spatial Audio|Made for Spatial Audio]]
+
+*Apple Music Library export — 2026-05-29*

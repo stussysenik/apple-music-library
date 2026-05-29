@@ -1,0 +1,117 @@
+---
+type: playlist
+---
+
+# 214 Mulberry Vol. 3
+
+107 tracks
+
+- [[../songs/00498 - It's a Shame|It's a Shame]] · [[../artists/Kool G Rap|Kool G Rap]] · 4:02
+- [[../songs/00687 - Amor|Amor]] · [[../artists/Secos & Molhados|Secos & Molhados]] · 2:16
+- [[../songs/00755 - Mysterious Vibes|Mysterious Vibes]] · [[../artists/The Blackbyrds|The Blackbyrds]] · 4:50
+- [[../songs/00832 - Khala My Friend|Khala My Friend]] · [[../artists/Amanaz|Amanaz]] · 3:23
+- [[../songs/00892 - Alfie's Theme Differently (From _Alfie_ Score)|Alfie's Theme Differently (From "Alfie" Score)]] · [[../artists/Sonny Rollins|Sonny Rollins]] · 3:44
+- [[../songs/00982 - Codine|Codine]] · [[../artists/The Leaves|The Leaves]] · 3:56
+- [[../songs/00984 - I Like It|I Like It]] · [[../artists/DeBarge|DeBarge]] · 4:39
+- [[../songs/01212 - Aftershower Funk (2013 - Remaster)|Aftershower Funk (2013 - Remaster)]] · [[../artists/Joe Bataan|Joe Bataan]] · 5:11
+- [[../songs/01399 - Chez le photographe du Motel (BOF _Ascenseur pour l'échafaud_)|Chez le photographe du Motel (BOF "Ascenseur pour l'échafaud")]] · [[../artists/Miles Davis|Miles Davis]] · 3:50
+- [[../songs/01400 - Nuit sur les Champs-Élysées (Take 2)|Nuit sur les Champs-Élysées (Take 2)]] · [[../artists/Miles Davis|Miles Davis]] · 5:22
+- [[../songs/01904 - Wanna Get To Know You (feat. Joe) [Explicit]|Wanna Get To Know You (feat. Joe) [Explicit]]] · [[../artists/G-Unit|G-Unit]] · 4:25
+- [[../songs/02135 - Love|Love]] · [[../artists/Mos Def|Mos Def]] · 4:23
+- [[../songs/02154 - U.N.I.T.Y|U.N.I.T.Y.]] · [[../artists/Queen Latifah|Queen Latifah]] · 4:10
+- [[../songs/02293 - Jane's Theme|Jane's Theme]] · [[../artists/Herbie Hancock|Herbie Hancock]] · 5:05
+- [[../songs/02446 - Brand New Girl|Brand New Girl]] · [[../artists/Billy Garner|Billy Garner]] · 3:41
+- [[../songs/02466 - Augusta, Angelica e Consolacao|Augusta, Angelica e Consolacao]] · [[../artists/Tom Zé|Tom Zé]] · 3:43
+- [[../songs/02513 - Candela (2021 - Remaster)|Candela (2021 - Remaster)]] · [[../artists/Buena Vista Social Club|Buena Vista Social Club]] · 5:29
+- [[../songs/02564 - Arriba Tipo|Arriba Tipo]] · [[../artists/Enrique Olivarez|Enrique Olivarez]] · 2:21
+- [[../songs/02846 - Boogie Oogie Oogie|Boogie Oogie Oogie]] · [[../artists/A Taste of Honey|A Taste of Honey]] · 3:43
+- [[../songs/02925 - Tudo o Que Você Podia Ser|Tudo o Que Você Podia Ser]] · [[../artists/Milton Nascimento|Milton Nascimento]] · 2:56
+- [[../songs/03019 - Body and Soul|Body and Soul]] · [[../artists/John Coltrane|John Coltrane]] · 5:41
+- [[../songs/03021 - I Want'a Do Something Freaky To You|I Want'a Do Something Freaky To You]] · [[../artists/Leon Haywood|Leon Haywood]] · 5:52
+- [[../songs/03134 - La Soledad|La Soledad]] · [[../artists/Ismael Rivera & Rafael Cortijo|Ismael Rivera & Rafael Cortijo]] · 3:33
+- [[../songs/03288 - The Makings of You|The Makings of You]] · [[../artists/Curtis Mayfield|Curtis Mayfield]] · 3:43
+- [[../songs/03306 - No Fear|No Fear]] · [[../artists/Originoo Gunn Clappaz|Originoo Gunn Clappaz]] · 4:08
+- [[../songs/03322 - Stand Strong|Stand Strong]] · [[../artists/Smif-N-Wessun|Smif-N-Wessun]] · 3:53
+- [[../songs/03629 - Deep Shadows (Multi Mix)|Deep Shadows (Multi Mix)]] · [[../artists/Little Ann|Little Ann]] · 2:37
+- [[../songs/03680 - White Clouds|White Clouds]] · [[../artists/HIROSHI FUKUMURA|HIROSHI FUKUMURA]] · 4:32
+- [[../songs/03936 - Two Can Win|Two Can Win]] · [[../artists/J Dilla|J Dilla]] · 1:47
+- [[../songs/03937 - Bye|Bye.]] · [[../artists/J Dilla|J Dilla]] · 1:27
+- [[../songs/03971 - Love Is the Answer|Love Is the Answer]] · [[../artists/England Dan & John Ford Coley & John Ford Coley|England Dan & John Ford Coley & John Ford Coley]] · 4:44
+- [[../songs/04052 - Bbydhyonchord|Bbydhyonchord]] · [[../artists/Aphex Twin|Aphex Twin]] · 2:33
+- [[../songs/04136 - Frankie Lymon (feat. Elcamino & Big Body Bes)|Frankie Lymon (feat. Elcamino & Big Body Bes)]] · [[../artists/Jay Worthy & Harry Fraud|Jay Worthy & Harry Fraud]] · 2:28
+- [[../songs/04228 - Águas de Março|Águas de Março]] · [[../artists/Elis Regina|Elis Regina]] · 3:05
+- [[../songs/04303 - C.R.E.A.M. (Cash Rules Everything Around Me)|C.R.E.A.M. (Cash Rules Everything Around Me)]] · [[../artists/Wu-Tang Clan|Wu-Tang Clan]] · 4:12
+- [[../songs/04442 - Water No Get Enemy|Water No Get Enemy]] · [[../artists/Fela Kuti|Fela Kuti]] · 11:00
+- [[../songs/04575 - The Trip|The Trip]] · [[../artists/Bobbi Humphrey|Bobbi Humphrey]] · 5:39
+- [[../songs/04839 - Do You Like It... Doo You Want It|Do You Like It... Doo You Want It...]] · [[../artists/Puff Daddy Featuring Jay-Z|Puff Daddy Featuring Jay-Z]] · 3:54
+- [[../songs/04854 - We're Almost There|We're Almost There]] · [[../artists/Michael Jackson|Michael Jackson]] · 3:47
+- [[../songs/05426 - Poor Wayfaring Stranger|Poor Wayfaring Stranger]] · [[../artists/Shelton Kilby|Shelton Kilby]] · 4:19
+- [[../songs/05673 - Crush on You (feat. Lil' Cease)|Crush on You (feat. Lil' Cease)]] · [[../artists/Lil' Kim|Lil' Kim]] · 4:35
+- [[../songs/05677 - Mass Appeal|Mass Appeal]] · [[../artists/Gang Starr|Gang Starr]] · 3:41
+- [[../songs/05774 - Still Shinin'|Still Shinin']] · [[../artists/Mobb Deep|Mobb Deep]] · 4:10
+- [[../songs/05805 - Is That Enough|Is That Enough]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 7:52
+- [[../songs/06197 - I Love You|I Love You]] · [[../artists/Willie Griffin|Willie Griffin]] · 3:14
+- [[../songs/06249 - Simply Beautiful|Simply Beautiful]] · [[../artists/Al Green|Al Green]] · 4:11
+- [[../songs/06337 - It's Possible (feat. Catherine Howe)|It's Possible (feat. Catherine Howe)]] · [[../artists/Piero Piccioni|Piero Piccioni]] · 4:55
+- [[../songs/06568 - Fish (feat. Raekwon & Cappadonna)|Fish (feat. Raekwon & Cappadonna)]] · [[../artists/Ghostface Killah, Cappadonna & Raekwon|Ghostface Killah, Cappadonna & Raekwon]] · 3:50
+- [[../songs/06639 - If I Ruled the World (Imagine That) [feat. Lauryn Hill]|If I Ruled the World (Imagine That) [feat. Lauryn Hill]]] · [[../artists/Nas|Nas]] · 4:42
+- [[../songs/06700 - That's the Way Love Goes|That's the Way Love Goes]] · [[../artists/Janet Jackson|Janet Jackson]] · 4:25
+- [[../songs/06707 - Samba De Uma Nota So|Samba De Uma Nota So]] · [[../artists/Stan Getz & Charlie Byrd|Stan Getz & Charlie Byrd]] · 6:11
+- [[../songs/06813 - Journey in Satchidananda (feat. Pharoah Sanders)|Journey in Satchidananda (feat. Pharoah Sanders)]] · [[../artists/Alice Coltrane|Alice Coltrane]] · 6:36
+- [[../songs/07260 - Drive Slow (feat. Paul Wall & GLC)|Drive Slow (feat. Paul Wall & GLC)]] · [[../artists/Kanye West|Kanye West]] · 4:32
+- [[../songs/07307 - Waiting In Vain|Waiting In Vain]] · [[../artists/Bob Marley & The Wailers|Bob Marley & The Wailers]] · 4:11
+- [[../songs/07365 - I Am the Upsetter|I Am the Upsetter]] · [[../artists/Lee _Scratch_ Perry|Lee "Scratch" Perry]] · 3:05
+- [[../songs/07459 - Theme from the Planets|Theme from the Planets]] · [[../artists/Dexter Wansel|Dexter Wansel]] · 4:52
+- [[../songs/07464 - Put It On|Put It On]] · [[../artists/Big L|Big L]] · 3:37
+- [[../songs/07466 - Danger Zone|Danger Zone]] · [[../artists/Big L|Big L]] · 3:36
+- [[../songs/07506 - Woman Of Straw|Woman Of Straw]] · [[../artists/Pérez Prado and His Orchestra|Pérez Prado and His Orchestra]] · 2:48
+- [[../songs/07838 - The Sweetest Thing (feat. Lauryn Hill)|The Sweetest Thing (feat. Lauryn Hill)]] · [[../artists/Refugee Camp All-Stars|Refugee Camp All-Stars]] · 4:51
+- [[../songs/07965 - Eu Sou Como Você É|Eu Sou Como Você É]] · [[../artists/Os Borges|Os Borges]] · 3:03
+- [[../songs/08242 - They Reminisce Over You (T.R.O.Y.)|They Reminisce Over You (T.R.O.Y.)]] · [[../artists/C.L. Smooth & Pete Rock|C.L. Smooth & Pete Rock]] · 4:46
+- [[../songs/08572 - Abodo Criollo|Abodo Criollo]] · [[../artists/Mongo Santamaria|Mongo Santamaria]] · 4:00
+- [[../songs/08625 - Time (You and I)|Time (You and I)]] · [[../artists/Khruangbin|Khruangbin]] · 5:42
+- [[../songs/08661 - Respiration (feat. Common)|Respiration (feat. Common)]] · [[../artists/Black Star|Black Star]] · 6:05
+- [[../songs/09147 - Been Around the World (feat. The Notorious B.I.G. & Mase) [Remastered]|Been Around the World (feat. The Notorious B.I.G. & Mase) [Remastered]]] · [[../artists/Puff Daddy & The Family|Puff Daddy & The Family]] · 5:25
+- [[../songs/09148 - It's All About the Benjamins (feat. The Notorious B.I.G., Lil' Kim & The Lox) [Remix] [Remastered]|It's All About the Benjamins (feat. The Notorious B.I.G., Lil' Kim & The Lox) [Remix] [Remastered]]] · [[../artists/Puff Daddy|Puff Daddy]] · 4:38
+- [[../songs/09361 - Leaving Here|Leaving Here]] · [[../artists/The Who|The Who]] · 2:14
+- [[../songs/09372 - Ogdens' Nut Gone Flake|Ogdens' Nut Gone Flake]] · [[../artists/Small Faces|Small Faces]] · 2:28
+- [[../songs/09746 - Arranha Ceu|Arranha Ceu]] · [[../artists/Eumir Deodato|Eumir Deodato]] · 4:50
+- [[../songs/10054 - What We Do (feat. JAŸ-Z & Beanie Sigel)|What We Do (feat. JAŸ-Z & Beanie Sigel)]] · [[../artists/Freeway|Freeway]] · 3:49
+- [[../songs/10181 - Knicks|Knicks]] · [[../artists/Freddie Gibbs & Madlib|Freddie Gibbs & Madlib]] · 3:39
+- [[../songs/10354 - Euro Step|Euro Step]] · [[../artists/Westside Gunn|Westside Gunn]] · 1:49
+- [[../songs/10750 - Machine Gun Funk (2005 Remaster)|Machine Gun Funk (2005 Remaster)]] · [[../artists/The Notorious B.I.G|The Notorious B.I.G.]] · 4:15
+- [[../songs/10751 - Warning (2005 Remaster)|Warning (2005 Remaster)]] · [[../artists/The Notorious B.I.G|The Notorious B.I.G.]] · 3:40
+- [[../songs/10826 - Ode to Billie Joe|Ode to Billie Joe]] · [[../artists/Diana Ross & The Supremes|Diana Ross & The Supremes]] · 4:52
+- [[../songs/10950 - Midnight and You|Midnight and You]] · [[../artists/The Love Unlimited Orchestra|The Love Unlimited Orchestra]] · 5:15
+- [[../songs/11044 - In Summertime|In Summertime]] · [[../artists/Ronnie McNeir|Ronnie McNeir]] · 2:47
+- [[../songs/11089 - Sweet Thing (feat. Chaka Khan)|Sweet Thing (feat. Chaka Khan)]] · [[../artists/Rufus|Rufus]] · 3:20
+- [[../songs/11172 - Zig Zag Wanderer|Zig Zag Wanderer]] · [[../artists/Captain Beefheart & His Magic Band|Captain Beefheart & His Magic Band]] · 2:38
+- [[../songs/11201 - Latin Strut (2013 - Remaster)|Latin Strut (2013 - Remaster)]] · [[../artists/Joe Bataan|Joe Bataan]] · 4:02
+- [[../songs/11255 - Saudade Vem Correndo (Remastered)|Saudade Vem Correndo (Remastered)]] · [[../artists/Stan Getz & Luiz Bonfa|Stan Getz & Luiz Bonfa]] · 3:39
+- [[../songs/11510 - So Tired (Of the Way You're Treating Our Love Baby)|So Tired (Of the Way You're Treating Our Love Baby)]] · [[../artists/Gloria Jones|Gloria Jones]] · 4:20
+- [[../songs/11743 - Intimate Friends|Intimate Friends]] · [[../artists/Eddie Kendricks|Eddie Kendricks]] · 5:53
+- [[../songs/11823 - The Show Is Over|The Show Is Over]] · [[../artists/Evelyn _Champagne_ King|Evelyn "Champagne" King]] · 5:42
+- [[../songs/12051 - Escravos de Jo|Escravos de Jo]] · [[../artists/Dom Um Romão|Dom Um Romão]] · 4:04
+- [[../songs/12169 - Prototype|Prototype]] · [[../artists/Outkast|Outkast]] · 5:26
+- [[../songs/12477 - Forget Me Nots (Single Version)|Forget Me Nots (Single Version)]] · [[../artists/Patrice Rushen|Patrice Rushen]] · 4:04
+- [[../songs/12624 - From the Point of Light|From the Point of Light]] · [[../artists/Azar Lawrence|Azar Lawrence]] · 6:58
+- [[../songs/12640 - Season of the Witch|Season of the Witch]] · [[../artists/Donovan|Donovan]] · 4:53
+- [[../songs/12920 - Midnight|Midnight]] · [[../artists/Khruangbin & Leon Bridges|Khruangbin & Leon Bridges]] · 5:14
+- [[../songs/12945 - Hustler Musik|Hustler Musik]] · [[../artists/Lil Wayne|Lil Wayne]] · 5:03
+- [[../songs/13033 - Outstanding (Original 12_ Mix)|Outstanding (Original 12" Mix)]] · [[../artists/The Gap Band|The Gap Band]] · 6:15
+- [[../songs/13058 - Still Tippin' (feat. Slim Thug & Paul Wall)|Still Tippin' (feat. Slim Thug & Paul Wall)]] · [[../artists/Mike Jones|Mike Jones]] · 4:32
+- [[../songs/13112 - Lil' Darlin'|Lil' Darlin']] · [[../artists/Count Basie and His Orchestra|Count Basie and His Orchestra]] · 4:48
+- [[../songs/13148 - Nothing Can Come Between Us|Nothing Can Come Between Us]] · [[../artists/Sade|Sade]] · 3:54
+- [[../songs/13517 - Shook Ones, Pt. II|Shook Ones, Pt. II]] · [[../artists/Mobb Deep|Mobb Deep]] · 5:25
+- [[../songs/13597 - The Loser|The Loser]] · [[../artists/Derrick Harriott|Derrick Harriott]] · 3:38
+- [[../songs/14013 - Can't Seem To Make You Mine|Can't Seem To Make You Mine]] · [[../artists/The Seeds|The Seeds]] · 3:05
+- [[../songs/14076 - Funky Twitch|Funky Twitch]] · [[../artists/Roy Porter Sound Machine|Roy Porter Sound Machine]] · 4:37
+- [[../songs/14619 - Murderer|Murderer]] · [[../artists/Barrington Levy|Barrington Levy]] · 3:37
+- [[../songs/14767 - Everyday|Everyday]] · [[../artists/Jamiroquai|Jamiroquai]] · 4:28
+- [[../songs/15481 - Mind Playing Tricks on Me|Mind Playing Tricks on Me]] · [[../artists/Geto Boys|Geto Boys]] · 5:08
+- [[../songs/15629 - Think Twice|Think Twice]] · [[../artists/Jay Dee & J Dilla|Jay Dee & J Dilla]] · 3:52
+- [[../songs/15831 - Red Clay|Red Clay]] · [[../artists/Jack Wilkins|Jack Wilkins]] · 4:58
+- [[../songs/16075 - Gary's Theme (Remastered)|Gary's Theme (Remastered)]] · [[../artists/Bill Evans|Bill Evans]] · 4:17
+- [[../songs/16192 - The Duck (O Pato)|The Duck (O Pato)]] · [[../artists/Jon Hendricks|Jon Hendricks]] · 1:56
+
+*Apple Music Library export — 2026-05-29*

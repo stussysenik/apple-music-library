@@ -1,0 +1,29 @@
+---
+{
+  "name": "Unless",
+  "artist": "Atoms for Peace",
+  "album": "Amok",
+  "year": 2013,
+  "genre": "Electronic",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:40",
+  "track": "5/9",
+  "composer": "Joey Waronker, Mauro Refosco, Michael Balzary, Nigel Godrich & Thom Yorke",
+  "plays": 1,
+  "release_date": "2013-02-25",
+  "added_date": "2025-05-27"
+}
+---
+
+# Unless
+
+**[[../artists/Atoms for Peace|Atoms for Peace]]** · **[[../albums/Amok|Amok]]** (2013)
+
+Duration: 4:40  
+Genre: Electronic  
+Composer: Joey Waronker, Mauro Refosco, Michael Balzary, Nigel Godrich & Thom Yorke  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

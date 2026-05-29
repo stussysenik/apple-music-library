@@ -1,0 +1,27 @@
+---
+{
+  "name": "Untitled Goose Radio",
+  "artist": "Dan Golding",
+  "album": "Untitled Goose Game (Original Soundtrack)",
+  "year": 2020,
+  "genre": "Soundtrack",
+  "kind": "Apple Music AAC audio file",
+  "duration": "6:26",
+  "track": "14/14",
+  "composer": "Dan Golding",
+  "release_date": "2020-03-27",
+  "added_date": "2025-12-25"
+}
+---
+
+# Untitled Goose Radio
+
+**[[../artists/Dan Golding|Dan Golding]]** · **[[../albums/Untitled Goose Game (Original Soundtrack)|Untitled Goose Game (Original Soundtrack)]]** (2020)
+
+Duration: 6:26  
+Genre: Soundtrack  
+Composer: Dan Golding  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

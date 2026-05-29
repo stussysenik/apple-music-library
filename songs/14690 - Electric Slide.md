@@ -1,0 +1,29 @@
+---
+{
+  "name": "Electric Slide",
+  "artist": "Rome Streetz & Conductor Williams",
+  "album": "Trainspotting",
+  "year": 2025,
+  "genre": "Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:27",
+  "track": "13/14",
+  "composer": "Jerome Allen",
+  "skip_count": 1,
+  "explicit": true,
+  "release_date": "2025-05-27",
+  "added_date": "2025-06-03"
+}
+---
+
+# Electric Slide
+
+**[[../artists/Rome Streetz & Conductor Williams|Rome Streetz & Conductor Williams]]** · **[[../albums/Trainspotting|Trainspotting]]** (2025)
+
+Duration: 2:27  
+Genre: Rap  
+Composer: Jerome Allen  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

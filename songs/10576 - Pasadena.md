@@ -1,0 +1,30 @@
+---
+{
+  "name": "Pasadena",
+  "artist": "Quinn XCII",
+  "album": "Quinn XCII Presents: Mustard Mike's Breakfast, Lunch, and Dinner",
+  "year": 2024,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:08",
+  "track": "3/5",
+  "disc": "1/3",
+  "composer": "Mikael Temrowski",
+  "plays": 2,
+  "release_date": "2024-03-29",
+  "added_date": "2025-02-22"
+}
+---
+
+# Pasadena
+
+**[[../artists/Quinn XCII|Quinn XCII]]** · **[[../albums/Quinn XCII Presents_ Mustard Mike's Breakfast, Lunch, and Dinner|Quinn XCII Presents: Mustard Mike's Breakfast, Lunch, and Dinner]]** (2024)
+
+Duration: 3:08  
+Genre: Pop  
+Composer: Mikael Temrowski  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,31 @@
+---
+{
+  "name": "Love of my Life",
+  "artist": "Headie One",
+  "album": "The Last One",
+  "year": 2024,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:59",
+  "track": "2/20",
+  "composer": "Irving Adjei",
+  "plays": 2,
+  "skip_count": 1,
+  "explicit": true,
+  "release_date": "2024-06-28",
+  "added_date": "2024-08-02"
+}
+---
+
+# Love of my Life
+
+**[[../artists/Headie One|Headie One]]** · **[[../albums/The Last One|The Last One]]** (2024)
+
+Duration: 2:59  
+Genre: Hip-Hop/Rap  
+Composer: Irving Adjei  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

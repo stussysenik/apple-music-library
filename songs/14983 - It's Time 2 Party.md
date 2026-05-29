@@ -1,0 +1,28 @@
+---
+{
+  "name": "It's Time 2 Party",
+  "artist": "EPMD",
+  "album": "Unfinished Business",
+  "year": 1989,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:36",
+  "track": "6/12",
+  "composer": "Parish \"PMD\" Smith & Erick Sermon",
+  "explicit": true,
+  "release_date": "1989-07-25",
+  "added_date": "2025-01-30"
+}
+---
+
+# It's Time 2 Party
+
+**[[../artists/EPMD|EPMD]]** · **[[../albums/Unfinished Business|Unfinished Business]]** (1989)
+
+Duration: 4:36  
+Genre: Hip-Hop/Rap  
+Composer: Parish "PMD" Smith & Erick Sermon  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

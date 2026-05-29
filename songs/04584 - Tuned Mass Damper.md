@@ -1,0 +1,27 @@
+---
+{
+  "name": "Tuned Mass Damper",
+  "artist": "Elp",
+  "album": "Fantastic Damage",
+  "year": 2002,
+  "genre": "Hip-Hop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "4:05",
+  "track": "4/16",
+  "composer": "Elp",
+  "release_date": "2002-05-14",
+  "added_date": "2025-02-02"
+}
+---
+
+# Tuned Mass Damper
+
+**[[../artists/Elp|Elp]]** · **[[../albums/Fantastic Damage|Fantastic Damage]]** (2002)
+
+Duration: 4:05  
+Genre: Hip-Hop  
+Composer: Elp  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

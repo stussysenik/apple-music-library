@@ -1,0 +1,27 @@
+---
+{
+  "name": "Uzi (Pinky Ring)",
+  "artist": "El Michels Affair",
+  "album": "Enter The 37th Chamber",
+  "year": 2009,
+  "genre": "Hip-Hop/Rap",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:12",
+  "track": "5/15",
+  "composer": "Leon Michels",
+  "release_date": "2009-04-21",
+  "added_date": "2025-06-03"
+}
+---
+
+# Uzi (Pinky Ring)
+
+**[[../artists/El Michels Affair|El Michels Affair]]** · **[[../albums/Enter The 37th Chamber|Enter The 37th Chamber]]** (2009)
+
+Duration: 3:12  
+Genre: Hip-Hop/Rap  
+Composer: Leon Michels  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

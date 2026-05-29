@@ -1,0 +1,27 @@
+---
+{
+  "name": "Quicksand",
+  "artist": "David Bowie",
+  "album": "Hunky Dory (2015 Remaster)",
+  "year": 1971,
+  "genre": "Rock",
+  "kind": "Apple Music AAC audio file",
+  "duration": "5:06",
+  "track": "6/11",
+  "composer": "David Bowie",
+  "release_date": "1971-12-17",
+  "added_date": "2026-01-14"
+}
+---
+
+# Quicksand
+
+**[[../artists/David Bowie|David Bowie]]** · **[[../albums/Hunky Dory (2015 Remaster)|Hunky Dory (2015 Remaster)]]** (1971)
+
+Duration: 5:06  
+Genre: Rock  
+Composer: David Bowie  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,26 @@
+---
+{
+  "name": "Clickety Clack",
+  "artist": "Lah-Lah",
+  "album": "Lah-Lah's Stripy Sock Club (Soundtrack Album)",
+  "year": 2019,
+  "genre": "Children's Music",
+  "kind": "Apple Music AAC audio file",
+  "duration": "1:59",
+  "track": "18/18",
+  "composer": "Tina Grace Harris, Mark Armstrong Harris, Matthew Ottignon, Gary Daley & Nic Cecire",
+  "release_date": "2019-11-28"
+}
+---
+
+# Clickety Clack
+
+**[[../artists/Lah-Lah|Lah-Lah]]** · **[[../albums/Lah-Lah's Stripy Sock Club (Soundtrack Album)|Lah-Lah's Stripy Sock Club (Soundtrack Album)]]** (2019)
+
+Duration: 1:59  
+Genre: Children's Music  
+Composer: Tina Grace Harris, Mark Armstrong Harris, Matthew Ottignon, Gary Daley & Nic Cecire  
+
+Playlists: [[../playlists/Going to School|Going to School]]
+
+*Apple Music Library export — 2026-05-29*

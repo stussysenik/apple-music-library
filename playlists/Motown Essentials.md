@@ -1,0 +1,110 @@
+---
+type: playlist
+---
+
+# Motown Essentials
+
+100 tracks
+
+- [[../songs/00396 - Baby Love (Juke Box Single Version)|Baby Love (Juke Box Single Version)]] · [[../artists/The Supremes|The Supremes]] · 2:37
+- [[../songs/00397 - Do You Love Me (Single)|Do You Love Me (Single)]] · [[../artists/The Contours|The Contours]] · 2:52
+- [[../songs/00399 - Money (That's What I Want) [Single]|Money (That's What I Want) [Single]]] · [[../artists/Barrett Strong|Barrett Strong]] · 2:37
+- [[../songs/00400 - Money and Me (Single)|Money and Me (Single)]] · [[../artists/Barrett Strong|Barrett Strong]] · 2:36
+- [[../songs/00402 - Keep On Truckin', Pt. 1|Keep On Truckin', Pt. 1]] · [[../artists/Eddie Kendricks|Eddie Kendricks]] · 3:34
+- [[../songs/00404 - Helpless|Helpless]] · [[../artists/Kim Weston|Kim Weston]] · 2:52
+- [[../songs/00405 - Take Me In Your Arms (Rock Me A Little While)|Take Me In Your Arms (Rock Me A Little While)]] · [[../artists/Kim Weston|Kim Weston]] · 2:50
+- [[../songs/00406 - I'm Still Loving You|I'm Still Loving You]] · [[../artists/Kim Weston|Kim Weston]] · 2:48
+- [[../songs/00416 - Twenty Five Miles|Twenty Five Miles]] · [[../artists/Edwin Starr|Edwin Starr]] · 3:18
+- [[../songs/00419 - It's A Shame|It's A Shame]] · [[../artists/The Spinners|The Spinners]] · 3:10
+- [[../songs/00420 - Together We Can Make Such Sweet Music|Together We Can Make Such Sweet Music]] · [[../artists/The Spinners|The Spinners]] · 3:04
+- [[../songs/00565 - All I Do Is Think About You|All I Do Is Think About You]] · [[../artists/Tammi Terrell|Tammi Terrell]] · 2:59
+- [[../songs/00566 - (Tell Me) Ain't It the Truth|(Tell Me) Ain't It the Truth]] · [[../artists/J.J. Barnes|J.J. Barnes]] · 2:48
+- [[../songs/00567 - Ain't No Place Like Motown|Ain't No Place Like Motown]] · [[../artists/The Velvelettes|The Velvelettes]] · 3:19
+- [[../songs/00705 - ABC|ABC]] · [[../artists/Jackson 5|Jackson 5]] · 2:59
+- [[../songs/01269 - Don't Leave Me This Way|Don't Leave Me This Way]] · [[../artists/Thelma Houston|Thelma Houston]] · 5:42
+- [[../songs/01544 - Baby, I'm For Real|Baby, I'm For Real]] · [[../artists/The Originals|The Originals]] · 3:21
+- [[../songs/02363 - Does Your Mama Know About Me|Does Your Mama Know About Me]] · [[../artists/Bobby Taylor & The Vancouvers|Bobby Taylor & The Vancouvers]] · 2:55
+- [[../songs/03372 - Nowhere to Run|Nowhere to Run]] · [[../artists/Martha Reeves & The Vandellas|Martha Reeves & The Vandellas]] · 3:01
+- [[../songs/03375 - Dancing In the Street|Dancing In the Street]] · [[../artists/Martha Reeves & The Vandellas|Martha Reeves & The Vandellas]] · 2:40
+- [[../songs/03419 - I Miss You (Part 1)|I Miss You (Part 1)]] · [[../artists/David Ruffin|David Ruffin]] · 3:51
+- [[../songs/03664 - Ain't No Mountain High Enough|Ain't No Mountain High Enough]] · [[../artists/Diana Ross|Diana Ross]] · 6:18
+- [[../songs/03665 - I Want You Back|I Want You Back]] · [[../artists/Jackson 5|Jackson 5]] · 3:01
+- [[../songs/04139 - Born to Wander|Born to Wander]] · [[../artists/Rare Earth|Rare Earth]] · 3:10
+- [[../songs/04140 - Jamie|Jamie]] · [[../artists/EDDIE HOLLAND|EDDIE HOLLAND]] · 2:25
+- [[../songs/04487 - You Make Your Own Heaven and Hell Right Here On Earth|You Make Your Own Heaven and Hell Right Here On Earth]] · [[../artists/The Undisputed Truth|The Undisputed Truth]] · 6:58
+- [[../songs/04488 - What It Is_|What It Is?]] · [[../artists/The Undisputed Truth|The Undisputed Truth]] · 4:56
+- [[../songs/04832 - For Once in My Life|For Once in My Life]] · [[../artists/Stevie Wonder|Stevie Wonder]] · 2:49
+- [[../songs/04875 - Baby I Need Your Loving|Baby I Need Your Loving]] · [[../artists/Four Tops|Four Tops]] · 2:46
+- [[../songs/05233 - Ain't Too Proud To Beg|Ain't Too Proud To Beg]] · [[../artists/The Temptations|The Temptations]] · 2:33
+- [[../songs/05360 - The Tracks of My Tears|The Tracks of My Tears]] · [[../artists/Smokey Robinson & The Miracles|Smokey Robinson & The Miracles]] · 2:55
+- [[../songs/05563 - Greetings (This Is Uncle Sam)|Greetings (This Is Uncle Sam)]] · [[../artists/The Monitors|The Monitors]] · 3:02
+- [[../songs/05732 - (Love Is Like a) Heat Wave|(Love Is Like a) Heat Wave]] · [[../artists/Martha Reeves & The Vandellas|Martha Reeves & The Vandellas]] · 2:43
+- [[../songs/05862 - Needle in a Haystack|Needle in a Haystack]] · [[../artists/The Velvelettes|The Velvelettes]] · 2:29
+- [[../songs/05863 - Function at the Junction (Single Version)|Function at the Junction (Single Version)]] · [[../artists/Shorty Long|Shorty Long]] · 2:48
+- [[../songs/05864 - Silly Wasn't I|Silly Wasn't I]] · [[../artists/Valerie Simpson|Valerie Simpson]] · 2:09
+- [[../songs/05920 - What Does It Take (To Win Your Love)|What Does It Take (To Win Your Love)]] · [[../artists/Junior Walker & The All Stars|Junior Walker & The All Stars]] · 2:28
+- [[../songs/06030 - How Sweet It Is (To Be Loved By You)|How Sweet It Is (To Be Loved By You)]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 2:59
+- [[../songs/06296 - If I Were Your Woman (Single Version)|If I Were Your Woman (Single Version)]] · [[../artists/Gladys Knight & The Pips|Gladys Knight & The Pips]] · 3:14
+- [[../songs/06453 - I Heard It Through the Grapevine|I Heard It Through the Grapevine]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 3:16
+- [[../songs/06491 - Living For the City|Living For the City]] · [[../artists/Stevie Wonder|Stevie Wonder]] · 7:21
+- [[../songs/06539 - War|War]] · [[../artists/Edwin Starr|Edwin Starr]] · 3:22
+- [[../songs/06569 - I Can't Believe You Love Me|I Can't Believe You Love Me]] · [[../artists/Tammi Terrell|Tammi Terrell]] · 2:34
+- [[../songs/06729 - I've Passed This Way Before|I've Passed This Way Before]] · [[../artists/Jimmy Ruffin|Jimmy Ruffin]] · 2:42
+- [[../songs/06730 - Gonna Give Her All the Love I've Got (Single Version)|Gonna Give Her All the Love I've Got (Single Version)]] · [[../artists/Jimmy Ruffin|Jimmy Ruffin]] · 2:36
+- [[../songs/06731 - What Becomes of the Brokenhearted|What Becomes of the Brokenhearted]] · [[../artists/Jimmy Ruffin|Jimmy Ruffin]] · 2:58
+- [[../songs/08074 - More Love|More Love]] · [[../artists/Smokey Robinson & The Miracles|Smokey Robinson & The Miracles]] · 2:46
+- [[../songs/08173 - My Guy|My Guy]] · [[../artists/Mary Wells|Mary Wells]] · 2:54
+- [[../songs/08700 - Do I Love You (Indeed I Do)|Do I Love You (Indeed I Do)]] · [[../artists/Frank Wilson|Frank Wilson]] · 2:31
+- [[../songs/08701 - Just A Little Misunderstanding|Just A Little Misunderstanding]] · [[../artists/The Contours|The Contours]] · 2:41
+- [[../songs/08702 - First I Look At The Purse|First I Look At The Purse]] · [[../artists/The Contours|The Contours]] · 3:13
+- [[../songs/08823 - You Made A Fool Out Of Me|You Made A Fool Out Of Me]] · [[../artists/Mable John|Mable John]] · 2:24
+- [[../songs/08917 - Neither One Of Us (Wants To Be The First To Say Goodbye)|Neither One Of Us (Wants To Be The First To Say Goodbye)]] · [[../artists/Gladys Knight & The Pips|Gladys Knight & The Pips]] · 4:24
+- [[../songs/10008 - Girl You Need a Change of Mind|Girl You Need a Change of Mind]] · [[../artists/Eddie Kendricks|Eddie Kendricks]] · 7:42
+- [[../songs/10235 - Please Mr. Postman|Please Mr. Postman]] · [[../artists/The Marvelettes|The Marvelettes]] · 2:28
+- [[../songs/10309 - The Bells|The Bells]] · [[../artists/The Originals|The Originals]] · 2:59
+- [[../songs/10722 - Reach Out, I'll Be There|Reach Out, I'll Be There]] · [[../artists/Four Tops|Four Tops]] · 3:01
+- [[../songs/10723 - Standing In the Shadows of Love|Standing In the Shadows of Love]] · [[../artists/Four Tops|Four Tops]] · 2:39
+- [[../songs/10970 - (We've Got) Honey Love|(We've Got) Honey Love]] · [[../artists/Martha Reeves & The Vandellas|Martha Reeves & The Vandellas]] · 2:29
+- [[../songs/10993 - (I'm a) Road Runner|(I'm a) Road Runner]] · [[../artists/Junior Walker & The All Stars|Junior Walker & The All Stars]] · 2:48
+- [[../songs/11345 - I Can't Help Myself (Sugar Pie, Honey Bunch)|I Can't Help Myself (Sugar Pie, Honey Bunch)]] · [[../artists/Four Tops|Four Tops]] · 2:42
+- [[../songs/11346 - It's the Same Old Song|It's the Same Old Song]] · [[../artists/Four Tops|Four Tops]] · 2:48
+- [[../songs/11565 - Shotgun|Shotgun]] · [[../artists/Junior Walker & The All Stars|Junior Walker & The All Stars]] · 2:56
+- [[../songs/11610 - Signed, Sealed, Delivered (I'm Yours)|Signed, Sealed, Delivered (I'm Yours)]] · [[../artists/Stevie Wonder|Stevie Wonder]] · 2:41
+- [[../songs/12052 - Agent Double O Soul (Mono Version)|Agent Double O Soul (Mono Version)]] · [[../artists/Edwin Starr|Edwin Starr]] · 2:43
+- [[../songs/12053 - Behind a Painted Smile|Behind a Painted Smile]] · [[../artists/The Isley Brothers|The Isley Brothers]] · 2:45
+- [[../songs/12238 - Help Me Make It Through the Night|Help Me Make It Through the Night]] · [[../artists/Gladys Knight & The Pips|Gladys Knight & The Pips]] · 4:23
+- [[../songs/12676 - God Bless Whoever Sent You|God Bless Whoever Sent You]] · [[../artists/The Originals|The Originals]] · 3:19
+- [[../songs/12701 - Remember Me|Remember Me]] · [[../artists/Diana Ross|Diana Ross]] · 3:32
+- [[../songs/12734 - Black Maybe|Black Maybe]] · [[../artists/Syreeta|Syreeta]] · 4:34
+- [[../songs/12735 - Where Is The Love (Cellarful Of Motown Version)|Where Is The Love (Cellarful Of Motown Version)]] · [[../artists/Rita Wright|Rita Wright]] · 2:54
+- [[../songs/12822 - Superstition|Superstition]] · [[../artists/Stevie Wonder|Stevie Wonder]] · 4:26
+- [[../songs/13030 - Hitch Hike|Hitch Hike]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 2:30
+- [[../songs/13065 - When I'm Gone|When I'm Gone]] · [[../artists/Brenda Holloway|Brenda Holloway]] · 2:10
+- [[../songs/13145 - Get Ready|Get Ready]] · [[../artists/Rare Earth|Rare Earth]] · 2:53
+- [[../songs/13262 - You've Made Me So Very Happy (Promo Version)|You've Made Me So Very Happy (Promo Version)]] · [[../artists/Brenda Holloway|Brenda Holloway]] · 2:53
+- [[../songs/13263 - Indiana Wants Me (Commercial Version)|Indiana Wants Me (Commercial Version)]] · [[../artists/R. Dean Taylor|R. Dean Taylor]] · 3:35
+- [[../songs/13264 - I Just Want to Celebrate (Stereo Promo Version)|I Just Want to Celebrate (Stereo Promo Version)]] · [[../artists/Rare Earth|Rare Earth]] · 2:54
+- [[../songs/13265 - Heaven Must Have Sent You (Stereo Promo Version)|Heaven Must Have Sent You (Stereo Promo Version)]] · [[../artists/The Elgins|The Elgins]] · 2:33
+- [[../songs/13266 - Come to Me (Single Version)|Come to Me (Single Version)]] · [[../artists/Marv Johnson|Marv Johnson]] · 2:17
+- [[../songs/13267 - Goodbye Cruel Love|Goodbye Cruel Love]] · [[../artists/Linda Griner|Linda Griner]] · 2:23
+- [[../songs/13268 - Darling Baby|Darling Baby]] · [[../artists/The Elgins|The Elgins]] · 2:35
+- [[../songs/13269 - Here Comes the Judge|Here Comes the Judge]] · [[../artists/Shorty Long|Shorty Long]] · 2:34
+- [[../songs/13291 - Too Many Fish In the Sea|Too Many Fish In the Sea]] · [[../artists/The Marvelettes|The Marvelettes]] · 2:28
+- [[../songs/13358 - You've Really Got a Hold On Me|You've Really Got a Hold On Me]] · [[../artists/The Miracles|The Miracles]] · 2:57
+- [[../songs/13616 - I Choose You (Soundtrack_The Mack)|I Choose You (Soundtrack/The Mack)]] · [[../artists/Willie Hutch|Willie Hutch]] · 3:41
+- [[../songs/13621 - The Hunter Gets Captured By the Game|The Hunter Gets Captured By the Game]] · [[../artists/The Marvelettes|The Marvelettes]] · 2:50
+- [[../songs/13834 - The One Who Really Loves You|The One Who Really Loves You]] · [[../artists/Mary Wells|Mary Wells]] · 2:27
+- [[../songs/14093 - You Can't Hurry Love|You Can't Hurry Love]] · [[../artists/The Supremes|The Supremes]] · 2:47
+- [[../songs/14095 - The Way You Do the Things You Do|The Way You Do the Things You Do]] · [[../artists/The Temptations|The Temptations]] · 2:41
+- [[../songs/14096 - My Girl|My Girl]] · [[../artists/The Temptations|The Temptations]] · 2:44
+- [[../songs/14154 - Smiling Faces Sometimes|Smiling Faces Sometimes]] · [[../artists/The Undisputed Truth|The Undisputed Truth]] · 3:18
+- [[../songs/14217 - Every Little Bit Hurts|Every Little Bit Hurts]] · [[../artists/Brenda Holloway|Brenda Holloway]] · 2:57
+- [[../songs/14326 - I'll Be There|I'll Be There]] · [[../artists/Jackson 5|Jackson 5]] · 3:59
+- [[../songs/14327 - Ready or Not (Here I Come)|Ready or Not (Here I Come)]] · [[../artists/Jackson 5|Jackson 5]] · 2:36
+- [[../songs/14389 - This Old Heart of Mine (Is Weak for You)|This Old Heart of Mine (Is Weak for You)]] · [[../artists/The Isley Brothers|The Isley Brothers]] · 2:52
+- [[../songs/14390 - Take Some Time Out for Love|Take Some Time Out for Love]] · [[../artists/The Isley Brothers|The Isley Brothers]] · 2:26
+- [[../songs/14646 - Touch Me In the Morning (First Pressing Single Version)|Touch Me In the Morning (First Pressing Single Version)]] · [[../artists/Diana Ross|Diana Ross]] · 3:53
+- [[../songs/14861 - Two Lovers|Two Lovers]] · [[../artists/Mary Wells|Mary Wells]] · 2:46
+- [[../songs/15704 - Mercy Mercy Me (The Ecology)|Mercy Mercy Me (The Ecology)]] · [[../artists/Marvin Gaye|Marvin Gaye]] · 3:16
+
+*Apple Music Library export — 2026-05-29*

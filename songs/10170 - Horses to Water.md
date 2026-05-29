@@ -1,0 +1,32 @@
+---
+{
+  "name": "Horses to Water",
+  "artist": "Joji",
+  "album": "Piss In The Wind",
+  "year": 2026,
+  "genre": "Alternative",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:17",
+  "track": "19/21",
+  "composer": "George Miller & Isaac Cords Sleator",
+  "plays": 6,
+  "loved": true,
+  "explicit": true,
+  "release_date": "2026-02-06",
+  "added_date": "2026-02-08"
+}
+---
+
+# Horses to Water
+
+**[[../artists/Joji|Joji]]** · **[[../albums/Piss In The Wind|Piss In The Wind]]** (2026)
+
+Duration: 2:17  
+Genre: Alternative  
+Composer: George Miller & Isaac Cords Sleator  
+Plays: 6  
+Favorited  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [[../playlists/Favorite|Favorite]]
+
+*Apple Music Library export — 2026-05-29*

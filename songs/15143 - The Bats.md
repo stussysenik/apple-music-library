@@ -1,0 +1,31 @@
+---
+{
+  "name": "The Bats",
+  "artist": "Da$H",
+  "album": "V.I.C.E.S.",
+  "year": 2013,
+  "genre": "Hip-Hop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "2:00",
+  "track": "15/15",
+  "composer": "Darien Corey Dash Jr.",
+  "plays": 1,
+  "skip_count": 1,
+  "explicit": true,
+  "release_date": "2013-06-30",
+  "added_date": "2025-05-29"
+}
+---
+
+# The Bats
+
+**[[../artists/Da$H|Da$H]]** · **[[../albums/V.I.C.E.S|V.I.C.E.S.]]** (2013)
+
+Duration: 2:00  
+Genre: Hip-Hop  
+Composer: Darien Corey Dash Jr.  
+Plays: 1  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*

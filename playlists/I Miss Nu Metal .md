@@ -1,0 +1,108 @@
+---
+type: playlist
+---
+
+# I Miss Nu Metal 
+
+98 tracks
+
+- [[../songs/00220 - Turn Me On _Mr. Deadman_|Turn Me On "Mr. Deadman"]] · [[../artists/The Union Underground|The Union Underground]] · 2:38
+- [[../songs/00298 - Just Got Wicked|Just Got Wicked]] · [[../artists/Cold|Cold]] · 4:01
+- [[../songs/00803 - Giving In|Giving In]] · [[../artists/Adema|Adema]] · 4:34
+- [[../songs/00810 - 7 Words|7 Words]] · [[../artists/Deftones|Deftones]] · 3:43
+- [[../songs/01211 - Smooth Criminal|Smooth Criminal]] · [[../artists/Alien Ant Farm|Alien Ant Farm]] · 3:29
+- [[../songs/01231 - The Beautiful People|The Beautiful People]] · [[../artists/Marilyn Manson|Marilyn Manson]] · 3:38
+- [[../songs/01352 - My Own Summer (Shove It)|My Own Summer (Shove It)]] · [[../artists/Deftones|Deftones]] · 3:35
+- [[../songs/01353 - Be Quiet and Drive (Far Away)|Be Quiet and Drive (Far Away)]] · [[../artists/Deftones|Deftones]] · 5:08
+- [[../songs/01354 - Headup|Headup]] · [[../artists/Deftones|Deftones]] · 5:13
+- [[../songs/01894 - Bruises|Bruises]] · [[../artists/Unloco|Unloco]] · 2:36
+- [[../songs/02599 - Stitches|Stitches]] · [[../artists/Orgy|Orgy]] · 3:18
+- [[../songs/02600 - Blue Monday|Blue Monday]] · [[../artists/Orgy|Orgy]] · 4:27
+- [[../songs/02794 - Rollin' (Air Raid Vehicle)|Rollin' (Air Raid Vehicle)]] · [[../artists/Limp Bizkit|Limp Bizkit]] · 3:33
+- [[../songs/02938 - Loco|Loco]] · [[../artists/Coal Chamber|Coal Chamber]] · 4:14
+- [[../songs/02939 - Sway|Sway]] · [[../artists/Coal Chamber|Coal Chamber]] · 3:35
+- [[../songs/03023 - Control|Control]] · [[../artists/Puddle of Mudd|Puddle of Mudd]] · 3:50
+- [[../songs/03077 - The Key to Gramercy Park|The Key to Gramercy Park]] · [[../artists/Deadsy|Deadsy]] · 3:12
+- [[../songs/03153 - How Can I Live|How Can I Live]] · [[../artists/Ill Niño|Ill Niño]] · 3:16
+- [[../songs/03631 - Bawitdaba|Bawitdaba]] · [[../artists/Kid Rock|Kid Rock]] · 4:27
+- [[../songs/03632 - I Am the Bullgod|I Am the Bullgod]] · [[../artists/Kid Rock|Kid Rock]] · 4:50
+- [[../songs/03636 - Stain of Mind|Stain of Mind]] · [[../artists/Slayer|Slayer]] · 3:26
+- [[../songs/04369 - Click Click Boom|Click Click Boom]] · [[../artists/Saliva|Saliva]] · 4:12
+- [[../songs/04370 - Your Disease|Your Disease]] · [[../artists/Saliva|Saliva]] · 3:57
+- [[../songs/04432 - Bulls On Parade|Bulls On Parade]] · [[../artists/Rage Against the Machine|Rage Against the Machine]] · 3:49
+- [[../songs/04489 - I Stand Alone (2024 Remaster)|I Stand Alone (2024 Remaster)]] · [[../artists/Godsmack|Godsmack]] · 4:05
+- [[../songs/04539 - Going Under|Going Under]] · [[../artists/Evanescence|Evanescence]] · 3:34
+- [[../songs/04540 - Bring Me to Life|Bring Me to Life]] · [[../artists/Evanescence|Evanescence]] · 3:55
+- [[../songs/04666 - You Spin Me Round (Like a Record)|You Spin Me Round (Like a Record)]] · [[../artists/Dope|Dope]] · 2:43
+- [[../songs/04810 - Freak On a Leash|Freak On a Leash]] · [[../artists/Korn|Korn]] · 4:15
+- [[../songs/04811 - Got the Life|Got the Life]] · [[../artists/Korn|Korn]] · 3:45
+- [[../songs/05227 - Stoopid|Stoopid]] · [[../artists/Snot|Snot]] · 3:52
+- [[../songs/05356 - Whatever|Whatever]] · [[../artists/Godsmack|Godsmack]] · 3:26
+- [[../songs/05357 - Keep Away|Keep Away]] · [[../artists/Godsmack|Godsmack]] · 4:50
+- [[../songs/05915 - Denial|Denial]] · [[../artists/Sevendust|Sevendust]] · 4:17
+- [[../songs/06101 - One Step Closer|One Step Closer]] · [[../artists/LINKIN PARK|LINKIN PARK]] · 2:35
+- [[../songs/06102 - In the End|In the End]] · [[../artists/LINKIN PARK|LINKIN PARK]] · 3:36
+- [[../songs/06465 - Pushing Me|Pushing Me]] · [[../artists/Slaves On Dope|Slaves On Dope]] · 3:21
+- [[../songs/06475 - Last Resort|Last Resort]] · [[../artists/Papa Roach|Papa Roach]] · 3:19
+- [[../songs/06476 - Broken Home|Broken Home]] · [[../artists/Papa Roach|Papa Roach]] · 3:41
+- [[../songs/06477 - Between Angels And Insects|Between Angels And Insects]] · [[../artists/Papa Roach|Papa Roach]] · 3:54
+- [[../songs/06536 - Loose (LP Version)|Loose (LP Version)]] · [[../artists/Primer 55|Primer 55]] · 3:02
+- [[../songs/07111 - Blind|Blind]] · [[../artists/Korn|Korn]] · 4:18
+- [[../songs/07112 - Shoots and Ladders|Shoots and Ladders]] · [[../artists/Korn|Korn]] · 5:22
+- [[../songs/07147 - Dig|Dig]] · [[../artists/Mudvayne|Mudvayne]] · 2:42
+- [[../songs/07423 - Now or Never|Now or Never]] · [[../artists/Dope|Dope]] · 3:26
+- [[../songs/07448 - A.D.I.D.A.S|A.D.I.D.A.S.]] · [[../artists/Korn|Korn]] · 2:33
+- [[../songs/07631 - Killing In the Name (Live, Orlando, 1993)|Killing In the Name (Live, Orlando, 1993)]] · [[../artists/Rage Against the Machine|Rage Against the Machine]] · 5:16
+- [[../songs/07978 - Solitaire _ Unraveling|Solitaire / Unraveling]] · [[../artists/Mushroomhead|Mushroomhead]] · 4:34
+- [[../songs/08077 - Pardon Me|Pardon Me]] · [[../artists/Incubus|Incubus]] · 3:43
+- [[../songs/08994 - Waste|Waste]] · [[../artists/Skrape|Skrape]] · 3:29
+- [[../songs/09193 - I Said It|I Said It]] · [[../artists/Nonpoint|Nonpoint]] · 2:42
+- [[../songs/09344 - Edgecrusher|Edgecrusher]] · [[../artists/Fear Factory|Fear Factory]] · 3:41
+- [[../songs/09345 - Cars (Remix)|Cars (Remix)]] · [[../artists/Fear Factory|Fear Factory]] · 3:38
+- [[../songs/09936 - Dead Inside|Dead Inside]] · [[../artists/Chimaira|Chimaira]] · 3:45
+- [[../songs/10010 - Pain|Pain]] · [[../artists/Stereomud|Stereomud]] · 3:37
+- [[../songs/10245 - Poem (Precision Version)|Poem (Precision Version)]] · [[../artists/Taproot|Taproot]] · 3:09
+- [[../songs/10366 - Jumpdaf_Ckup|Jumpdaf*Ckup]] · [[../artists/Soulfly|Soulfly]] · 5:11
+- [[../songs/10403 - Crumble|Crumble]] · [[../artists/Ultraspank|Ultraspank]] · 3:46
+- [[../songs/10948 - What Comes Around|What Comes Around]] · [[../artists/Ill Niño|Ill Niño]] · 3:45
+- [[../songs/11164 - New Skin|New Skin]] · [[../artists/Incubus|Incubus]] · 3:51
+- [[../songs/11246 - Alive (Chris Lord-Alge Mix)|Alive (Chris Lord-Alge Mix)]] · [[../artists/P.O.D|P.O.D.]] · 3:25
+- [[../songs/11247 - Boom|Boom]] · [[../artists/P.O.D|P.O.D.]] · 3:10
+- [[../songs/11276 - Halo|Halo]] · [[../artists/SOiL|SOiL]] · 3:15
+- [[../songs/11431 - Battle Ready|Battle Ready]] · [[../artists/Otep|Otep]] · 4:21
+- [[../songs/11433 - Black|Black]] · [[../artists/Sevendust|Sevendust]] · 4:08
+- [[../songs/11611 - Nookie|Nookie]] · [[../artists/Limp Bizkit|Limp Bizkit]] · 4:49
+- [[../songs/11612 - Break Stuff|Break Stuff]] · [[../artists/Limp Bizkit|Limp Bizkit]] · 2:46
+- [[../songs/11684 - Bodies|Bodies]] · [[../artists/Drowning Pool|Drowning Pool]] · 3:21
+- [[../songs/11737 - (Rock) Superstar [feat. Chino Moreno & Everlast]|(Rock) Superstar [feat. Chino Moreno & Everlast]]] · [[../artists/Cypress Hill|Cypress Hill]] · 4:36
+- [[../songs/11747 - Wait and Bleed|Wait and Bleed]] · [[../artists/Slipknot|Slipknot]] · 2:27
+- [[../songs/11748 - Spit It Out|Spit It Out]] · [[../artists/Slipknot|Slipknot]] · 2:39
+- [[../songs/12114 - Bleed|Bleed]] · [[../artists/Soulfly|Soulfly]] · 4:06
+- [[../songs/12212 - Spit|Spit]] · [[../artists/Kittie|Kittie]] · 2:22
+- [[../songs/12213 - Charlotte|Charlotte]] · [[../artists/Kittie|Kittie]] · 3:59
+- [[../songs/12214 - Brackish|Brackish]] · [[../artists/Kittie|Kittie]] · 3:09
+- [[../songs/12748 - Sugar|Sugar]] · [[../artists/System Of A Down|System Of A Down]] · 2:33
+- [[../songs/13138 - Bartender|Bartender]] · [[../artists/(Hed) P.E|(Hed) P.E.]] · 4:00
+- [[../songs/13204 - From This Day|From This Day]] · [[../artists/Machine Head|Machine Head]] · 3:56
+- [[../songs/13261 - Roots Bloody Roots|Roots Bloody Roots]] · [[../artists/Sepultura|Sepultura]] · 3:32
+- [[../songs/13288 - Nightmare|Nightmare]] · [[../artists/Dry Kill Logic|Dry Kill Logic]] · 3:06
+- [[../songs/13402 - Rock the Party (Off the Hook) [Remastered]|Rock the Party (Off the Hook) [Remastered]]] · [[../artists/P.O.D|P.O.D.]] · 3:26
+- [[../songs/13428 - Butterfly|Butterfly]] · [[../artists/Crazy Town|Crazy Town]] · 3:36
+- [[../songs/13504 - New Disease|New Disease]] · [[../artists/Spineshank|Spineshank]] · 3:14
+- [[../songs/14016 - Stupify|Stupify]] · [[../artists/Disturbed|Disturbed]] · 4:33
+- [[../songs/14017 - Down with the Sickness|Down with the Sickness]] · [[../artists/Disturbed|Disturbed]] · 4:38
+- [[../songs/14258 - Just so You Know|Just so You Know]] · [[../artists/American Head Charge|American Head Charge]] · 5:31
+- [[../songs/14402 - Counterfeit|Counterfeit]] · [[../artists/Limp Bizkit|Limp Bizkit]] · 5:08
+- [[../songs/14403 - Faith|Faith]] · [[../artists/Limp Bizkit|Limp Bizkit]] · 2:26
+- [[../songs/14615 - When Worlds Collide|When Worlds Collide]] · [[../artists/Powerman 5000|Powerman 5000]] · 2:57
+- [[../songs/14616 - Nobody's Real|Nobody's Real]] · [[../artists/Powerman 5000|Powerman 5000]] · 2:54
+- [[../songs/14655 - Chop Suey!|Chop Suey!]] · [[../artists/System Of A Down|System Of A Down]] · 3:30
+- [[../songs/14656 - Toxicity|Toxicity]] · [[../artists/System Of A Down|System Of A Down]] · 3:38
+- [[../songs/15213 - Bleeder|Bleeder]] · [[../artists/Nothingface|Nothingface]] · 3:29
+- [[../songs/15269 - Duality|Duality]] · [[../artists/Slipknot|Slipknot]] · 4:12
+- [[../songs/15838 - Push It|Push It]] · [[../artists/Static-X|Static-X]] · 2:34
+- [[../songs/15839 - I'm With Stupid|I'm With Stupid]] · [[../artists/Static-X|Static-X]] · 3:24
+- [[../songs/15938 - Across the Nation|Across the Nation]] · [[../artists/The Union Underground|The Union Underground]] · 3:00
+- [[../songs/16014 - Stupid Girl|Stupid Girl]] · [[../artists/Cold|Cold]] · 3:09
+
+*Apple Music Library export — 2026-05-29*

@@ -1,0 +1,29 @@
+---
+{
+  "name": "Surf Wax America",
+  "artist": "Weezer",
+  "album": "Weezer",
+  "year": 1994,
+  "genre": "Pop",
+  "kind": "Apple Music AAC audio file",
+  "duration": "3:06",
+  "track": "6/10",
+  "composer": "Patrick Wilson & Rivers Cuomo",
+  "plays": 2,
+  "release_date": "1994-05-10",
+  "added_date": "2024-10-04"
+}
+---
+
+# Surf Wax America
+
+**[[../artists/Weezer|Weezer]]** · **[[../albums/Weezer|Weezer]]** (1994)
+
+Duration: 3:06  
+Genre: Pop  
+Composer: Patrick Wilson & Rivers Cuomo  
+Plays: 2  
+
+Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
+
+*Apple Music Library export — 2026-05-29*
