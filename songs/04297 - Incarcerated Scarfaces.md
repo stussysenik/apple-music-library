@@ -28,3 +28,6 @@ Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]]
 ## Segments
 
 *Apple Music Library export — 2026-05-29*
+
+### Bonus
+In my opinion, this track has really full drums which is really nice to hear I'd say! Full drums and makes you to think of hip-hop immediately.

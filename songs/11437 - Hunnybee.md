@@ -30,3 +30,6 @@ Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [
 ## Segments
 
 *Apple Music Library export — 2026-05-29*
+
+### Bonus
+This song has such a good playful groove, really good interesting funk I'd say!

@@ -31,3 +31,6 @@ Playlists: [[../playlists/Library|Library]] · [[../playlists/Music|Music]] · [
 ## Segments
 
 *Apple Music Library export — 2026-05-29*
+
+### Bonus
+This has really good color in its sound so it sound really clear and modern and yeah this is more like little bit in your bedroom and such I'd say.

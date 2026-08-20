@@ -11,10 +11,14 @@
             "id": "cf48164e2b0e8653",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "songs/10357 - Space Jumps.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "10357 - Space Jumps"
             }
           }
         ]
@@ -49,7 +53,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Space Jumps",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -70,7 +74,8 @@
               "title": "Bookmarks"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -90,6 +95,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "songs/01302 - Juan Aprende el Piano.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -99,7 +105,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks"
+              "title": "Backlinks for 01302 - Juan Aprende el Piano"
             }
           },
           {
@@ -108,11 +114,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "songs/01302 - Juan Aprende el Piano.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links"
+              "title": "Outgoing links from 01302 - Juan Aprende el Piano"
             }
           },
           {
@@ -150,12 +157,13 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "songs/01302 - Juan Aprende el Piano.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline"
+              "title": "Outline of 01302 - Juan Aprende el Piano"
             }
           }
         ]
@@ -177,5 +185,16 @@
     }
   },
   "active": "cf48164e2b0e8653",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "songs/11437 - Hunnybee.md",
+    "songs/04297 - Incarcerated Scarfaces.md",
+    "songs/01302 - Juan Aprende el Piano.md",
+    "artists/Música Charlista.md",
+    "_index.md",
+    "README.md",
+    "songs/00456 - All Nite (feat. Vince Staples).md",
+    "songs/00039 - Dear Universe - actual version.md",
+    "songs/00028 - Ayzha Nyree - No Guidance Remix (Lyrics).md",
+    "songs/00016 - 250 Washington Ave 11.md"
+  ]
 }
