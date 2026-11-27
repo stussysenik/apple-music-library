@@ -1,84 +1,29 @@
-# Apple Music Library — Obsidian Vault
+# apple-music-vault
 
-Personal music library exported from Apple Music. Fully portable: plain Markdown + JSON frontmatter. No dependencies, no database. Works with any Obsidian install, any platform.
+Sixteen thousand Apple Music songs exported as linked Markdown notes.
 
-## Quick Start
+**Reviewed 2026-11-27** · 2026-05-30 → 2026-08-20 · 3 commits
 
-1. Open Obsidian → **Open folder as vault** → select this directory
-2. Browse from `_index.md` or use **Ctrl/Cmd+O** to fuzzy-search any song, album, artist, or playlist
-3. Open **Graph view** to explore the cross-linked network
+- **What it is** — Obsidian vault of songs, albums, artists, and playlists with JSON frontmatter and wikilinks
+- **Focus** — Owning a music library as plain files instead of a streaming service's database
+- **Learning outcome** — Graph samples, interpolations, and motif reuse through timestamped segment links
+- **Innovation** — A `## Segments` block on each song builds a second-order graph of musical relationships independent of album and artist hierarchy
+- **Build** — 82 days, 3 commits
 
-## Vault Structure
+## Screenshots / evidence
 
-```
-_index.md              Entry point — top 20 most played, browse links
-songs/     16,316 .md  One note per song, sequentially numbered 00001–16316
-albums/     5,618 .md  Album MOCs with tracklists in original order
-artists/    4,703 .md  Artist MOCs with discography and full song list
-playlists/    542 .md  Playlist MOCs
-```
+No captured visual surface — the artifact is a Markdown vault; no screenshot of Obsidian was taken
 
-## Data Relationships
-
-Every note is cross-linked via Obsidian wikilinks (`[[...]]`):
+## Run
 
 ```
-Song → Album → Artist
-Song → Playlists
-Album → Artist → Songs
-Artist → Albums → Songs
-Playlist → Songs → Artists
+Open Obsidian → Open folder as vault → select this directory
+Browse from _index.md or use Ctrl/Cmd+O to fuzzy-search any song, album, artist, or playlist
+Open Graph view to explore the cross-linked network
 ```
 
-This makes the **Graph view** a navigable map of your entire library. Filter by depth, group by folder, or color by `type` (song/album/artist/playlist).
+## Details
 
-## Song Note Anatomy
-
-```yaml
----
-name: In My Room
-artist: Frank Ocean
-album: In My Room - Single
-year: 2019
-genre: Pop
-duration: "2:13"
-plays: 143
-composer: Frank Ocean
-loved: true
----
-```
-
-Metadata is minimal — only populated fields are included. Frontmatter is valid JSON, queryable with Dataview plugin.
-
-## Segment Linking
-
-Each song note has a `## Segments` block for timestamp-based annotations and cross-references:
-
-```markdown
-## Segments
-- `0:00–0:45` Intro riff → cf. [[06430 - In My Room#Segments|In My Room]]
-- `0:45–1:30` Verse — lifts melody from [[00123 - Some Song#Segments]]
-- `1:30–2:13` Chorus — samples [[04567 - Another Track#Segments]]
-```
-
-Conventions:
-- Timestamps in `` `code` `` (monospace, scannable)
-- Arrow `→` denotes a relationship to another song segment
-- Link to the song's `#Segments` heading to jump directly to its timestamp map
-- One line per segment — keep it scannable
-
-This creates a **second-order graph** of musical relationships (samples, interpolations, motif reuse) independent of album/artist hierarchy. Non-cyclic by construction: segments point to other song notes, which point back via album/artist MOCs.
-
-## Recommended Plugins
-
-| Plugin | Purpose |
-|--------|---------|
-| **Dataview** | Query frontmatter: most played, by genre, by year |
-| **Graph Analysis** | Node centrality, clustering, shortest-path discovery |
-| **Tag Wrangler** | Bulk-manage tags |
-
-## Portability
-
-- Pure Markdown files, zero lock-in
-- Usable with any text editor, grep, or static site generator
+- Counts: 16,316 songs, 5,618 albums, 4,703 artists, 542 playlists
+- Only populated frontmatter fields are written; Dataview can query plays, genre, and year
 - Git-tracked for version history and sync across machines
